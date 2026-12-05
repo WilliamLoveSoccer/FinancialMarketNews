@@ -1,10 +1,9 @@
 # news-collector
 
-每 30 分钟用 GitHub Actions 抓取金十数据 (Jin10 MCP) 和 MarketWatch (RSS)，按天存成 Markdown。
+每 30 分钟用 GitHub Actions 抓取金十数据 (Jin10 MCP)，按天存成 Markdown。
 
 ```
 data/jin10/YYYY-MM-DD.md         快讯 (flash) + 文章 (news)
-data/marketWatch/YYYY-MM-DD.md   Top Stories
 ```
 
 日期按每条新闻的发布时间归档，默认时区 America/Toronto，最新在上。
@@ -61,11 +60,9 @@ npm test
 | `JIN10_NEWS_MAX_PAGES` | `3` | 每次文章最多翻页数 |
 | `JIN10_REQUEST_DELAY_MS` | `3000` | 两次 Jin10 请求之间的间隔（毫秒） |
 
-增加 MarketWatch feed：改 `src/sources/marketwatch.ts` 里的 `FEEDS`。
-
 ## 行为
 
 - 去重依据是 md 文件里的 `<!-- item ... -->` 标记，请不要删除这些注释。
-- 一个来源失败时，另一个照常保存，本次 run 显示为失败。
+- 快讯和文章其中一个失败时，另一个照常保存，本次 run 显示为失败。
 - 某一页抓取失败时，该批次整体不保存，下次重试。
 - 第一次运行时快讯可能触发 page cap warning，属正常。

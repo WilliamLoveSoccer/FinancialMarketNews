@@ -1,12 +1,11 @@
 import path from "node:path";
 import { DayStore } from "./store.ts";
 import { collectNew, connectJin10, type ListTool } from "./sources/jin10.ts";
-import { FEEDS, fetchFeed } from "./sources/marketwatch.ts";
 
 const root = process.env.NEWS_OUTPUT_DIR || process.cwd();
 const num = (name: string, fallback: number) => Number(process.env[name]) || fallback;
 
-/** One failing source must not stop the others, but the run should still show as failed. */
+/** One failing step must not stop the others, but the run should still show as failed. */
 async function task(name: string, run: () => Promise<void>) {
   try {
     await run();
@@ -43,15 +42,4 @@ async function jin10() {
   }
 }
 
-async function marketWatch() {
-  const store = new DayStore(path.join(root, "data", "marketWatch"), "MarketWatch");
-  for (const url of FEEDS) {
-    await task(`marketWatch ${url}`, async () => {
-      const added = await store.add(await fetchFeed(url));
-      console.log(`marketWatch: +${added} from ${url}`);
-    });
-  }
-}
-
 await task("jin10", jin10);
-await task("marketWatch", marketWatch);

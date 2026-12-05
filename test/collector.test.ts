@@ -11,7 +11,6 @@ import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/
 import { z } from "zod";
 import { DayStore } from "../src/store.ts";
 import { collectNew, throttle, toItem, type FetchPage } from "../src/sources/jin10.ts";
-import { parseFeed } from "../src/sources/marketwatch.ts";
 
 const flash = (time: string, content: string) => ({
   time,
@@ -67,22 +66,6 @@ test("spaces out consecutive requests, including after a failure", async () => {
   assert.ok(starts[1] - starts[0] >= 95 && starts[2] - starts[1] >= 95);
 });
 
-const XML = `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>MarketWatch.com - Top Stories</title>
-<item><guid isPermaLink="false">WP-MKTW-0000000001</guid><title>Stocks &amp; bonds: what&#x2019;s next &#8212; a test</title>
-<description><![CDATA[Summary text]]></description><link>https://www.marketwatch.com/story/test?mod=mw_rss_topstories</link>
-<pubDate>Fri, 04 Dec 2026 18:35:00 GMT</pubDate><dc:creator>Jane Doe</dc:creator><media:content url="https://example.com/a.jpg" medium="image"/></item>
-</channel></rss>`;
-
-test("parses the MarketWatch RSS shape", () => {
-  const [item] = parseFeed(XML);
-  assert.equal(item.title, "Stocks & bonds: what’s next — a test");
-  assert.equal(item.key, "WP-MKTW-0000000001");
-  assert.equal(item.url, "https://www.marketwatch.com/story/test");
-  assert.equal(item.author, "Jane Doe");
-  assert.throws(() => parseFeed("<html>blocked</html>"), /not an RSS/);
-});
-
 test("end to end: real script against a local mock MCP server", async () => {
   const seenAuth: string[] = [];
   const http = createServer(async (req, res) => {
@@ -102,10 +85,8 @@ test("end to end: real script against a local mock MCP server", async () => {
   });
   await new Promise<void>((ok) => http.listen(0, "127.0.0.1", ok));
   const dir = await tmp();
-  // RSS is replaced by a stub so the test needs no internet.
-  const stub = `data:text/javascript,const f=globalThis.fetch;globalThis.fetch=(u,o)=>String(u).includes("dowjones")?Promise.resolve(new Response(${encodeURIComponent(JSON.stringify(XML))})):f(u,o)`;
   try {
-    const { stdout } = await promisify(execFile)(process.execPath, ["--import", "tsx", "--import", stub, "src/index.ts"], {
+    const { stdout } = await promisify(execFile)(process.execPath, ["--import", "tsx", "src/index.ts"], {
       env: {
         ...process.env,
         NEWS_OUTPUT_DIR: dir,
@@ -116,10 +97,8 @@ test("end to end: real script against a local mock MCP server", async () => {
     });
     assert.match(stdout, /list_flash: \+2/);
     assert.match(stdout, /list_news: \+1/);
-    assert.match(stdout, /marketWatch: \+1/);
     assert.ok(seenAuth.every((a) => a === "Bearer test-token"));
     console.log(await readFile(path.join(dir, "data", "jin10", "2026-12-05.md"), "utf8"));
-    console.log(await readFile(path.join(dir, "data", "marketWatch", "2026-12-04.md"), "utf8"));
   } finally {
     http.closeAllConnections();
     http.close();
