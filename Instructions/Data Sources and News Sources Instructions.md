@@ -15,7 +15,7 @@ Where to get numbers and news. Every agent reads this page before fetching anyth
 
 ## Google Sheet
 
-The sheet is "Daily Market Tracker For Claude" (Sheet1; columns: name, ticker, price, tradetime, changepct). Its link is deliberately not stored in this public repo. Read it from the `MARKET_SHEET_URL` environment variable, or from a `MARKET_SHEET_URL=` line in the untracked `.env` file at the repo root. Never write the link into any file that gets committed.
+The sheet is "Daily Market Tracker For Claude" (Sheet1; columns: name, ticker, price, tradetime, changepct). Link: https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit (Will approved storing it in this repo on 2026-12-05). Read it with the Google Sheets connector.
 
 - Read only. No task edits it.
 - Check tradetime for every figure. Use the fallback, and say so, if tradetime is not the trading day you are quoting, the cell shows #N/A, or the task cannot read the sheet (for example, no Google Sheets connector).

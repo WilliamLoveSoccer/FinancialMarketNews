@@ -18,6 +18,6 @@ Output: `Drafts/Data/Data Snapshot - [D].md`
 - In the note column, mark: a tradetime that is not D (旧数据), #N/A or an empty cell (没查到), and an intraday value if you run before the close (盘中).
 - INDEXCBOE:TNX: copy the raw value and give the yield (value ÷ 10) in the note.
 - USD/CAD has no tradetime: note the time you read it.
-- Above the table, write the time you read the sheet (ET). Never write the sheet's link into the file.
+- Above the table, write the time you read the sheet (ET).
 - If the file already exists, replace it only with a newer reading for the same D.
 - Last line: `Status: complete`, or `Status: incomplete - <reason>` if the sheet or any row could not be read.
