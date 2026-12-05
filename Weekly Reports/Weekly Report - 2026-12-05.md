@@ -101,7 +101,7 @@ S&P 500 一周没赚也没亏，但下面的风险比上周多：抛售集中打
 | 12-03 周四 | 35,471.63 | +0.18% | 金矿、公用事业；Capital Power 被 Apollo 和 CPP Investments 收购，涨近 20%；TD −3.9% | 12-03 日报 |
 | 12-04 周五 | 35,458.83 | −0.04% | 金矿涨约 2%，抵消能源和科技（Celestica 跌超 10%） | 12-04 日报（只写到 9:56 ET） |
 
-来源：11-27 [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/marktberichte/s-p-tsx-closed-friday-at-34-839-87-up-1-20/70569140)；11-30 [Alain Guillot](https://www.alainguillot.com/stock-market-recap-u-s-and-canada-november-30-2026/) 和 [Motley Fool](https://www.fool.ca/2026/12/01/tsx-today-why-canadian-stocks-could-rally-on-tuesday-december-1/)（34,951，+111，两者对得上）；12-01 [BNN Bloomberg (CP)](https://www.bnnbloomberg.ca/markets/2026/12/01/sptsx-composite-up-in-late-morning-trading-us-stock-markets-also-higher/)（4:26 pm 更新）；12-02 由 12-01 收盘和 +1.19% 推出，和 [Motley Fool](https://www.fool.ca/2026/12/04/tsx-today-why-canadian-stocks-could-fall-on-friday-december-4/) 说的 12-03 “+63 点到 35,472”对得上；12-04 [Google Sheet](https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit)（tradetime 12-04 16:20）和 [Trading Economics](https://tradingeconomics.com/canada/stock-market) 一致。11-30 到 12-02 三天没有日报，上表是本次补查。金十 repo 只有 12-04 一天的文件（repo 12-04 晚上才建），11-30 到 12-03 没有金十数据可用。
+来源：11-27 [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/marktberichte/s-p-tsx-closed-friday-at-34-839-87-up-1-20/70569140)；11-30 [Alain Guillot](https://www.alainguillot.com/stock-market-recap-u-s-and-canada-november-30-2026/) 和 [Motley Fool](https://www.fool.ca/2026/12/01/tsx-today-why-canadian-stocks-could-rally-on-tuesday-december-1/)（34,951，+111，两者对得上）；12-01 [BNN Bloomberg (CP)](https://www.bnnbloomberg.ca/markets/2026/12/01/sptsx-composite-up-in-late-morning-trading-us-stock-markets-also-higher/)（4:26 pm 更新）；12-02 由 12-01 收盘和 +1.19% 推出，和 [Motley Fool](https://www.fool.ca/2026/12/04/tsx-today-why-canadian-stocks-could-fall-on-friday-december-4/) 说的 12-03 “+63 点到 35,472”对得上；12-04 Google Sheet（tradetime 12-04 16:20）和 [Trading Economics](https://tradingeconomics.com/canada/stock-market) 一致。11-30 到 12-02 三天没有日报，上表是本次补查。金十 repo 只有 12-04 一天的文件（repo 12-04 晚上才建），11-30 到 12-03 没有金十数据可用。
 
 #### 驱动因素：本周怎么变的，现在在哪
 
@@ -113,7 +113,7 @@ S&P 500 一周没赚也没亏，但下面的风险比上周多：抛售集中打
 
 **2. 六大银行财报：收入偏弱，坏账平稳。担忧在减轻。** 两家超预期（CIBC、National Bank），一家持平（BMO），三家没达到（TD、RBC、Scotiabank）。六家都没有坏账跳升。National Bank 股息加 8%，并把未来三年每股利润增长目标定在每年约 12%（[新闻稿](https://newswire.ca/news-releases/national-bank-of-canada-reports-its-fourth-quarter-and-2026-annual-results-and-raises-its-quarterly-dividend-by-11-cents-to-1-43-per-share-809510320.html)）。六大银行奖金池平均 +14%，资本市场部门全年净利润约 C$18.1B、+20%（12-04，来自金十，[原文链接](https://flash.jin10.com/detail/20261204231158734800)）。现在的风险从“坏账”转成“估值和利率”。
 
-**3. 美国外溢：AI 抛售在加深，TSX 扛住了。** 周五 OpenAI 收入不达标的报道打压芯片股；S&P 500 收 7,297.07（−1.47%），Nasdaq 24,186.78（−2.37%）（[Google Sheet](https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit)，12-04）。TSX 的 AI 通道主要是 Celestica 和 Shopify，权重小。收盘后 Nvidia 承认 10-Q 季报延交，原因是内部控制有 “material weaknesses”（[MarketWatch](https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f)，12-04 18:08 ET）。这会压到周一开盘的情绪。美国非农 −6,000，让“Fed 在同一天说硬话”的危险变小了。
+**3. 美国外溢：AI 抛售在加深，TSX 扛住了。** 周五 OpenAI 收入不达标的报道打压芯片股；S&P 500 收 7,297.07（−1.47%），Nasdaq 24,186.78（−2.37%）（Google Sheet，12-04）。TSX 的 AI 通道主要是 Celestica 和 Shopify，权重小。收盘后 Nvidia 承认 10-Q 季报延交，原因是内部控制有 “material weaknesses”（[MarketWatch](https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f)，12-04 18:08 ET）。这会压到周一开盘的情绪。美国非农 −6,000，让“Fed 在同一天说硬话”的危险变小了。
 
 **4. 商品：黄金是本周最好的护盾，油在走弱。** 现货黄金周五盘中一度跌 2.8%，非农后反弹超过 100 美元，尾盘约 $3,793（Kitco，12-04，见 Data Sources 表）。金矿股（Agnico Eagle、Wheaton、Barrick、Franco-Nevada）周五各涨约 2%。Brent 周五结算 $91.63（−1.41%），WTI 收 $83.15（−1.43%）（12-04，来自金十，[Brent 原文链接](https://flash.jin10.com/detail/20261205034736782800)、[WTI 原文链接](https://flash.jin10.com/detail/20261205033135288800)；英文来源没单独核对）。
 
@@ -142,7 +142,7 @@ S&P 500 一周没赚也没亏，但下面的风险比上周多：抛售集中打
 
 ### 黄金
 
-**黄金本周涨了 3.7%，但压黄金的两样东西也都在涨。** GLD 从 11-27 收盘 334.40 涨到 12-04 收盘 346.91，涨 3.74%（[11-27 收盘](https://journalarta.com/en/2026/11/28/spdr-gold-trust-rises-2-12-to-334-40-in-second-straight-gain/)，前一交易日 327.45 和 [Yahoo](https://ca.finance.yahoo.com/quote/GLD/history/) 一致；12-04 收盘来自 [Google Sheet](https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit)，tradetime 12-04 20:00）。Spot 从 $3,653.00（11-27 16:46 ET，[Kitco](https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm)）涨到约 $3,793.40（12-04 约 17:08 ET，[Kitco](http://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco)），涨 3.84%。奇怪的地方是：美元和 real yield（扣掉通胀后的真实利率）这周都是涨的，两者通常都压金价。我的看法：下面确实有真实买盘，但这周的涨幅大半来自周四、周五两天的消息，还不能当成趋势反转。
+**黄金本周涨了 3.7%，但压黄金的两样东西也都在涨。** GLD 从 11-27 收盘 334.40 涨到 12-04 收盘 346.91，涨 3.74%（[11-27 收盘](https://journalarta.com/en/2026/11/28/spdr-gold-trust-rises-2-12-to-334-40-in-second-straight-gain/)，前一交易日 327.45 和 [Yahoo](https://ca.finance.yahoo.com/quote/GLD/history/) 一致；12-04 收盘来自 Google Sheet，tradetime 12-04 20:00）。Spot 从 $3,653.00（11-27 16:46 ET，[Kitco](https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm)）涨到约 $3,793.40（12-04 约 17:08 ET，[Kitco](http://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco)），涨 3.84%。奇怪的地方是：美元和 real yield（扣掉通胀后的真实利率）这周都是涨的，两者通常都压金价。我的看法：下面确实有真实买盘，但这周的涨幅大半来自周四、周五两天的消息，还不能当成趋势反转。
 
 对 Will 的钱：持有的金 ETF 本周大约赚 3.7%。但金价仍比 1 月约 $5,600 的纪录低约 32%（[FXStreet](https://fxstreet.com/analysis/gold-is-still-about-35-below-its-january-record-near-5-600-202611301707)），这是低位反弹。
 
@@ -451,7 +451,7 @@ S&P 500 一周没赚也没亏，但下面的风险比上周多：抛售集中打
 
 ### 黄金
 
-**我的判断：震荡 42%（主情景），牛市 30%，熊市 28%。风险大致平衡，略偏上面。** 窗口：12-04 收盘 → 12-11 收盘。标的是 GLD，起点 346.91（12-04 收盘，[Google Sheet](https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit)，tradetime 12-04 20:00）。Spot 只作参考：12-04 约 $3,793.40（[Kitco](http://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco)）。打分只看 GLD。
+**我的判断：震荡 42%（主情景），牛市 30%，熊市 28%。风险大致平衡，略偏上面。** 窗口：12-04 收盘 → 12-11 收盘。标的是 GLD，起点 346.91（12-04 收盘，Google Sheet，tradetime 12-04 20:00）。Spot 只作参考：12-04 约 $3,793.40（[Kitco](http://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco)）。打分只看 GLD。
 
 | 情景 | 概率 | GLD 12-11 收盘 | Spot 参考（$/oz） | 一句话剧本 |
 | --- | --- | --- | --- | --- |
@@ -539,7 +539,7 @@ S&P 500 一周没赚也没亏，但下面的风险比上周多：抛售集中打
 
 **一句话结论：没发现哪个 Class A buffer 或基金公司出问题；PREF 不需要行动。** 11 个持仓里 10 个能算出离停派线多远，最薄是 DGS（14.9%）；pref 下行保护最低是 PIC（约 40%）和 DGS（43%），都高于 35% 的警报线。没查到停派、欠息、DBRS 下调或重大更正。
 
-**PREF 本身：** 12-04 收盘 C$10.38（−0.43%，[Google Sheet](https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit)，tradetime 12-04 16:00，还没有第二个来源核对）。NAV C$10.39（12-03，[Quadravest](https://www.quadravest.com/pref-etf-fund-features)），所以价格基本等于 NAV。月派 C$0.05833（record date 11-30，12-10 到账），按收盘价年化约 6.7%（我算的）。过去一个月 NAV −1.09%（截至 12-02，[Cboe Canada](https://etfmarket.cboe.com/canada/en/fund/PREF)）。上周五（11-27）的 PREF 收盘价没查到，所以周涨跌没算。
+**PREF 本身：** 12-04 收盘 C$10.38（−0.43%，Google Sheet，tradetime 12-04 16:00，还没有第二个来源核对）。NAV C$10.39（12-03，[Quadravest](https://www.quadravest.com/pref-etf-fund-features)），所以价格基本等于 NAV。月派 C$0.05833（record date 11-30，12-10 到账），按收盘价年化约 6.7%（我算的）。过去一个月 NAV −1.09%（截至 12-02，[Cboe Canada](https://etfmarket.cboe.com/canada/en/fund/PREF)）。上周五（11-27）的 PREF 收盘价没查到，所以周涨跌没算。
 
 **怎么读这张表：** split corp（拆分公司）的一个单位 = 1 股 pref（优先股，PREF 买的就是这个）+ 1 股 Class A。组合下跌时 Class A 先亏，它就是 pref 的 buffer（缓冲垫）。下行保护 = 组合要跌多少才伤到 pref 本金。停派线：派息后单位 NAV 低于 C$15 时 Class A 停派。停派是保护 pref 的机制，但也是警报。
 
@@ -637,7 +637,7 @@ S&P 500 一周没赚也没亏，但下面的风险比上周多：抛售集中打
   各小节正文里已经附了引用链接，这里汇总主要来源。
 
   **收盘和数据**
-  - [Google Sheet](https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit)：S&P 500、Nasdaq、TSX、VIX、TNX、SPLV、PREF、ORCL、NVDA、DXY、GLD（tradetime 都是 12-04）
+  - Google Sheet：S&P 500、Nasdaq、TSX、VIX、TNX、SPLV、PREF、ORCL、NVDA、DXY、GLD（tradetime 都是 12-04）
   - [FRED SP500](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-11-20) · [FRED DGS10](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-11-25) · [FRED VIXCLS](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-11-25) · [FRED HY OAS](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-11-20) · [FRED DFII10](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-11-20) · [FRED GVZCLS](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GVZCLS&cosd=2026-11-20)
   - [TSX 11-27 收盘（ad-hoc-news）](https://www.ad-hoc-news.de/boerse/news/marktberichte/s-p-tsx-closed-friday-at-34-839-87-up-1-20/70569140) · [Trading Economics TSX](https://tradingeconomics.com/canada/stock-market) · [BoC Valet 10Y](https://www.bankofcanada.ca/valet/observations/BD.CDN.10YR.DQ.YLD/json?recent=3)
   - [GLD 11-27 收盘（journalarta）](https://journalarta.com/en/2026/11/28/spdr-gold-trust-rises-2-12-to-334-40-in-second-straight-gain/) · [Yahoo GLD history](https://ca.finance.yahoo.com/quote/GLD/history/) · [Kitco 11-27 PM](https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm) · [Kitco 12-04 PM](http://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco)
