@@ -28,6 +28,21 @@ data/marketWatch/YYYY-MM-DD.md   Top Stories
 
 如果 push 步骤报 403：Settings → Actions → General → Workflow permissions 选 "Read and write permissions"。
 
+## 定时触发 (cron-job.org)
+
+GitHub 的 `schedule` 触发不稳定，改由 https://console.cron-job.org 每 30 分钟调用一次 `workflow_dispatch`。
+
+1. 创建 fine-grained token（https://github.com/settings/personal-access-tokens/new）：只选本 repo，Repository permissions → Actions: Read and write。
+2. 在 cron-job.org 新建任务：
+   - URL: `https://api.github.com/repos/WilliamLoveSoccer/FinancialMarketNews/actions/workflows/collect.yml/dispatches`
+   - Schedule: 每 30 分钟
+   - Method: `POST`
+   - Headers: `Authorization: Bearer <token>`、`Accept: application/vnd.github+json`、`X-GitHub-Api-Version: 2026-03-10`、`Content-Type: application/json`
+   - Body: `{"ref":"main"}`
+3. Test run 返回 200（旧版 API 为 204）即成功。
+
+token 只保存在 cron-job.org，不要写进本 repo。token 到期后需要更换。
+
 ## 本地运行
 
 ```bash
