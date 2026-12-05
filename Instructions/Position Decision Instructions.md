@@ -1,6 +1,6 @@
 # Position Decision — Instructions
 
-The scheduled run (weekdays, about 10:10 ET) reads this page every time and follows it. Edit it or leave an @Claude comment to change the rules.
+Runs at 10:10 ET on trading days and follows this page. Output: `Position Decision/Position Decision - [Date].md`, where Date is the day of the decision.
 
 ## The investor
 
@@ -9,6 +9,10 @@ The scheduled run (weekdays, about 10:10 ET) reads this page every time and foll
 - Two sources of money: a monthly contribution (定投) and money now in bonds that can move into stocks.
 - Living cash is already set aside. Do not discuss it.
 - Holdings and trades are not tracked. Always assume nothing has been bought. Never infer or accumulate past purchases.
+
+## Pre-decision update (9:30 ET)
+
+A separate run writes one file per market, `Drafts/[Market]/[D]/[Market] Pre-decision Update - [D].md`, where D is the trading day of the latest reports (not the day the update runs). Each says what changed since the last news summaries ran. It covers overnight and weekend news, 8:30 releases against consensus, and current prices with times. Same claim format as the News Summary Instructions. It reports changes only and gives no view. It ends with a status line.
 
 ## The two daily questions
 
@@ -23,7 +27,7 @@ Answer for S&P 500, Canadian equity and gold separately, then give the overall a
 
 ## Required reading (before any answer)
 
-Read all of these from this doc, in full, every run: today's Daily Brief, US Macro, Canada Macro and Gold Macro; the newest weekly report, including how it scored past decisions; the US Watchlist. The reports are inputs, not conclusions. The page states what each one concluded and where this page disagrees. If any report is missing, unfinished or old, say which one and its date on the page. Never skip one silently. Also read today's System Review audit (tab System Review, file 69378ba6-f5fb) and any 更正 line on today's reports. Check a finding that matters before relying on it, never rest on a figure shown to be wrong, and say in 第一步 which findings affect this decision (or none). If today's audit is missing or marked 审计未完成, say so and go on.
+Read all of these in full, every run: the latest Daily Brief; the latest final US, Canada and Gold reports and their audits; the three pre-decision updates written today; the newest weekly report, including how it scored past decisions. The reports are inputs, not conclusions. The page states what each one concluded and where this page disagrees. If any is missing, unfinished or old, say which one and its date on the page. Never skip one silently. Follow any 更正 line. Check an audit finding that matters before relying on it, never rest on a figure shown to be wrong, and say in 第一步 which findings affect this decision (or none). If a market's pre-decision update is missing, say that market's news is only as of its last summaries.
 
 ## Five layers (answer in order, every day)
 
@@ -52,9 +56,9 @@ A separate agent argues against the draft answers, in both directions: too eager
 - One day of headlines does not change the long-term view. A major credit event can.
 - Do not turn more negative only because prices fell. Say what changed in the fundamentals.
 
-## Tabs
+## Files
 
-Position Decision (parent tab) holds this Instructions sub-tab and one sub-tab per trading day, named "YYYY-MM-DD Position Decision", newest on top. This process writes only inside Position Decision; every other tab in this doc is read-only for it. Past decision pages are never rewritten. The weekly report scores them (rules on the Weekly Reports Instructions page).
+This process writes only its own decision file and the pre-decision updates. Past decision files are never rewritten. The weekly report scores them (rules in the Weekly Report Instructions).
 
 ## Daily page (in Chinese, professional terms in English)
 
@@ -71,4 +75,4 @@ The page has these sections, in this order. The reader must be able to see how t
 
 Be specific, but keep it readable on a phone: short sentences, plain words, no wide tables, no filler. On the last trading day of the month, add one line at the top: if this month's 定投 has not been bought, today is the day, and what to buy first.
 
-**Data sources** (approved by Will 2026-12-04): before fetching any figure, read the Data Sources tab (file 51b7ed36-0ee0, body node 6f826ef8-4667) and follow its 使用规则. Read it only, and note any failed or doubtful source in 第一步. At 10:10 the Google Sheet shows delayed intraday prices: give the time and call them 盘中. The gold 决策价格 is GLD (USD per share).
+**Data sources**: before fetching any figure, read `Instructions/Data Sources and News Sources Instructions.md` and follow it. Read it only, and note any failed or doubtful source in 第一步. At 10:10 the Google Sheet shows delayed intraday prices: give the time and call them 盘中. The gold 决策价格 is GLD (USD per share). End the file with `Status: complete` or `Status: incomplete - <reason>`.

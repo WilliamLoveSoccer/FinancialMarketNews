@@ -1,11 +1,11 @@
 # Weekly Report — Instructions
 
-How the weekly report is written. A separate scheduled task runs early Saturday morning (3:17 ET) and reads this page every time. Edit these rules and the next weekly report follows them.
+How the weekly report is written. It runs Saturday at 6:00 ET, after Friday's final reports, and reads this page every time. Output: `Weekly Reports/Weekly Report - [Saturday's date].md`.
 
-- **Principle**: the daily reports write, the weekly report reads. It is built on this week's daily reports, which have already filtered the news. It is not a fresh search of the whole week.
+- **Principle**: the daily reports write, the weekly report reads. It is built on this week's daily reports, which have already filtered the news. It is not a fresh search of the whole week, apart from the blind coverage check.
 - **Role**: the main agent, acting as chair of an investment committee. One page per week for all three markets.
-- **Process**: the main agent creates one dated sub-tab (Saturday's date) and sends out three subagents at once (US, Canada, Gold). Each reads every daily report for its market from this week, this week's Daily Briefs and the last weekly report, then writes its own sections into the page. The main agent writes the rest and checks the whole page.
-- **What to check fresh**: the daily reports are written before Friday's open, so add Friday's session and after-close news. Verify the week's closing prices and any figure a weekly conclusion rests on. If a daily report was wrong, correct it here and say so. Check next week's event dates. The PREF section is checked in full. If a daily report is missing, say which one. Read all of the week's System Review pages (tab System Review, file 69378ba6-f5fb) and use their findings after checking them. Score calls and answers as originally written: a 更正 line never changes the probabilities or answers being scored.
+- **Process**: the main agent creates the page and sends out three subagents at once (US, Canada, Gold). Each reads every daily report and audit for its market from this week, this week's Daily Briefs and the last weekly report, then writes its own sections. The main agent writes the rest and checks the whole page.
+- **What to check fresh**: add any news since Friday's final reports. Verify the week's closing prices and any figure a weekly conclusion rests on. If a daily report was wrong, correct it here and say so. Check next week's event dates. The PREF section is checked in full. If a daily report is missing, say which one. Score calls and answers as originally written: a 更正 line never changes the probabilities or answers being scored.
 - **Structure**: the parts below, then Sources (collapsed).
   - **本周速览**: one paragraph covering all three markets, then a small table: market, the week's close and % move, 下周 牛 / 震 / 熊 probabilities with the main scenario in bold.
   - **本周总结**: one section per market (美股, 加股, 黄金): what happened, which stories drove it, what changed during the week, what turned out to be noise, and where each driver stands now.
@@ -14,7 +14,7 @@ How the weekly report is written. A separate scheduled task runs early Saturday 
   - **下周展望**: per market, three scenarios written in full, as described in the Direction call on that market's Instructions page. Window: this week's final close to next week's final close. This is the official call that gets scored.
   - **下周事件日历**: dated events in ET, one list for all three markets. Mark unconfirmed dates.
   - **PREF**: the full check (see PREF full check).
-  - **Watchlist 一周变化** (always the last section): from the change-log entries since the last weekly report (first one: the past seven days), including Friday evening's weekly review: the overall light and how it moved, the net changes, and the open questions waiting for Will. No snapshot table.
+  - **系统复盘** (always the last section): see System retrospective below.
 - **PREF full check**: start with a one-line verdict: is any Class A buffer or fund company in trouble? Then (1) a buffer table for every PREF holding (take the list from Quadravest's PREF page): NAV per unit with as-of date, preferred downside protection, how far unit NAV can fall before Class A distributions stop (usually C$15 per unit for a C$10 preferred; verify by company and write 没查到 if unknown), Class A distribution status, DBRS rating. (2) Fund company check: suspensions, preferred arrears, release corrections, offerings, share splits and rising total payouts, term changes, DBRS actions, regulatory news. (3) What changed since the last full table. Raise an alert at the top of the page if any unit NAV is within 10% of its Class A threshold, downside protection is below 35%, or there is a suspension, arrears, downgrade or material correction. If something could not be checked, say 没查到 rather than "no problem". No probability for PREF.
 - **Position decision scoring**: score the daily pages under Position Decision for the week before the one being reported (the previous Monday to Friday), so every call has at least a week of follow-through. Never rewrite those pages.
   - **Price**: from each page's 决策价格 to this week's final close. A move inside the band counts as ➖: S&P 500 ±1.5%, TSX ±1.25%, gold ±2%. An 适合 is ✅ if the price rose beyond the band and ❌ if it fell beyond it (waiting was better). A 不适合 is the reverse. Score 定投 and 动用债券 separately, each on the asset the page put first (S&P 500 if nothing was to be bought).
@@ -25,9 +25,54 @@ How the weekly report is written. A separate scheduled task runs early Saturday 
   - **Month check**: in the first weekly report after a month ends, compare every 决策价格 of that month with the close on its last trading day, which is when Will buys if he has not bought. Show whether the 定投 适合 days beat waiting, by how much on average, and the same for the other answers.
   - **Start**: the 2026-12-05 report has nothing to score; say so. The first scoring is 2026-12-12 (the 2026-12-04 page). The first month check covers December, in the 2027-01-02 report.
 - **Length**: no limit, but every paragraph carries substance: numbers, reasoning, a view. Don't paste the daily reports together.
-- **Rules**: English-language sources only, except Jin10 items from Will's FinancialMarketNews GitHub repo (no other Chinese-language source); label every figure with its as-of date; if something can't be found, say so and never guess. No technical analysis. Never edit the daily reports or the watchlist.
+- **Rules**: English-language sources only, except Jin10 items from Will's FinancialMarketNews GitHub repo (no other Chinese-language source); label every figure with its as-of date; if something can't be found, say so and never guess. No technical analysis. The only change allowed to a daily report is a 更正 line (see Corrections).
 - **Language**: write in Chinese. Keep market and financial terms in English, and keep tickers and company names as they are. Name the three scenarios 牛市, 震荡 and 熊市. These Instructions stay in English. Sources must still be English-language, apart from the Jin10 exception in Rules.
 - **Plain language**: short sentences, everyday words; market terms are fine but explain each the first time it comes up. Say what happened, why people care and what it means for Will's money. Keep the key numbers and say what each one means. Keep the real view, the reasons and what would prove you wrong.
 - **Push notification**: one line, in Chinese: the week in one sentence and the link to the weekly report.
 
-* **Data sources** (approved by Will 2026-12-04): the main agent and every subagent read the Data Sources tab (file 51b7ed36-0ee0, body node 6f826ef8-4667) before fetching figures and follow its 使用规则. Subagents do not edit it; they report new, failed or doubtful sources to the main agent, which adds rows (状态 试用) and updates 实测 after they finish. Besides the weekly page, this is the only tab a weekly run may edit.
+* **Data sources**: the main agent and every subagent read `Instructions/Data Sources and News Sources Instructions.md` before fetching figures and follow it. Subagents report new, failed or doubtful sources to the main agent, which updates the file after they finish. The week's source changes are listed in 系统复盘.
+
+## System retrospective
+
+Written in the 系统复盘 section.
+
+- **Scores**: a short summary of 判断打分 and 仓位决策打分. Classify each wrong call as missing information, reasoning error, or bad luck (an event nobody could have known).
+- **Error counts**: per report, the confirmed audit findings and the errors found after publishing, against last week's counts.
+- **Blind coverage check**: a separate agent that reads none of the reports lists the events of the week that mattered most for the S&P 500, Canadian equities and PREF holdings, and gold. Compare with what the reports covered.
+- **Quality check**: the Daily Briefs and position decisions have no daily audit. Verify at least five key figures or claims across them.
+- **Run health**: missing, unfinished or late files.
+- **Will's feedback**: comes first and needs only one occurrence.
+- 好的地方, 不好的地方, 怎么改.
+
+## When a problem justifies a proposal
+
+| Problem | Occurrences needed |
+| --- | --- |
+| Factual error, broken instruction, major coverage miss, failed run caused by unclear rules | 1 |
+| Shallow, unclear or repetitive writing | 2 |
+| Judgment method (same cause) | 3, counted across weeks in the Improvement Log |
+| Bad luck | Record only, no change |
+
+Propose at most 3 changes a week; take the most important. If nothing meets the bar, propose nothing and say so. A factual error justifies a proposal only if a rule could plausibly prevent that kind of error. Never count a problem twice.
+
+## How to propose and apply
+
+- Each proposal has a number (P1, P2, P3) and states the file, why (problem, evidence, how often), the exact text before and after, the expected effect and the risk.
+- Nothing changes until Will approves that proposal. Silence is not approval. Only Will's own words count. Pending proposals stay 待批准 and are listed again briefly the next week.
+- When applying, edit only the relevant Instructions file with the smallest edit that fixes the cause. Prefer rewording or merging a rule over adding one. Re-read it right before editing; if the before text no longer matches, propose again.
+- Record the change in `Weekly Reports/Improvement Log.md`: before and after, file, reason, evidence, approval date, and a review date four weeks later. At review, mark it verified, or propose a revision or reversal.
+- Do not propose again a change Will rejected or reversed unless there is new evidence.
+
+## Locked (the system never changes these; list ideas under 给 Will 的建议)
+
+- This section, When a problem justifies a proposal, How to propose and apply, and the Audit Instructions.
+- Scoring rules (判断打分 and Position decision scoring). The system must not change how it is graded.
+- Standing rules: English-language sources only (one exception: Jin10 items from this repo), report language, no use of memory, no technical analysis, check the date and use fresh data, never guess.
+- Numeric thresholds: scenario ranges and PREF alert levels.
+- Page structure (the sections and their order).
+- Position Decision: the investor section, target mix, the two daily questions and their bars.
+- Scheduled tasks, their prompts, schedules and models.
+
+## Corrections
+
+Only for an error you verified yourself that affects a conclusion (a view, a probability, an alert, or a figure a decision rests on): add one line directly under the title of the affected Daily Brief, macro or weekly report: "更正（周报 MM-DD）：原文…；应为…。". Change nothing else, and never add the same correction twice. Never edit position decision files.
