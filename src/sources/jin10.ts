@@ -1,3 +1,4 @@
+import { setTimeout as sleep } from "node:timers/promises";
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { StreamableHTTPClientTransport } from "@modelcontextprotocol/sdk/client/streamableHttp.js";
 import type { DayStore, NewsItem } from "../store.ts";
@@ -20,7 +21,21 @@ export interface Page {
 export type ListTool = "list_flash" | "list_news";
 export type FetchPage = (tool: ListTool, cursor?: string) => Promise<Page>;
 
-export async function connectJin10(url: string, token: string) {
+/** Keeps at least `gapMs` between the end of one request and the start of the next. */
+export function throttle(fetchPage: FetchPage, gapMs: number): FetchPage {
+  let readyAt = 0;
+  return async (tool, cursor) => {
+    const wait = readyAt - Date.now();
+    if (wait > 0) await sleep(wait);
+    try {
+      return await fetchPage(tool, cursor);
+    } finally {
+      readyAt = Date.now() + gapMs;
+    }
+  };
+}
+
+export async function connectJin10(url: string, token: string, requestGapMs: number) {
   const client = new Client({ name: "news-collector", version: "1.0.0" });
   const transport = new StreamableHTTPClientTransport(new URL(url), {
     requestInit: { headers: { Authorization: `Bearer ${token}` } },
@@ -44,7 +59,7 @@ export async function connectJin10(url: string, token: string) {
     return payload.data;
   };
 
-  return { fetchPage, close: () => client.close() };
+  return { fetchPage: throttle(fetchPage, requestGapMs), close: () => client.close() };
 }
 
 export function toItem(tool: ListTool, raw: RawItem): NewsItem | null {

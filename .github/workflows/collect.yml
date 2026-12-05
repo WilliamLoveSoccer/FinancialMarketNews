@@ -36,9 +36,7 @@ jobs:
         # Also runs when one source failed, so the successful one is still saved.
         if: ${{ !cancelled() }}
         run: |
-          for dir in jin10 marketWatch; do
-            if [ -d "$dir" ]; then git add "$dir"; fi
-          done
+          if [ -d data ]; then git add data; fi
           if git diff --cached --quiet; then
             echo "Nothing new."
             exit 0

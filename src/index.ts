@@ -20,9 +20,9 @@ async function jin10() {
   const token = process.env.JIN10_MCP_TOKEN;
   if (!token) throw new Error("JIN10_MCP_TOKEN is not set");
   const url = process.env.JIN10_MCP_URL || "https://mcp.jin10.com/mcp";
-  const store = new DayStore(path.join(root, "jin10"), "金十数据");
+  const store = new DayStore(path.join(root, "data", "jin10"), "金十数据");
   const cutoff = new Date(Date.now() - num("LOOKBACK_HOURS", 12) * 3_600_000);
-  const connection = await connectJin10(url, token);
+  const connection = await connectJin10(url, token, num("JIN10_REQUEST_DELAY_MS", 3000));
   try {
     const streams: [ListTool, number][] = [
       ["list_flash", num("JIN10_FLASH_MAX_PAGES", 20)],
@@ -44,7 +44,7 @@ async function jin10() {
 }
 
 async function marketWatch() {
-  const store = new DayStore(path.join(root, "marketWatch"), "MarketWatch");
+  const store = new DayStore(path.join(root, "data", "marketWatch"), "MarketWatch");
   for (const url of FEEDS) {
     await task(`marketWatch ${url}`, async () => {
       const added = await store.add(await fetchFeed(url));

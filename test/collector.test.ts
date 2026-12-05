@@ -10,7 +10,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 import { z } from "zod";
 import { DayStore } from "../src/store.ts";
-import { collectNew, toItem, type FetchPage } from "../src/sources/jin10.ts";
+import { collectNew, throttle, toItem, type FetchPage } from "../src/sources/jin10.ts";
 import { parseFeed } from "../src/sources/marketwatch.ts";
 
 const flash = (time: string, content: string) => ({
@@ -52,6 +52,19 @@ test("pagination stops at saved items, never saves a half batch, reports the cap
     return pages(t, cursor);
   };
   await assert.rejects(collectNew(failing, "list_flash", new DayStore(dir, "x"), { maxPages: 10, cutoff }), /quota/);
+});
+
+test("spaces out consecutive requests, including after a failure", async () => {
+  const starts: number[] = [];
+  const slow = throttle(async () => {
+    starts.push(Date.now());
+    if (starts.length === 2) throw new Error("limit");
+    return { items: [] };
+  }, 100);
+  await slow("list_flash");
+  await assert.rejects(slow("list_flash"), /limit/);
+  await slow("list_news");
+  assert.ok(starts[1] - starts[0] >= 95 && starts[2] - starts[1] >= 95);
 });
 
 const XML = `<?xml version="1.0" encoding="UTF-8"?>
@@ -97,6 +110,7 @@ test("end to end: real script against a local mock MCP server", async () => {
         ...process.env,
         NEWS_OUTPUT_DIR: dir,
         JIN10_MCP_TOKEN: "test-token",
+        JIN10_REQUEST_DELAY_MS: "50",
         JIN10_MCP_URL: `http://127.0.0.1:${(http.address() as { port: number }).port}/mcp`,
       },
     });
@@ -104,8 +118,8 @@ test("end to end: real script against a local mock MCP server", async () => {
     assert.match(stdout, /list_news: \+1/);
     assert.match(stdout, /marketWatch: \+1/);
     assert.ok(seenAuth.every((a) => a === "Bearer test-token"));
-    console.log(await readFile(path.join(dir, "jin10", "2026-12-05.md"), "utf8"));
-    console.log(await readFile(path.join(dir, "marketWatch", "2026-12-04.md"), "utf8"));
+    console.log(await readFile(path.join(dir, "data", "jin10", "2026-12-05.md"), "utf8"));
+    console.log(await readFile(path.join(dir, "data", "marketWatch", "2026-12-04.md"), "utf8"));
   } finally {
     http.closeAllConnections();
     http.close();
