@@ -1,0 +1,50 @@
+name: collect-news
+
+on:
+  schedule:
+    # Every 30 minutes. Off the :00/:30 marks, where GitHub's scheduler is most congested.
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-news
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci --no-audit --no-fund
+
+      - name: Collect
+        run: npm run collect
+        env:
+          JIN10_MCP_TOKEN: ${{ secrets.JIN10_MCP_TOKEN }}
+
+      - name: Commit new items
+        # Also runs when one source failed, so the successful one is still saved.
+        if: ${{ !cancelled() }}
+        run: |
+          for dir in jin10 marketWatch; do
+            if [ -d "$dir" ]; then git add "$dir"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "news: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase
+          git push
