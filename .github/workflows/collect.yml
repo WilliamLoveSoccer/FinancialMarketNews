@@ -1,9 +1,7 @@
 name: collect-news
 
 on:
-  schedule:
-    # Every 30 minutes. Off the :00/:30 marks, where GitHub's scheduler is most congested.
-    - cron: "10,40 * * * *"
+  # Triggered every 30 minutes by cron-job.org through the workflow_dispatch API (see README).
   workflow_dispatch:
 
 permissions:
