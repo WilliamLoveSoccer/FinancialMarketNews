@@ -106,12 +106,12 @@ Search for each item. What to find, and a note where the definition matters.
 | US high-yield spread | Option-adjusted spread, percent, daily | |
 | Canada 2Y, 5Y and 10Y yields | Government of Canada benchmark yields, percent, daily | Check the observation date: a 12/2 value was once reported as 12/4 |
 | Fed and BoC rate-move odds | Market-implied odds for the next move | Write the page's update time; it can be older than that day's data |
-| WTI and Brent oil | USD per barrel, daily spot | Same-day moves come from the news summaries |
+| WTI and Brent oil | USD per barrel, daily spot | Same-day moves come from the news summary |
 | Gold spot | USD per ounce | Not GLD. Always label which one you use. Score a decision on the instrument it was priced on |
 | Gold implied volatility (GVZ) | Index level, daily | The Gold report uses it to size its ranges |
 | Gold ETF holdings and flows | Latest published holdings and flows | Label the date |
 | S&P 500 forward P/E | Forward 12 months, latest weekly figure | |
-| Exchange holiday calendar | NYSE and TSX holidays and early closes | The snapshot step and the news summaries step use it |
+| Exchange holiday calendar | NYSE and TSX holidays and early closes | The snapshot step and the news summary step use it |
 | Release calendars | US: FOMC, BEA, BLS, ISM. Canada: StatCan, BoC | |
 | Key releases | US jobs, CPI, GDP, ISM PMI; Canada jobs, CPI, GDP. The official release, with consensus and prior | ISM Manufacturing is on the 1st business day and Services on the 3rd, at 10:00 ET |
 | Earnings calendar | Large companies reporting in the window | |

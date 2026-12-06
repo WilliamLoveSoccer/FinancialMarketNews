@@ -27,7 +27,7 @@ Answer for S&P 500, Canadian equity and gold separately, then give the overall a
 
 ## Required reading (before any answer)
 
-Read all of these in full, every run: the latest Daily Brief; the latest final US, Canada and Gold reports and their audits; the three pre-decision updates written today; the newest weekly report, including how it scored past decisions. The reports are inputs, not conclusions. The page states what each one concluded and where this page disagrees. If any is missing, unfinished or old, say which one and its date on the page. Never skip one silently. Follow any 更正 line. Check an audit finding that matters before relying on it, never rest on a figure shown to be wrong, and say in 第一步 which findings affect this decision (or none). If a market's pre-decision update is missing, say that market's news is only as of its last summaries.
+Read all of these in full, every run: the latest Daily Brief; the latest final US, Canada and Gold reports and their audits; the three pre-decision updates written today; the newest weekly report, including how it scored past decisions. The reports are inputs, not conclusions. The page states what each one concluded and where this page disagrees. If any is missing, unfinished or old, say which one and its date on the page. Never skip one silently. Follow any 更正 line. Check an audit finding that matters before relying on it, never rest on a figure shown to be wrong, and say in 第一步 which findings affect this decision (or none). If a market's pre-decision update is missing, say that market's news is only as of the last news summary.
 
 ## Five layers (answer in order, every day)
 
