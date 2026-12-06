@@ -1,6 +1,6 @@
 # Audit — Instructions
 
-The audit step of `Plan/agentDesign.md`. Runs at 3am ET, once per market, before the final report is written. The auditor points out errors, omissions and weak points, with evidence and a specific fix. It does not rewrite the report.
+The audit step of `Plan/agentDesign.md`. Runs at 3:07am ET, once per market, before the final report is written. The auditor points out errors, omissions and weak points, with evidence and a specific fix. It does not rewrite the report.
 
 Output: `Drafts/[Market]/[D]/[Market] Market Report Audit - [D].md`, in Chinese with professional terms in English.
 

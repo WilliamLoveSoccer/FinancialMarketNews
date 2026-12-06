@@ -43,16 +43,16 @@ An input counts as **missing** when its file is absent or its last line is not `
 
 | ID | When | Step | Model | Instructions | Reads | Writes | If an input is missing |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| S1 | D, 10pm | Data snapshot | Sonnet | [Getting Market Data](../Instructions/Getting%20Market%20Data%20Instructions.md) | Google Sheet | `Drafts/Data/Data Snapshot - [D].md` | Writes an incomplete file |
-| S1b | D, 10:30pm | Watchlist | Sonnet | [Watchlist](../Instructions/Watchlist%20Instructions.md) | The latest earlier watchlist, the previous trading day's US final report, snapshot status lines, fresh sources | `Watchlist/US/[D]-watchlist.md`, a new file each run | Runs on what exists and says so in its 今日变化 section |
-| S2 | D, 11pm | News summary (single agent) | Sonnet | [News Summary](../Instructions/News%20Summary%20Instructions.md) | Web; snapshot status only | `Drafts/News/[D]/News Summary - [D].md` | Writes an incomplete file |
-| S3 | D+1, 1am | Draft report, per market | Sonnet | [US](../Instructions/US%20Market%20Report%20Instructions.md), [Canada](../Instructions/Canada%20Market%20Report%20Instructions.md), [Gold](../Instructions/Gold%20Market%20Report%20Instructions.md) | Snapshot, news summary, the watchlist for D | `Drafts/[Market]/[D]/[Market] Market Report - [D] - Draft.md` | See Handoffs |
-| S4 | D+1, 3am | Audit, per market | Opus | [Audit](../Instructions/Audit%20Instructions.md) | Draft, snapshot, summary, original sources | `Drafts/[Market]/[D]/[Market] Market Report Audit - [D].md` | See Handoffs |
-| S5 | D+1, 4am | Final report, per market | Opus | Same market report instructions as S3 | Draft, audit | `Market Reports/[Market]/[Market] Market Report - [D].md` and `Drafts/[Market]/[D]/[Market] Source Notes - [D].md` | See Handoffs |
-| S6 | D+1, 5am | Daily Brief | Sonnet | [Daily Brief](../Instructions/Daily%20Brief%20Instructions.md) | Three final reports, audits, source notes | `Daily Brief/Daily Brief - [D].md` | See Handoffs |
-| S7 | Next trading day, 9:30am | Pre-decision update, per market | Sonnet | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) (its pre-decision section) | News summaries, new news and prices | `Drafts/[Market]/[D]/[Market] Pre-decision Update - [D].md` | See Handoffs |
+| S1 | D, 10:07pm | Data snapshot | Sonnet | [Getting Market Data](../Instructions/Getting%20Market%20Data%20Instructions.md) | Google Sheet | `Drafts/Data/Data Snapshot - [D].md` | Writes an incomplete file |
+| S1b | D, 10:37pm | Watchlist | Sonnet | [Watchlist](../Instructions/Watchlist%20Instructions.md) | The latest earlier watchlist, the previous trading day's US final report, snapshot status lines, fresh sources | `Watchlist/US/[D]-watchlist.md`, a new file each run | Runs on what exists and says so in its 今日变化 section |
+| S2 | D, 11:07pm | News summary (single agent) | Sonnet | [News Summary](../Instructions/News%20Summary%20Instructions.md) | Web; snapshot status only | `Drafts/News/[D]/News Summary - [D].md` | Writes an incomplete file |
+| S3 | D+1, 1:07am | Draft report, per market | Sonnet | [US](../Instructions/US%20Market%20Report%20Instructions.md), [Canada](../Instructions/Canada%20Market%20Report%20Instructions.md), [Gold](../Instructions/Gold%20Market%20Report%20Instructions.md) | Snapshot, news summary, the watchlist for D | `Drafts/[Market]/[D]/[Market] Market Report - [D] - Draft.md` | See Handoffs |
+| S4 | D+1, 3:07am | Audit, per market | Opus | [Audit](../Instructions/Audit%20Instructions.md) | Draft, snapshot, summary, original sources | `Drafts/[Market]/[D]/[Market] Market Report Audit - [D].md` | See Handoffs |
+| S5 | D+1, 4:07am | Final report, per market | Opus | Same market report instructions as S3 | Draft, audit | `Market Reports/[Market]/[Market] Market Report - [D].md` and `Drafts/[Market]/[D]/[Market] Source Notes - [D].md` | See Handoffs |
+| S6 | D+1, 5:07am | Daily Brief | Sonnet | [Daily Brief](../Instructions/Daily%20Brief%20Instructions.md) | Three final reports, audits, source notes | `Daily Brief/Daily Brief - [D].md` | See Handoffs |
+| S7 | Next trading day, 9:23am | Pre-decision update, per market | Sonnet | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) (its pre-decision section) | News summaries, new news and prices | `Drafts/[Market]/[D]/[Market] Pre-decision Update - [D].md` | See Handoffs |
 | S8 | Next trading day, 10:10am | Position Decision | Opus (plus a separate challenger agent) | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) | Final reports, Daily Brief, updates | `Position Decision/Position Decision - [decision day].md` | See Handoffs |
-| S9 | Saturday, 6am | Weekly Review | Sonnet | [Weekly Report](../Instructions/Weekly%20Report%20Instructions.md) | The week's final reports, briefs, audits, decisions | `Weekly Reports/Weekly Report - [Date].md` | See Handoffs |
+| S9 | Saturday, 6:07am | Weekly Review | Sonnet | [Weekly Report](../Instructions/Weekly%20Report%20Instructions.md) | The week's final reports, briefs, audits, decisions | `Weekly Reports/Weekly Report - [Date].md` | See Handoffs |
 
 Reports run only for days the market traded (see the trading-day gate). Step names above are the ones the instruction files use.
 
@@ -74,7 +74,7 @@ These steps collect the inputs for the Daily Market Report.
 ## Watchlist (S1b)
 A persistent checklist of what could move the market, grouped by driver, with readings, arrows and trigger levels. There are no traffic lights or overall score.
 
-- A single Sonnet agent, no subagents, runs at 10:30pm, after the snapshot.
+- A single Sonnet agent, no subagents, runs at 10:37pm, after the snapshot.
 - It reads the US final report for the previous trading day, so the watchlist follows the latest finished analysis, and then updates the watchlist from fresh sources and the snapshot.
 - Only the US watchlist exists now. Canada and Gold follow later with the same rules, each in its own folder.
 - Every run writes a new dated file, `Watchlist/US/[D]-watchlist.md`: a full copy of the latest earlier file with only the changed items updated. The list is not rebuilt each day, and a section at the top lists the day's changes, so the files can be compared day to day. The last line of the file is the status of that run.
@@ -104,7 +104,7 @@ Because the markets run in sequence, S4 and S5 have about 20 minutes per market 
     - Writes source notes: failed, doubtful, matched and new sources, with evidence.
 
 ## Daily Brief (S6)
-Runs once, after all three markets finish or at 5am, whichever comes first.
+Runs once, after all three markets finish or at 5:07am, whichever comes first.
 
 - Combines the three final reports into one short brief.
 

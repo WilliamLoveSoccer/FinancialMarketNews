@@ -1,6 +1,6 @@
 # Watchlist — Instructions
 
-The watchlist step (S1b of `Plan/agentDesign.md`). Claude Sonnet runs it as one agent, with no subagents, at 10:30pm ET on trading day D, after the data snapshot. Will can also run it by hand at any time, or ask for an update in any chat; whoever updates a watchlist follows the rules below. Edit these rules and the next update follows them.
+The watchlist step (S1b of `Plan/agentDesign.md`). Claude Sonnet runs it as one agent, with no subagents, at 10:37pm ET on trading day D, after the data snapshot. Will can also run it by hand at any time, or ask for an update in any chat; whoever updates a watchlist follows the rules below. Edit these rules and the next update follows them.
 
 Output: `Watchlist/US/[D]-watchlist.md`, a new file every run. Each file is a full copy of the latest earlier file with the day's changes applied, so the list itself does not need to be redone each day, and comparing two files shows what changed. Today only the US watchlist exists. Canada and Gold get their own folders later (`Watchlist/Canada/`, `Watchlist/Gold/`), with the same rules.
 
@@ -10,7 +10,7 @@ Keeps the watchlist current. A watchlist is a checklist of what could move the m
 
 ## When it runs
 
-Weekdays at 10:30pm ET, as its own scheduled step, with no push notification. D is today's date in ET. Will can run it by hand whenever important news breaks, or ask in any chat ("update the watchlist, because of X"). A manual update follows these same rules, goes into 今日变化 with its date and time, and is marked "requested by Will".
+Weekdays at 10:37pm ET, as its own scheduled step, with no push notification. D is today's date in ET. Will can run it by hand whenever important news breaks, or ask in any chat ("update the watchlist, because of X"). A manual update follows these same rules, goes into 今日变化 with its date and time, and is marked "requested by Will".
 
 ## What a run does
 

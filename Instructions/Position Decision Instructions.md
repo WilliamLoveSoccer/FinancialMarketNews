@@ -10,9 +10,9 @@ Runs at 10:10 ET on trading days and follows this page. Output: `Position Decisi
 - Living cash is already set aside. Do not discuss it.
 - Holdings and trades are not tracked. Always assume nothing has been bought. Never infer or accumulate past purchases.
 
-## Pre-decision update (9:30 ET)
+## Pre-decision update (9:23 ET)
 
-A separate run writes one file per market, `Drafts/[Market]/[D]/[Market] Pre-decision Update - [D].md`, where D is the trading day of the latest reports (not the day the update runs). Each says what changed since the last news summaries ran. It covers overnight and weekend news, 8:30 releases against consensus, and current prices with times. Same claim format as the News Summary Instructions. It reports changes only and gives no view. It ends with a status line.
+A separate run writes one file per market, `Drafts/[Market]/[D]/[Market] Pre-decision Update - [D].md`, where D is the trading day of the latest reports (not the day the update runs). Each says what changed since the last news summary ran. It covers overnight and weekend news, 8:30 releases against consensus, and current prices with times. Same claim format as the News Summary Instructions. It reports changes only and gives no view. It ends with a status line.
 
 ## The two daily questions
 
