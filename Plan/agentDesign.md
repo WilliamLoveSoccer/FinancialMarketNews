@@ -14,7 +14,7 @@ This design says who does what, when, with which inputs and outputs, and why. It
 ## Timing and Dates
 All times are America/Toronto (ET). Clock times are start times. A step starts at its time with the inputs that exist and does not wait for a late one; the Handoffs table says what happens then.
 
-- **D** is the trading day being reported. The data snapshot, news summary, market reports and Daily Brief file under D, even when they run after midnight. Every scheduled task works out D from its own start time, because no orchestrator hands it over, and passes D to its main agent and subagents, so a later step never has to guess it. A manual run may be given D in its start message, which then wins.
+- **D** is the trading day being reported. The data snapshot, news summary, market reports and Daily Brief file under D, even when they run after midnight. Every scheduled task works out D from its own start time, because no orchestrator hands it over. A manual run may be given D in its start message, which then wins.
     - S1, S1b and S2 (Monday to Friday, evening): today's date in ET.
     - S3 to S6 (Tuesday to Saturday, after midnight): yesterday's date in ET. If D was a holiday or closed day, the snapshot's `Closed:` and `Status` lines stop the step (see the trading-day gate).
     - S7 and S8: the most recent weekday before today whose snapshot exists and is not `skipped`, the trading day of the latest reports.
@@ -46,19 +46,19 @@ An input counts as **missing** when its file is absent or its last line is not `
 | S1 | D, 10:07pm | Data snapshot | Sonnet | [Getting Market Data](../Instructions/Getting%20Market%20Data%20Instructions.md) | Google Sheet | `Drafts/Data/Data Snapshot - [D].md` | Writes an incomplete file |
 | S1b | D, 10:37pm | Watchlist | Sonnet | [Watchlist](../Instructions/Watchlist%20Instructions.md) | The latest earlier watchlist, the previous trading day's US final report, snapshot status lines, fresh sources | `Watchlist/US/[D]-watchlist.md`, a new file each run | Runs on what exists and says so in its 今日变化 section |
 | S2 | D, 11:07pm | News summary | Sonnet | [News Summary](../Instructions/News%20Summary%20Instructions.md) | Web; snapshot status only | `Drafts/News/[D]/News Summary - [D].md` | Writes an incomplete file |
-| S3 | D+1, 1:07am | Draft report, per market | Sonnet | [US](../Instructions/US%20Market%20Report%20Instructions.md), [Canada](../Instructions/Canada%20Market%20Report%20Instructions.md), [Gold](../Instructions/Gold%20Market%20Report%20Instructions.md) | Snapshot, news summary, the watchlist for D | `Drafts/[Market]/[D]/[Market] Market Report - [D] - Draft.md` | See Handoffs |
-| S4 | D+1, 3:07am | Audit, per market | Opus | [Audit](../Instructions/Audit%20Instructions.md) | Draft, snapshot, summary, original sources | `Drafts/[Market]/[D]/[Market] Market Report Audit - [D].md` | See Handoffs |
-| S5 | D+1, 4:07am | Final report, per market | Opus | Same market report instructions as S3 | Draft, audit | `Market Reports/[Market]/[Market] Market Report - [D].md` and `Drafts/[Market]/[D]/[Market] Source Notes - [D].md` | See Handoffs |
-| S6 | D+1, 5:07am | Daily Brief | Sonnet | [Daily Brief](../Instructions/Daily%20Brief%20Instructions.md) | Three final reports, audits, source notes | `Daily Brief/Daily Brief - [D].md` | See Handoffs |
-| S7 | Next trading day, 9:23am | Pre-decision update, per market | Sonnet | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) (its pre-decision section) | News summaries, new news and prices | `Drafts/[Market]/[D]/[Market] Pre-decision Update - [D].md` | See Handoffs |
+| S3 | D+1: US 1:07am, Canada 1:11am, Gold 1:15am | Draft report, one run per market | Sonnet | [US](../Instructions/US%20Market%20Report%20Instructions.md), [Canada](../Instructions/Canada%20Market%20Report%20Instructions.md), [Gold](../Instructions/Gold%20Market%20Report%20Instructions.md) | Snapshot, news summary, the watchlist for D | `Drafts/[Market]/[D]/[Market] Market Report - [D] - Draft.md` | See Handoffs |
+| S4 | D+1: US 3:07am, Canada 3:11am, Gold 3:15am | Audit, one run per market | Opus | [Audit](../Instructions/Audit%20Instructions.md) | Draft, snapshot, summary, original sources | `Drafts/[Market]/[D]/[Market] Market Report Audit - [D].md` | See Handoffs |
+| S5 | D+1: US 4:07am, Canada 4:11am, Gold 4:15am | Final report, one run per market | Opus | Same market report instructions as S3 | Draft, audit | `Market Reports/[Market]/[Market] Market Report - [D].md` and `Drafts/[Market]/[D]/[Market] Source Notes - [D].md` | See Handoffs |
+| S6 | D+1, 5:17am | Daily Brief | Sonnet | [Daily Brief](../Instructions/Daily%20Brief%20Instructions.md) | Three final reports, audits, source notes | `Daily Brief/Daily Brief - [D].md` | See Handoffs |
+| S7 | Next trading day, 9:23am | Pre-decision update, one run for all three markets | Sonnet | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) (its pre-decision section) | News summaries, new news and prices | `Drafts/[Market]/[D]/[Market] Pre-decision Update - [D].md` | See Handoffs |
 | S8 | Next trading day, 10:10am | Position Decision | Opus (plus a separate challenger agent) | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) | Final reports, Daily Brief, updates | `Position Decision/Position Decision - [decision day].md` | See Handoffs |
 | S9 | Saturday, 6:07am | Weekly Review | Sonnet | [Weekly Report](../Instructions/Weekly%20Report%20Instructions.md) | The week's final reports, briefs, audits, decisions | `Weekly Reports/Weekly Report - [Date].md` | See Handoffs |
 
 Reports run only for days the market traded (see the trading-day gate). Step names above are the ones the instruction files use.
 
-**Main agents.** S3, S4, S5 and S7 each run as a main agent that starts subagents and checks their status lines. The main agent is always Sonnet. The Model column is the subagent's model, one subagent per open market. Subagents start with a fresh context holding only their own task. The main agent's rules are in [Market Steps Main Agent](../Instructions/Market%20Steps%20Main%20Agent%20Instructions.md). S1, S1b and S2 each run as one main agent.
+**Runs.** Every step is one agent run. S3, S4 and S5 are three runs each, one per market, so each run starts with a fresh context holding only its own market and step; the nine runs have no dispatcher and no per-market subagents. Their shared rules (gate, commit) are in [Market Run Rules](../Instructions/Market%20Run%20Rules%20Instructions.md). S1, S1b, S2, S6 and S7 are each one run; S7 covers all three markets in turn.
 
-**Subagents.** Subagents are allowed. The main agent should follow the rule to spin up required subagents. For other cases, the main agent decides for itself whether to start subagents. 
+**Subagents.** A step uses subagents only where this design or the step's Instructions say so (the S8 challenger and the S9 weekly review). Otherwise an agent may use one for a narrow helper job, such as a `web-fetch` agent to read a page, but never to split a step by market.
 
 ## Data Snapshot and News Summary (S1, S2)
 These steps collect the inputs for the Daily Market Report.
@@ -83,11 +83,11 @@ A persistent checklist of what could move the market, grouped by driver, with re
 - It does not run if the snapshot says the US is closed. The Friday run also does the weekly review of the list.
 
 ## Daily Market Report (S3 to S5)
-The system is divided by market: US, Canada and Gold. Each market runs the same workflow, starting from the snapshot and news summary above. Each market's subagent picks out what matters for its market from the shared news summary.
+The system is divided by market: US, Canada and Gold. Each market runs the same workflow, starting from the snapshot and news summary above. Each market's run picks out what matters for its market from the shared news summary.
 
-In each of S3, S4 and S5, a main agent starts the subagents one at a time, in the order US, Canada, Gold, to stay under rate limits. Each subagent has a time limit set in the main agent instructions. A market that fails or times out does not stop the next one. The three markets are independent of each other, so a subagent never sees another market's files. Steps S3, S4 and S5 are separate sessions at their own clock times, each with a new main agent, so the auditor never inherits the drafter's context.
+S3, S4 and S5 each run three times, once per market, starting a few minutes apart (see the Steps table) only to spread the load. The runs have no time limit. A market that fails does not affect the others. The three markets are independent of each other, so a run never sees another market's files. Steps S3, S4 and S5 are separate sessions at their own clock times, so the auditor never inherits the drafter's context.
 
-Because the markets run in sequence, S4 and S5 have about 20 minutes per market inside their one-hour slots. If audits or final reports often time out, space the clock times further apart.
+The Daily Brief starts at 5:17am, an hour after the last final report starts (Gold, 4:15am).
 
 - **S3 Draft report**
     - Reads the snapshot, the summary and the watchlist for D (the file S1b wrote that evening). Trusts the snapshot's and summary's numbers and news unless a row is marked stale or missing.
@@ -106,12 +106,12 @@ Because the markets run in sequence, S4 and S5 have about 20 minutes per market 
     - Writes source notes: failed, doubtful, matched and new sources, with evidence.
 
 ## Daily Brief (S6)
-Runs once, after all three markets finish or at 5:07am, whichever comes first.
+Runs once, after all three markets finish or at 5:17am, whichever comes first.
 
 - Combines the three final reports into one short brief.
 
 ## Daily Position Decision Report (S7, S8)
-- **S7 Pre-decision update:** run like S3 to S5, one subagent per open market, one at a time. It collects, for each market, what changed since the news summary ran: overnight news, 8:30 releases, current prices.
+- **S7 Pre-decision update:** one agent, no subagents, does the open markets one at a time in the order US, Canada, Gold, with no time limit; the Position Decision starts at 10:10 with whatever updates exist. It collects, for each market, what changed since the news summary ran: overnight news, 8:30 releases, current prices.
 - **S8 Decision:** reads the final reports, the Daily Brief and the updates. A separate agent argues against the draft decision in both directions before it is final. 10:10 allows for 10:00 data releases.
 
 ## Handoffs and Failures
@@ -123,14 +123,14 @@ Each step checks its inputs before starting. "Missing" is defined under Status l
 | Snapshot says a market is closed | Steps for that market do not run; the Daily Brief names it as closed |
 | News summary missing | The draft step stops and writes the draft file with only the status line and reason |
 | Watchlist for D missing, or its last line is not `Status: complete` | The draft step continues and says so in the draft |
-| Draft missing | The main agent skips that market's audit or final report subagent and writes the output file with only a status line saying why |
+| Draft missing | That market's audit or final report run writes its output file with only a status line saying why |
 | Audit missing or incomplete | The final report step publishes with "未经审计" at the top |
 | A final report missing | The Daily Brief and Position Decision publish and name it |
 | Pre-decision update missing | The Position Decision says its news is only as of the news summary |
 
 Git and reruns:
 
-- Each step pulls the latest repo before reading, writes only its own files, and pushes when done. In S3 to S5 and S7 only the main agent commits and pushes, after each market, so a later failure never loses finished work.
+- Each step pulls the latest repo before reading, writes only its own files, and pushes when done. Each run commits and pushes only its own files; S7, which covers three markets, pushes after each one, so a later failure never loses finished work.
 - If a push is rejected, pull with rebase and push once more. If it still fails, say so in the status line.
 - A step may be rerun. It replaces its own file only with a complete result or a newer reading, and never touches another step's files.
 
@@ -185,7 +185,7 @@ Reads the week's final reports, Daily Briefs, audits and position decisions.
     - Daily Brief Instructions.md
     - Watchlist Instructions.md
     - Position Decision Instructions.md (also covers the pre-decision update)
-    - Market Steps Main Agent Instructions.md (main agent for S3, S4, S5 and S7)
+    - Market Run Rules Instructions.md (shared run rules for S3, S4 and S5)
     - Weekly Report Instructions.md
 - code
     - News collector: Jin10 news, saved to code/data/jin10 every 30 minutes

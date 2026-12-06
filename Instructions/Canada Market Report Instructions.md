@@ -1,6 +1,6 @@
 # Canada Market Report — Instructions
 
-How the Canada market report is written. The draft step and the final report step of `Plan/agentDesign.md` both follow this page.
+How the Canada market report is written. The draft step and the final report step of `Plan/agentDesign.md` both follow this page. Each is one run for this market only; the run rules (gate, commit) are in `Instructions/Market Run Rules Instructions.md`.
 
 - **Files**: draft at `Drafts/Canada/[D]/Canada Market Report - [D] - Draft.md`; final at `Market Reports/Canada/Canada Market Report - [D].md`. D is the trading day reported. End each file with `Status: complete` or `Status: incomplete - <reason>`.
 - **Inputs (draft step)**: the data snapshot, the shared news summary for D, which covers all markets: use what matters for this market, and the watchlist for D (`Watchlist/US/[D]-watchlist.md`; Canada and Gold lists will follow). Use the watchlist as a checklist of what could move the market, and cover its items where they matter for this market. Trust the snapshot's and summary's numbers and news unless a snapshot row is marked stale or missing. Check the as-of date on the watchlist's readings. If D's file is missing, say so; do not use an older file. Search again only to settle that or to fill a major gap. If the summary is missing, say so and stop.
