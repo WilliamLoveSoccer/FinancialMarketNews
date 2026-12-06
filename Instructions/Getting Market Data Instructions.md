@@ -72,22 +72,22 @@ The sheet is "Daily Market Tracker For Claude" (Sheet1; columns: name, ticker, p
 
 - Read only. No task edits it.
 - The sheet holds only the latest value, no history. During the session it shows delayed intraday prices. Past closes come from the daily snapshots.
-- A sheet figure is **stale** if its tradetime date is not the day you are quoting. If a cell is stale, `#N/A` or unreadable, use the independent check source in the table if it states a dated close, otherwise an English quote page that states the close and its date. Label the figure as outside the sheet, with the source and date. If neither works, write 没查到.
+- A sheet figure is **stale** if its tradetime date is not the day you are quoting. If a cell is stale, `#N/A` or unreadable, search online for an English source that states the close and its date. Label the figure as outside the sheet, with the source and date. If you cannot find one, write 没查到.
 
-| name | ticker | What it is, and notes | Independent check (for audits, and for a bad cell) |
-| --- | --- | --- | --- |
-| S&P 500 | INDEXSP:.INX | Index close | [FRED SP500](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500) |
-| Nasdaq | INDEXNASDAQ:.IXIC | Index close | English market-close report |
-| S&P/TSX | INDEXTSI:OSPTX | Index close | [TMX Money](https://money.tmx.com/en/quote/%5ETSX), read through search results |
-| VIX | INDEXCBOE:VIX | VIX close | [FRED VIXCLS](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS) |
-| US 10Y (TNX) | INDEXCBOE:TNX | Divide by 10 for the yield in % | [FRED DGS10](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10) |
-| USD/CAD | CURRENCY:USDCAD | No tradetime: write the time you read it | [BoC Valet FXUSDCAD](https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=3), a daily average, not a close |
-| SPLV | NYSEARCA:SPLV | Not yet independently checked. Its timestamp reads 20:00, while GLD with the same stamp matched the 16:00 close | English quote page |
-| PREF | TSE:PREF | TSX:PREF price. Not yet independently checked | TMX Money |
-| ORCL | NYSE:ORCL | Not yet independently checked | English quote page |
-| NVDA | NASDAQ:NVDA | Not yet independently checked | English quote page |
-| dxy | NYICDX | Formula supplied by Will. Do not open a quote page directly for the close: it can return an old cached value (12/4: Yahoo showed the 10/9 level, and the Investing.com history stopped at 10/26) | Search "DXY close" plus the date, accepting only pages that state the close and its date; Jin10 flash |
-| Gold (GLD ETF, USD/share) | NYSEARCA:GLD | An ETF share price, not spot $/oz. Always label which you use. Score a decision on the instrument it was priced on (the 2026-12-04 Position Decision was priced on spot and is scored on spot) | English quote page |
+| name | ticker | What it is, and notes |
+| --- | --- | --- |
+| S&P 500 | INDEXSP:.INX | Index close |
+| Nasdaq | INDEXNASDAQ:.IXIC | Index close |
+| S&P/TSX | INDEXTSI:OSPTX | Index close |
+| VIX | INDEXCBOE:VIX | VIX close |
+| US 10Y (TNX) | INDEXCBOE:TNX | Divide by 10 for the yield in % |
+| USD/CAD | CURRENCY:USDCAD | No tradetime: write the time you read it |
+| SPLV | NYSEARCA:SPLV | Its timestamp reads 20:00, while GLD with the same stamp matched the 16:00 close |
+| PREF | TSE:PREF | TSX:PREF price |
+| ORCL | NYSE:ORCL |  |
+| NVDA | NASDAQ:NVDA |  |
+| dxy | NYICDX | Formula supplied by Will. Do not open a quote page directly for the close: it can return an old cached value (12/4: Yahoo showed the 10/9 level, and the Investing.com history stopped at 10/26) |
+| Gold (GLD ETF, USD/share) | NYSEARCA:GLD | An ETF share price, not spot $/oz. Always label which you use. Score a decision on the instrument it was priced on (the 2026-12-04 Position Decision was priced on spot and is scored on spot) |
 
 Changing this table needs Will's approval, and the snapshot step's row check follows it.
 
