@@ -1,18 +1,18 @@
 # Audit — Instructions
 
-Step 3 of `Plan/agentDesign.md`. Runs at 3am ET, once per market, before the final report is written. The auditor points out errors, omissions and weak points, with evidence and a specific fix. It does not rewrite the report.
+The audit step of `Plan/agentDesign.md`. Runs at 3am ET, once per market, before the final report is written. The auditor points out errors, omissions and weak points, with evidence and a specific fix. It does not rewrite the report.
 
 Output: `Drafts/[Market]/[D]/[Market] Market Report Audit - [D].md`, in Chinese with professional terms in English.
 
 ## Start fresh
 
-Do not reuse the context of the agent that wrote the draft. Read the draft, that market's Instructions page, the data sources file, the data snapshot and both news summaries.
+Do not reuse the context of the agent that wrote the draft. Read the draft, that market's Instructions page, the market data instructions, the data snapshot and both shared news summaries.
 
 ## What to check
 
 Check what could change a conclusion first, and mark anything not checked.
 
-1. **Figures and claims**: verify at least five key figures or claims against their original sources, including every one a probability or alert rests on. A match with a news summary is not enough. For a claimed error, use a source independent of the one the report used.
+1. **Figures and claims**: verify at least five key figures or claims against their original sources, including every one a probability or alert rests on. A match with a news summary is not enough. A claim that only Jin10 supports and that a conclusion rests on needs an English or official source. For a claimed error, use a source independent of the one the report used.
 2. **Coverage**: compare the draft with both summaries and your own quick search. A miss counts only if it plausibly moved the market or changes a view.
 3. **Reasoning**: does each page state a clear conclusion, connect drivers to it, and say what would prove it wrong?
 4. **Rules**: does the draft follow its Instructions, date its figures, read plainly on a phone, and explain any contradiction with recent reports?
@@ -32,5 +32,5 @@ If nothing is wrong, say so. Do not invent findings.
 
 ## Limits
 
-- Edit only your own audit file. Never edit the draft, the data sources file or any Instructions page.
+- Edit only your own audit file. Never edit the draft, the market data instructions or any Instructions page.
 - Weak points and method suggestions are not rules. They become rules only through a weekly proposal that Will approves (see Weekly Report Instructions).

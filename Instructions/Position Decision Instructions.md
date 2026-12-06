@@ -75,4 +75,4 @@ The page has these sections, in this order. The reader must be able to see how t
 
 Be specific, but keep it readable on a phone: short sentences, plain words, no wide tables, no filler. On the last trading day of the month, add one line at the top: if this month's 定投 has not been bought, today is the day, and what to buy first.
 
-**Data sources**: before fetching any figure, read `Instructions/Data Sources and News Sources Instructions.md` and follow it. Read it only, and note any failed or doubtful source in 第一步. At 10:10 the Google Sheet shows delayed intraday prices: give the time and call them 盘中. The gold 决策价格 is GLD (USD per share). End the file with `Status: complete` or `Status: incomplete - <reason>`.
+**Data sources**: before fetching any figure, read `Instructions/Getting Market Data Instructions.md` and follow it. Read it only, and note any failed or doubtful source in 第一步. At 10:10 the Google Sheet shows delayed intraday prices: give the time and call them 盘中. The gold 决策价格 is GLD (USD per share). End the file with `Status: complete` or `Status: incomplete - <reason>`.

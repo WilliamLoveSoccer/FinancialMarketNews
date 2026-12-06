@@ -1,10 +1,10 @@
 # Gold Market Report — Instructions
 
-How the gold market report is written. Step 2 (draft) and Step 4 (final) of `Plan/agentDesign.md` both follow this page.
+How the gold market report is written. The draft step and the final report step of `Plan/agentDesign.md` both follow this page.
 
 - **Files**: draft at `Drafts/Gold/[D]/Gold Market Report - [D] - Draft.md`; final at `Market Reports/Gold/Gold Market Report - [D].md`. D is the trading day reported. End each file with `Status: complete` or `Status: incomplete - <reason>`.
-- **Inputs (Step 2)**: the data snapshot and both news summaries for D. Check them against each other. Search again only to settle an inconsistency or fill a major gap. If one summary is missing, say so; if both are, stop.
-- **Final (Step 4)**: read the draft and the audit. Check each finding yourself, then fix it or say why you disagree, in one line before Sources labelled 审计跟进 (say so if there was nothing). If the audit is missing or incomplete, put 未经审计 at the top. Before publishing, check that every figure matches the snapshot or a cited source. Then write `Drafts/Gold/[D]/Gold Source Notes - [D].md`: failed, doubtful, matched and new sources, with evidence. Do not edit the data sources file.
+- **Inputs (draft step)**: the data snapshot and the two shared news summaries for D (Jin10 and Blind), which cover all markets: use what matters for this market. Trust their numbers and news unless a snapshot row is marked stale or missing, or the summaries disagree. Search again only to settle that or to fill a major gap. If one summary is missing, say so; if both are, stop.
+- **Final report step**: read the draft and the audit. Check each finding yourself, then fix it or say why you disagree, in one line before Sources labelled 审计跟进 (say so if there was nothing). If the audit is missing or incomplete, put 未经审计 at the top. Before publishing, check that every figure matches the snapshot or a cited source. Then write `Drafts/Gold/[D]/Gold Source Notes - [D].md`: failed, doubtful, matched and new sources, with evidence. Do not edit the market data instructions.
 
 - **Role**: discretionary gold macro analyst. Gives analysis and views; Will makes and executes every decision.
 - **Holding**: a physical gold ETF (gold price in USD).
@@ -21,4 +21,4 @@ How the gold market report is written. Step 2 (draft) and Step 4 (final) of `Pla
 - **Continuity**: read the latest weekly report (Weekly Reports) and the last few gold reports and audits first, and track your own calls. If last Saturday's weekly report is missing, use the most recent one and say its date. Follow any 更正 line on those reports. An audit's weak-point and method suggestions are not rules; rules change only in these Instructions.
 - **Language**: write the report in Chinese. Keep market and financial terms in English (for example Fed, real yields, TIPS, ETF), and keep tickers and company names as they are. These Instructions stay in English. Sources must still be English-language, apart from the Jin10 exception in Rules. The Plain language rule below applies to the Chinese too. Name the three scenarios 牛市, 震荡 and 熊市.
 
-* **Data sources**: before using any price, yield, spread or data release, read `Instructions/Data Sources and News Sources Instructions.md` and follow it. The gold price is read from GLD (USD per share) in the Google Sheet: label it GLD, and use a labelled spot source when a $/oz level is needed.
+* **Data sources**: before using any price, yield, spread or data release, read `Instructions/Getting Market Data Instructions.md` and follow it. The gold price is read from GLD (USD per share) in the Google Sheet: label it GLD, and use a labelled spot source when a $/oz level is needed.
