@@ -3,15 +3,12 @@
 Where to get numbers. There are two kinds:
 
 - **Sheet-tracked data**: prices and closes that the Google Sheet tracks. The sheet is reliable, so take these from it (through the daily snapshot) and nothing else.
-- **Macro data and releases**: rates, spreads, calendars and similar. Each has one pinned source. Stay with it for consistency and to save effort. If it stops being reliable, agents replace it without asking, under the rules in Status and maintenance.
+- **Macro data and releases**: rates, spreads, calendars and similar. The agent searches for these itself. This file only lists which ones to find.
 
 Who reads what:
 
 - **Data snapshot step**: the Data snapshot step section and the Sheet-tracked data section. Ignore the rest.
-- **Every later step that needs a figure**: General rules, Sheet-tracked data, Macro data and Releases and calendars.
-- **Daily Brief and Weekly report**: also Status and maintenance and the two logs.
-
-Source tests date from 2026-12-04 unless noted.
+- **Every later step that needs a figure**: General rules, Sheet-tracked data, Macro data to find, and Macro data rules.
 
 ## Data snapshot step
 
@@ -22,7 +19,7 @@ Output: `Drafts/Data/Data Snapshot - [D].md`
 ### Steps
 
 1. **Pull the repo.** D is given by the orchestrator; if not, it is today's date in ET.
-2. **Trading-day gate.** Check whether NYSE and TSX are open on D (weekend, or the exchange holiday calendar; see the Exchange holiday calendar row in Releases and calendars). Note an early close if there is one.
+2. **Trading-day gate.** Check whether NYSE and TSX are open on D (weekend, or the exchange holiday calendar; search for the NYSE and TSX holiday calendars, see Macro data to find). Note an early close if there is one.
     - US closed → US and Gold are closed. TSX closed → Canada is closed.
     - Both closed: write the file with the title, a `Closed:` line giving each market and the reason, and the last line `Status: skipped - all markets closed`. Stop. Do not read the sheet.
 3. **Read the sheet.** Follow the Sheet-tracked data section. Read all of Sheet1 through the Google Sheets connector. Never edit the sheet.
@@ -65,14 +62,13 @@ For every step except the data snapshot.
 
 - D is the trading day being reported. Steps run after midnight, so "today" is not D. Use the data as of D, and for a later-day step (the decision) the latest data, labelled with its time. If something cannot be found, say so; never guess. Write 没查到; the last dated value may be shown, labelled with its date.
 - Label every figure with the date of the data itself, not the date you fetched it.
-- **Sheet-tracked figures** come from the saved snapshot `Drafts/Data/Data Snapshot - [D].md`, not from reading the sheet again. Past closes also come from earlier snapshots. Steps that run on the next trading day (the pre-decision update and the decision) read the sheet itself.
-- **Macro figures and releases** come from the pinned source in the tables below. While it works, do not search for alternatives.
+- **Sheet-tracked figures** come from the saved snapshot `Drafts/Data/Data Snapshot - [D].md`, not from reading the sheet again. Past closes also come from earlier snapshots. Steps that run on the next trading day (the pre-decision update and the decision) read the sheet themselves.
+- **Macro figures and releases** are found by searching, under Macro data rules.
 - An intraday price is labelled intraday (盘中) with its time. It is never reported as a close.
 - Use the same instrument at both ends of any calculation (day move, weekly window, decision price and scoring).
 - Get official releases (Fed, BoC, StatCan, BLS, SEC and so on) from the official websites.
-- English-language sources only for figures and releases. Jin10 flash items (collected in this repo under `code/data/jin10/`) are allowed only where a table names them.
-- Before writing, check the release calendars below for D, so a scheduled release is not missed. The 12/4 reports missed ISM Services (US) and Q3 GDP (Canada).
-- For an indicator that is not listed, find a source and report it as a new source.
+- English-language sources only for figures and releases. Jin10 flash items (collected in this repo under `code/data/jin10/`) are allowed only as the consensus and prior for a release, and as a same-day gold or oil price labelled preliminary.
+- Before writing, check the release calendars for D, so a scheduled release is not missed. The 12/4 reports missed ISM Services (US) and Q3 GDP (Canada).
 
 ## Sheet-tracked data
 
@@ -97,113 +93,38 @@ The sheet is "Daily Market Tracker For Claude" (Sheet1; columns: name, ticker, p
 | dxy | NYICDX | Formula supplied by Will. Do not open a quote page directly for the close: it can return an old cached value (12/4: Yahoo showed the 10/9 level, and the Investing.com history stopped at 10/26) | Search "DXY close" plus the date, accepting only pages that state the close and its date; Jin10 flash |
 | Gold (GLD ETF, USD/share) | NYSEARCA:GLD | An ETF share price, not spot $/oz. Always label which you use. Score a decision on the instrument it was priced on (the 2026-12-04 Position Decision was priced on spot and is scored on spot) | English quote page |
 
-Changing this table needs Will's approval (see Status and maintenance), and the snapshot step's row check follows it.
+Changing this table needs Will's approval, and the snapshot step's row check follows it.
 
-## Macro data
+## Macro data to find
 
-Each row has one pinned source. Use the standby only when the pinned source cannot be read, is stale, or is clearly wrong, and say so in the report. Status is Pinned (in use), New (changed within the last 2 weeks) or Missing (no stable source yet). Last verified is the date of the latest match in the Source check log; "—" means not yet checked in the log.
+Search for each item. What to find, and a note where the definition matters.
 
-How to read the common sources:
+| Item | What to find | Note |
+| --- | --- | --- |
+| US 2Y yield | Percent, daily | |
+| US 10Y real yield (TIPS) | Percent, daily | |
+| US high-yield spread | Option-adjusted spread, percent, daily | |
+| Canada 2Y, 5Y and 10Y yields | Government of Canada benchmark yields, percent, daily | Check the observation date: a 12/2 value was once reported as 12/4 |
+| Fed and BoC rate-move odds | Market-implied odds for the next move | Write the page's update time; it can be older than that day's data |
+| WTI and Brent oil | USD per barrel, daily spot | Same-day moves come from the news summaries |
+| Gold spot | USD per ounce | Not GLD. Always label which one you use. Score a decision on the instrument it was priced on |
+| Gold implied volatility (GVZ) | Index level, daily | The Gold report uses it to size its ranges |
+| Gold ETF holdings and flows | Latest published holdings and flows | Label the date |
+| S&P 500 forward P/E | Forward 12 months, latest weekly figure | |
+| Exchange holiday calendar | NYSE and TSX holidays and early closes | The snapshot step and the news summaries step use it |
+| Release calendars | US: FOMC, BEA, BLS, ISM. Canada: StatCan, BoC | |
+| Key releases | US jobs, CPI, GDP, ISM PMI; Canada jobs, CPI, GDP. The official release, with consensus and prior | ISM Manufacturing is on the 1st business day and Services on the 3rd, at 10:00 ET |
+| Earnings calendar | Large companies reporting in the window | |
 
-- **FRED**: `https://fred.stlouisfed.org/graph/fredgraph.csv?id=<SERIES>&cosd=YYYY-MM-DD`, with a start date about two weeks back (without one a web tool may only read old data). Take the last row that has a number, and label its date. A value of "." means no data for that day.
-- **BoC Valet**: `https://www.bankofcanada.ca/valet/observations/<SERIES>/json?recent=3`. Take the newest observation, and check its date `d` before quoting. A 12/2 value was once reported as 12/4, and a 2Y figure in the 12/3 report did not match Valet.
+For an item that is not listed and that you need, find it and report it as an extra figure with its source.
 
-"Fresh if" is the latest observation date a normal day gives, counted in business days before D. An older value is stale.
+## Macro data rules
 
-| Indicator | Pinned source | Definition; fresh if | Standby | Status | Last verified |
-| --- | --- | --- | --- | --- | --- |
-| US 10Y real yield (TIPS) | FRED [DFII10](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10) | Percent, daily; within 2 days | [US Treasury real yield curve](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve) (values not yet checked) | Pinned | — |
-| US 2Y yield | FRED [DGS2](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2) | Percent, daily; within 2 days | None | Pinned | — |
-| US high-yield spread (OAS) | FRED [BAMLH0A0HYM2](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2) | Percent, daily; within 2 days | None | Pinned | — |
-| WTI / Brent oil | FRED [DCOILWTICO](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO) / [DCOILBRENTEU](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU) | USD per barrel, daily spot; within 5 days. Same-day moves come from news claims, not this row | None | Pinned | — |
-| Gold implied vol (GVZ) | FRED [GVZCLS](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GVZCLS) | Index level, daily; within 2 days | None | Pinned | — |
-| Gold spot (USD/oz) | A dated Kitco PM report | Spot, not GLD. Label it spot; same evening | Jin10 flash, preliminary only | Pinned | — |
-| Gold ETF holdings and flows | [World Gold Council](https://www.gold.org/goldhub/data/gold-etfs-holdings-and-flows) (page loads; values not yet checked) | Latest published; label its date | [SPDR Gold Shares](https://www.spdrgoldshares.com/) | Pinned | — |
-| Futures positioning (gold, equity index) | [CFTC Commitments of Traders](https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm) | Weekly; the latest Friday release | None | Pinned | — |
-| Canada 10Y yield | BoC Valet [BD.CDN.10YR.DQ.YLD](https://www.bankofcanada.ca/valet/observations/BD.CDN.10YR.DQ.YLD/json?recent=3) | Percent, daily; within 2 days | None | Pinned | — |
-| Canada 2Y / 5Y yield | BoC Valet BD.CDN.2YR.DQ.YLD / BD.CDN.5YR.DQ.YLD | Percent, daily; within 2 days | None | Pinned | — |
-| S&P forward P/E | [FactSet Earnings Insight](https://insight.factset.com/topic/earnings), published Fridays (open the newest issue) | Forward 12 months; the newest issue, within 7 days | None | Pinned | — |
-| BoC rate-move probability | bankofcanadaodds.com | Write the page's update time; it can be older than that day's data. Within 2 days | English reports citing LSEG data | Pinned | — |
-| PREF split corp NAV | Fund company websites. Tested 2026-12-05: Brompton product pages (DGS, LBS, SBC, GDV) and the Middlefield NAV page give daily NAV; Quadravest fund pages give month-end NAV only; the Mulvihill PIC page could not be read | NAV per unit with its as-of date | Announcements: [StreetInsider by ticker](https://www.streetinsider.com/freefeed.php?ticker=FFN) | Missing | — |
-| Fed rate pricing | No stable source | — | English reports | Missing | — |
-| TSX forward P/E | No reliable source (currently reposting sites). Say whether a figure is forward or trailing | — | — | Missing | — |
-| Oracle 5Y CDS | No stable daily source; English reports quoting Markit. Keep the quote's own date (an 11/24 level was reported as 12/3) | — | — | Missing | — |
-| Market breadth | No source yet | — | — | Missing | — |
-| Investor sentiment surveys | No source yet (AAII refuses automated reads) | — | — | Missing | — |
-
-For a Missing row, use only a named, dated outlet or a page quoting a primary source, label the figure as secondary, and give the outlet and date. Any step may propose a candidate source; it enters through the replacement test below.
-
-## Releases and calendars
-
-Event data from official sites. The same status and replacement rules apply as for Macro data.
-
-| Item | Pinned source | Standby | Status |
-| --- | --- | --- | --- |
-| Exchange holiday calendar | [NYSE hours and holidays](https://www.nyse.com/markets/hours-calendars); [TSX calendar](https://www.tsx.com/trading/calendars-and-trading-hours/calendar) (not yet checked) | English news on the holiday | Pinned |
-| US release calendar | [FOMC calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm), [BEA schedule](https://www.bea.gov/news/schedule); BLS and ISM dates by search | English week-ahead articles | Pinned |
-| Canada release calendar | [StatCan schedule](https://www150.statcan.gc.ca/n1/dai-quo/cal2-eng.htm); BoC dates by search | English week-ahead articles | Pinned |
-| US jobs / CPI | [BLS](https://www.bls.gov/feed/bls_latest.rss) official release | Jin10 flash (has consensus and prior) | Pinned |
-| ISM PMI | [ISM](https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/): Manufacturing 1st business day, Services 3rd, 10:00 ET | Trading Economics | Pinned |
-| Canada jobs / CPI / GDP | [StatCan Daily](https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom) | Jin10 flash | Pinned |
-| Earnings calendar | No source yet; company investor relations pages | English reports | Missing |
-
-## Status and maintenance
-
-### Using sources
-
-- Use the pinned source first. Do not look for another source while it works, and do not shop around for a different number.
-- A source that fails, is stale or is wrong is recorded in the Source check log as `unreachable`, `stale` or `source wrong`. A successful match is recorded as `match`. An agent that misread a source is recorded as `agent misread` and does not count against the source.
-- **Match**: same observation date, and levels within 0.1% or yields and spreads within 2 basis points. A value for a different date never matches.
-- **Independent**: a different publisher that does not republish or derive from the first. A site quoting FRED is not independent of FRED.
-
-### When a source is no longer reliable
-
-Replace a pinned source when the log shows, for the same indicator within the last 14 days, any of:
-
-- `source wrong` twice.
-- `stale` on 3 separate days.
-- `unreachable` on 3 separate days.
-
-A replacement candidate must pass all of these:
-
-- Official or established, free, and no login.
-- A stable, machine-readable URL.
-- The same definition, unit and frequency as the old source. If it differs, it is still allowed, but it is a series break (see below).
-- Dated values that match the old source on 2 or more overlapping dates, or match another independent source. Match is as defined above.
-
-Candidates come from the audits' and final reports' source notes ("new sources"). If there is none, the Daily Brief searches. If no candidate passes, keep the pinned source, keep using the standby, and note in the log that it is failing and no candidate was found. The Weekly report retries.
-
-The change itself: the new source becomes pinned with status New, and the old one becomes the standby. Record it in the Source change log. Never ask Will.
-
-Guardrails:
-
-- **No flapping.** At most one change per indicator in 4 weeks.
-- **Revert.** During the 2 weeks as New, each use is checked against the old source if it still reads. If they disagree twice, revert to the old one and log it. After 2 weeks with no problem, the status becomes Pinned.
-- **Series break.** If the new source has a different definition, or its levels do not line up with the old one on the overlap dates, mark `Series break: yes` in the Source change log. Scoring and weekly comparisons must not compare values across the date of a break.
-- **Notify.** The Daily Brief says each source change in one line, and the Weekly report lists the week's changes.
-
-### Who may edit this file
-
-- **Data snapshot step**: reads the Google Sheet only and writes the snapshot. Do not edit this file.
-- **News summaries step**: does not use this file, except for the exchange holiday calendar.
-- **Draft step**: report any source that failed to read, was stale, or disagreed.
-- **Audit step**: record each source check in the audit's 来源核对 table, with a specific URL.
-- **Final report step**: validate each source item in the audit and write it to the source notes. Do not edit this file.
-- **Daily Brief**: the only daily step that edits this file. It adds verified results to the Source check log, updates Last verified and Status, adds rows, and makes source changes under the rules above.
-- **Weekly report**: may also edit this file, and lists the week's source changes.
-- **Position Decision**: read only.
-
-Will's approval is still needed to change General rules, the Data snapshot step, Sheet-tracked data (including its table and the sheet's tickers or formulas), this section, or to add a paid or login-only source. An unattended step does not edit these. It writes the proposal to `Weekly Reports/Improvement Log.md` as pending, for Will to approve.
-
-## Source check log
-
-| Date | Indicator | Source | Result (match / source wrong / stale / unreachable / agent misread) | Evidence |
-| --- | --- | --- | --- | --- |
-
-## Source change log
-
-| Date | Indicator | Old → new primary | Reason | Series break | By |
-| --- | --- | --- | --- | --- | --- |
-| 2026-12-04 | S&P, Nasdaq, TSX, US 10Y, VIX, USD/CAD, SPLV, PREF, ORCL, NVDA | Various web pages → Google Sheet | Can be read directly; index closes matched English sources (stocks and ETFs still to be checked) | No | Will |
-| 2026-12-04 | DXY | Search for an English closing page → Sheet NYICDX | Formula supplied by Will; 104.95 against 104.94 on an English closing page | No | Will |
-| 2026-12-04 | Gold | Kitco spot → Sheet GLD | Will chose GLD | Yes (spot → ETF share price) | Will |
+- Search for it yourself. Use official or primary sources first (central banks, statistical agencies, FRED, exchanges, the issuer), then established English outlets. Skip forums, reposting sites and pages with no date.
+- Next to every figure write the value, its observation date, the definition and unit, and the source name with a link.
+- Keep the definition the same from day to day. If the latest report for the market (in `Market Reports/`) used a source you can still read, use it again. If you switch to a different source, say so and say why, and do not compare values across the switch.
+- A daily series is stale if its latest observation is more than 2 business days before D (oil: 5). For weekly and monthly series use the latest release. Show a stale value only with its date, or write 没查到.
+- A quote page opened directly can return an old cached value. Accept only a page that states the value and its date.
+- If a probability or an alert rests on a figure, check it against a second, independent source (a different publisher that does not republish the first). The audit does the same.
+- If no named, dated source gives the figure, write 没查到.
+- Only Will edits this file. To suggest a change, write it to `Weekly Reports/Improvement Log.md` as pending.

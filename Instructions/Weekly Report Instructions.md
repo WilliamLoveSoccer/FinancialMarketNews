@@ -30,7 +30,7 @@ How the weekly report is written. It runs Saturday at 6:00 ET, after Friday's fi
 - **Plain language**: short sentences, everyday words; market terms are fine but explain each the first time it comes up. Say what happened, why people care and what it means for Will's money. Keep the key numbers and say what each one means. Keep the real view, the reasons and what would prove you wrong.
 - **Push notification**: one line, in Chinese: the week in one sentence and the link to the weekly report.
 
-* **Data sources**: the main agent and every subagent read `Instructions/Getting Market Data Instructions.md` before fetching figures and follow it. Subagents report new, failed or doubtful sources to the main agent, which updates the file after they finish. The week's source changes are listed in 系统复盘.
+* **Data sources**: the main agent and every subagent read `Instructions/Getting Market Data Instructions.md` before fetching figures and follow it. Subagents report failed or doubtful sources to the main agent. Recurring source problems go in 系统复盘 as a suggestion, not as an edit to that file.
 
 ## System retrospective
 
