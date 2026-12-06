@@ -1,6 +1,6 @@
 # News Summary — Instructions
 
-Claude Sonnet runs this at 11:07pm ET on trading day D, as a single agent with no subagents. One summary covers all markets (US, Canada and Gold) in one file, grouped under market headings.
+Claude Sonnet runs this at 11:07pm ET on trading day D, as one main agent, which may use subagents if it decides they help (for example to read a page's text). One summary covers all markets (US, Canada and Gold) in one file, grouped under market headings.
 
 Output: `Drafts/News/[D]/News Summary - [D].md`
 

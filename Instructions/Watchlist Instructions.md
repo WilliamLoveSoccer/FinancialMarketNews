@@ -1,6 +1,6 @@
 # Watchlist — Instructions
 
-The watchlist step (S1b of `Plan/agentDesign.md`). Claude Sonnet runs it as one agent, with no subagents, at 10:37pm ET on trading day D, after the data snapshot. Will can also run it by hand at any time, or ask for an update in any chat; whoever updates a watchlist follows the rules below. Edit these rules and the next update follows them.
+The watchlist step (S1b of `Plan/agentDesign.md`). Claude Sonnet runs it as one main agent (it may use subagents if it decides they help) at 10:37pm ET on trading day D, after the data snapshot. Will can also run it by hand at any time, or ask for an update in any chat; whoever updates a watchlist follows the rules below. Edit these rules and the next update follows them.
 
 Output: `Watchlist/US/[D]-watchlist.md`, a new file every run. Each file is a full copy of the latest earlier file with the day's changes applied, so the list itself does not need to be redone each day, and comparing two files shows what changed. Today only the US watchlist exists. Canada and Gold get their own folders later (`Watchlist/Canada/`, `Watchlist/Gold/`), with the same rules.
 

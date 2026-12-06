@@ -45,7 +45,7 @@ An input counts as **missing** when its file is absent or its last line is not `
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | S1 | D, 10:07pm | Data snapshot | Sonnet | [Getting Market Data](../Instructions/Getting%20Market%20Data%20Instructions.md) | Google Sheet | `Drafts/Data/Data Snapshot - [D].md` | Writes an incomplete file |
 | S1b | D, 10:37pm | Watchlist | Sonnet | [Watchlist](../Instructions/Watchlist%20Instructions.md) | The latest earlier watchlist, the previous trading day's US final report, snapshot status lines, fresh sources | `Watchlist/US/[D]-watchlist.md`, a new file each run | Runs on what exists and says so in its 今日变化 section |
-| S2 | D, 11:07pm | News summary (single agent) | Sonnet | [News Summary](../Instructions/News%20Summary%20Instructions.md) | Web; snapshot status only | `Drafts/News/[D]/News Summary - [D].md` | Writes an incomplete file |
+| S2 | D, 11:07pm | News summary | Sonnet | [News Summary](../Instructions/News%20Summary%20Instructions.md) | Web; snapshot status only | `Drafts/News/[D]/News Summary - [D].md` | Writes an incomplete file |
 | S3 | D+1, 1:07am | Draft report, per market | Sonnet | [US](../Instructions/US%20Market%20Report%20Instructions.md), [Canada](../Instructions/Canada%20Market%20Report%20Instructions.md), [Gold](../Instructions/Gold%20Market%20Report%20Instructions.md) | Snapshot, news summary, the watchlist for D | `Drafts/[Market]/[D]/[Market] Market Report - [D] - Draft.md` | See Handoffs |
 | S4 | D+1, 3:07am | Audit, per market | Opus | [Audit](../Instructions/Audit%20Instructions.md) | Draft, snapshot, summary, original sources | `Drafts/[Market]/[D]/[Market] Market Report Audit - [D].md` | See Handoffs |
 | S5 | D+1, 4:07am | Final report, per market | Opus | Same market report instructions as S3 | Draft, audit | `Market Reports/[Market]/[Market] Market Report - [D].md` and `Drafts/[Market]/[D]/[Market] Source Notes - [D].md` | See Handoffs |
@@ -56,7 +56,9 @@ An input counts as **missing** when its file is absent or its last line is not `
 
 Reports run only for days the market traded (see the trading-day gate). Step names above are the ones the instruction files use.
 
-**Main agents.** S3, S4, S5 and S7 each run as a main agent that starts subagents and checks their status lines. The main agent is always Sonnet. The Model column is the subagent's model, one subagent per open market. Subagents start with a fresh context holding only their own task. The main agent's rules are in [Market Steps Main Agent](../Instructions/Market%20Steps%20Main%20Agent%20Instructions.md). S1, S1b and S2 are each a single agent with no subagents.
+**Main agents.** S3, S4, S5 and S7 each run as a main agent that starts subagents and checks their status lines. The main agent is always Sonnet. The Model column is the subagent's model, one subagent per open market. Subagents start with a fresh context holding only their own task. The main agent's rules are in [Market Steps Main Agent](../Instructions/Market%20Steps%20Main%20Agent%20Instructions.md). S1, S1b and S2 each run as one main agent.
+
+**Subagents.** A step must use subagents only where this design or the step's Instructions explicitly say so (for example S3, S4, S5, S7, the S8 challenger and the S9 weekly review). In every other step, and for any part of a step that this design does not describe, the agent decides for itself whether to start subagents. Main agents have no direct WebFetch tool: an agent that wants the text of a web page can have a subagent of type `web-fetch` read it, under the same rules as before for which URLs may be fetched.
 
 ## Data Snapshot and News Summary (S1, S2)
 These steps collect the inputs for the Daily Market Report.
@@ -67,14 +69,14 @@ These steps collect the inputs for the Daily Market Report.
     - It also runs the trading-day gate and flags rows that are stale or unreadable.
 
 - **S2 News summary**
-    - One agent covers all markets together: one file, grouped under market headings.
-    - A single agent runs the trading-day gate, sets one time window, finds news by its own search (English-language sources only), writes the file, and commits and pushes it. No subagents.
+    - One summary covers all markets together: one file, grouped under market headings.
+    - The agent runs the trading-day gate, sets one time window, finds news by its own search (English-language sources only), writes the file, and commits and pushes it. It may use subagents if it decides they help.
     - Every claim carries a source link and a time.
 
 ## Watchlist (S1b)
 A persistent checklist of what could move the market, grouped by driver, with readings, arrows and trigger levels. There are no traffic lights or overall score.
 
-- A single Sonnet agent, no subagents, runs at 10:37pm, after the snapshot.
+- A Sonnet agent runs at 10:37pm, after the snapshot. It may use subagents if it decides they help.
 - It reads the US final report for the previous trading day, so the watchlist follows the latest finished analysis, and then updates the watchlist from fresh sources and the snapshot.
 - Only the US watchlist exists now. Canada and Gold follow later with the same rules, each in its own folder.
 - Every run writes a new dated file, `Watchlist/US/[D]-watchlist.md`: a full copy of the latest earlier file with only the changed items updated. The list is not rebuilt each day, and a section at the top lists the day's changes, so the files can be compared day to day. The last line of the file is the status of that run.
