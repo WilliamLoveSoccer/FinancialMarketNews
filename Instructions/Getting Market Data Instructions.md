@@ -18,7 +18,7 @@ Output: `Drafts/[D]/Data Snapshot.md`
 
 ### Steps
 
-1. **Pull the repo.** Work out the date you are running on (ET) yourself, unless the prompt gives a date.
+1. **Pull the repo.** Work out the date you are running on (ET) yourself, unless the prompt gives a date. D is the day after you run.
 2. **Read the sheet.** Follow the Sheet-tracked data section. Read all of Sheet1 through the Google Sheets connector. Never edit the sheet.
 3. **Check the rows.** Compare what you read with the table in the Sheet-tracked data section. A missing expected row is written with every cell empty and the note 没查到. A new row in the sheet is copied and noted 新增行.
 4. **Check the anchor rows.** For each market that traded on the day you run, its anchor row (S&P 500 for the US, S&P/TSX for Canada, GLD for Gold) should carry a tradetime dated that day. If it does not, still write the file, mark the row 旧数据, and end with `Status: incomplete - <row> not dated the run date`.

@@ -1,6 +1,6 @@
 # Weekly Report — Instructions
 
-How the weekly report is written. It runs Saturday at 6:00 ET, after Friday's final reports, and reads this page every time. Output: `Weekly Reports/Weekly Report - [Week of year].md`.
+How the weekly report is written. It runs Saturday at 6:07am ET, after Friday's final reports, and reads this page every time. Output: `Weekly Reports/Weekly Report - [Week of year].md`.
 
 - **Principle**: the daily reports write, the weekly report reads. It is built on this week's daily reports, which have already filtered the news. It is not a fresh search of the whole week, apart from the blind coverage check.
 - **Role**: the main agent, acting as chair of an investment committee. One page per week for all three markets.

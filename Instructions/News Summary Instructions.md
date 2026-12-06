@@ -6,7 +6,7 @@ Output: `Drafts/[D]/News Summary.md`
 
 ## Steps
 
-1. Pull the repo. Work out the date you are running on (ET) yourself, unless the prompt gives a date.
+1. Pull the repo. Work out the date you are running on (ET) yourself, unless the prompt gives a date. D is the day after you run.
 2. Fix the window. It is the 24 hours ending at 23:00 ET on the day you run. Do not read earlier output to find it. News after the end belongs to the next run.
 3. Search and write the summary, following the Rules, What to keep and How to search sections below.
 4. End the file with a status line. Commit the file and push. If the push is rejected, pull with rebase and push once more.

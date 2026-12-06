@@ -5,7 +5,7 @@ The goal of the system is to generate reliable daily market reports and daily po
 This design says who does what, when, with which inputs and outputs, and why. It does not say how. The how lives in the [Instructions](../Instructions/) folder, one file per step, and each instruction file must be enough for its agent without reading this page. When a rule is in an instruction file, this page links to it instead of repeating it.
 
 ## Principles
-- Tracked prices come from the Google Sheet, read once and saved, so every later step uses the same numbers. Indicators the sheet does not track (macro data) are found by the agent by search, following the market data instructions, which list what to find.
+- Closing prices come from the Google Sheet, read once and saved, so every later step uses the same numbers. S7 and S8 read the sheet again for intraday prices and label them 盘中. Indicators the sheet does not track (macro data) are found by the agent by search, following the market data instructions, which list what to find.
 - Independent checks stay independent: the auditor does not start from the work it checks.
 - Every claim can be traced to a source with a time.
 - A missing or failed step is shown on the page, never hidden.
@@ -19,7 +19,7 @@ All times are America/Toronto (ET). Clock times are start times. A step starts a
 ## Status lines
 Every output ends with one status line:
 
-- `Status: complete`: everything the step is required to produce is there. Anomalies that the instructions tell the step to mark (stale, 没查到) do not make it incomplete.
+- `Status: complete`: everything the step is required to produce is there. Anomalies that the instructions tell the step to mark (stale, 没查到) do not make it incomplete. The one exception is the snapshot's anchor row check, which the market data instructions say makes it incomplete.
 - `Status: incomplete - <reason>`: something required is missing or could not be read.
 
 An input counts as **missing** when its file is absent or its last line is not `Status: complete`. An incomplete file is treated as missing for the decision whether to proceed, but the step still reads it for what it has.
@@ -35,7 +35,7 @@ An input counts as **missing** when its file is absent or its last line is not `
 | S4 | D: US 3:07am, Canada 3:11am, Gold 3:15am | Audit, one run per market | Opus | [Audit](../Instructions/Audit%20Instructions.md) | Draft, snapshot, summary, original sources | `Drafts/[D]/[Market]/[Market] Market Report Audit.md` | See Handoffs |
 | S5 | D: US 4:07am, Canada 4:11am, Gold 4:15am | Final report, one run per market | Opus | Same market report instructions as S3 | Draft, audit | `Reports/[D]/[Market] Market Report.md` and `Drafts/[D]/[Market]/[Market] Source Notes.md` | See Handoffs |
 | S6 | D, 5:17am | Daily Brief | Sonnet | [Daily Brief](../Instructions/Daily%20Brief%20Instructions.md) | Three final reports, audits, source notes | `Reports/[D]/Daily Brief.md` | See Handoffs |
-| S7 | D, 9:23am | Pre-decision update, one run for all three markets | Sonnet | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) (its pre-decision section) | News summaries, new news and prices | `Drafts/[D]/[Market]/[Market] Pre-decision Update.md` | See Handoffs |
+| S7 | D, 9:23am | Pre-decision update, one run for all three markets | Sonnet | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) (its pre-decision section) | The news summary, new news and prices | `Drafts/[D]/[Market]/[Market] Pre-decision Update.md` | See Handoffs |
 | S8 | D, 10:10am | Position Decision | Opus (plus a separate challenger agent) | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) | Final reports, Daily Brief, updates | `Reports/[D]/Position Decision.md` | See Handoffs |
 | S9 | Saturday, 6:07am | Weekly Review | Sonnet | [Weekly Report](../Instructions/Weekly%20Report%20Instructions.md) | The week's final reports, briefs, audits, decisions | `Weekly Reports/Weekly Report - [Week of year].md` | See Handoffs |
 
@@ -91,7 +91,7 @@ The Daily Brief starts at 5:17am, an hour after the last final report starts (Go
     - Writes source notes: failed, doubtful, matched and new sources, with evidence.
 
 ## Daily Brief (S6)
-Runs once, after all three markets finish or at 5:17am, whichever comes first.
+Starts at 5:17am and uses the reports that exist.
 
 - Combines the three final reports into one short brief.
 
@@ -142,6 +142,7 @@ Reads the week's final reports, Daily Briefs, audits and position decisions.
     - Weekly Report - [Week of year].md
     - Improvement Log.md
 - Drafts
+    - _archive (backtest and test files; no step reads them)
     - [Date]
         - US (Canada and Gold follow the same pattern)
             - US Market Report - Draft.md
@@ -151,6 +152,8 @@ Reads the week's final reports, Daily Briefs, audits and position decisions.
         - watchlist.md
         - Data Snapshot.md
         - News Summary.md
+- Plan
+    - agentDesign.md
 - Instructions
     - Getting Market Data Instructions.md
     - News Summary Instructions.md

@@ -10,7 +10,7 @@ Keeps the watchlist current. A watchlist is a checklist of what could move the m
 
 ## When it runs
 
-Every day at 10:37pm ET, as its own scheduled step, with no push notification. Work out the date you are running on (ET) yourself, unless the prompt gives a date. Will can run it by hand whenever important news breaks, or ask in any chat ("update the watchlist, because of X"). A manual update follows these same rules, goes into 今日变化 with its date and time, and is marked "requested by Will".
+Every day at 10:37pm ET, as its own scheduled step, with no push notification. Work out the date you are running on (ET) yourself, unless the prompt gives a date. D is the day after you run. Will can run it by hand whenever important news breaks, or ask in any chat ("update the watchlist, because of X"). A manual update follows these same rules, goes into 今日变化 with its date and time, and is marked "requested by Will".
 
 ## What a run does
 
