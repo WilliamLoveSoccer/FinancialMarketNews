@@ -111,7 +111,7 @@ Runs once, after all three markets finish or at 5:17am, whichever comes first.
 - Combines the three final reports into one short brief.
 
 ## Daily Position Decision Report (S7, S8)
-- **S7 Pre-decision update:** one agent, no subagents, does the open markets one at a time in the order US, Canada, Gold, with no time limit; the Position Decision starts at 10:10 with whatever updates exist. It collects, for each market, what changed since the news summary ran: overnight news, 8:30 releases, current prices.
+- **S7 Pre-decision update:** one main agent does the open markets one at a time in the order US, Canada, Gold, with no time limit; the Position Decision starts at 10:10 with whatever updates exist. It collects, for each market, what changed since the news summary ran: overnight news, 8:30 releases, current prices.
 - **S8 Decision:** reads the final reports, the Daily Brief and the updates. A separate agent argues against the draft decision in both directions before it is final. 10:10 allows for 10:00 data releases.
 
 ## Handoffs and Failures
