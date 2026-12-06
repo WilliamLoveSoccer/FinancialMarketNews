@@ -1,6 +1,6 @@
 # Daily Brief — Instructions
 
-How the summary brief is written. It runs at 5:17am ET, after the three final reports. Output: `Daily Brief/Daily Brief - [D].md`, ending with `Status: complete` or `Status: incomplete - <reason>`.
+How the summary brief is written. It runs at 5:17am ET, after the three final reports. Output: `Reports/[D]/Daily Brief.md`, ending with `Status: complete` or `Status: incomplete - <reason>`.
 
 - **Role**: the main agent, acting as chair of an investment committee. It combines the US, Canada and Gold macro analyses into one brief, the only thing Will needs to read each day.
 - **Process**: read the three final reports for D, their audits and source notes. Follow any 更正 line. Never repeat a figure an audit showed to be wrong. Write the brief and, if the runner supports it, send the push notification.

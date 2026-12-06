@@ -1,6 +1,6 @@
 # Position Decision — Instructions
 
-Runs at 10:10 ET on trading days and follows this page. Output: `Position Decision/Position Decision - [Date].md`, where Date is the day of the decision.
+Runs at 10:10 ET every day and follows this page. Output: `Reports/[D]/Position Decision.md`, where D is the day of the decision.
 
 ## The investor
 
@@ -12,9 +12,9 @@ Runs at 10:10 ET on trading days and follows this page. Output: `Position Decisi
 
 ## Pre-decision update (9:23 ET)
 
-A separate run, one agent for all three markets with no per-market subagents, writes one file per market, `Drafts/[Market]/[D]/[Market] Pre-decision Update - [D].md`, where D is the trading day of the latest reports (not the day the update runs). Each says what changed since the last news summary ran. It covers overnight and weekend news, 8:30 releases against consensus, and current prices with times. Same claim format as the News Summary Instructions. It reports changes only and gives no view. It ends with a status line.
+A separate run, one agent for all three markets with no per-market subagents, writes one file per market, `Drafts/[D]/[Market]/[Market] Pre-decision Update.md`, where D is the day of the decision. Each says what changed since the last news summary ran. It covers overnight and weekend news, 8:30 releases against consensus, and current prices with times. Same claim format as the News Summary Instructions. It reports changes only and gives no view. It ends with a status line.
 
-Run it as follows. Pull the repo. D is the trading day of the latest reports. Read only the snapshot's `Closed:` and `Status` lines: stop if the status is `skipped`, and skip any market on the `Closed:` line (Gold follows the US). Do the markets in the order US, Canada, Gold, After each market, check that its file ends with a status line, then commit and push it (pull with rebase and push once more if rejected), so a later failure never loses finished work. If a market fails, write its file as the title and `Status: incomplete - <reason>` and go on to the next. End with one line per market and its status line.
+Run it as follows. Pull the repo. Work out the date you are running on (ET) yourself, unless the prompt gives a date; that is D. Do the markets in the order US, Canada, Gold. After each market, check that its file ends with a status line, then commit and push it (pull with rebase and push once more if rejected), so a later failure never loses finished work. If a market fails, write its file as the title and `Status: incomplete - <reason>` and go on to the next. End with one line per market and its status line.
 
 ## The two daily questions
 

@@ -1,6 +1,6 @@
 # Weekly Report — Instructions
 
-How the weekly report is written. It runs Saturday at 6:00 ET, after Friday's final reports, and reads this page every time. Output: `Weekly Reports/Weekly Report - [Saturday's date].md`.
+How the weekly report is written. It runs Saturday at 6:00 ET, after Friday's final reports, and reads this page every time. Output: `Weekly Reports/Weekly Report - [Week of year].md`.
 
 - **Principle**: the daily reports write, the weekly report reads. It is built on this week's daily reports, which have already filtered the news. It is not a fresh search of the whole week, apart from the blind coverage check.
 - **Role**: the main agent, acting as chair of an investment committee. One page per week for all three markets.
@@ -10,13 +10,13 @@ How the weekly report is written. It runs Saturday at 6:00 ET, after Friday's fi
   - **本周速览**: one paragraph covering all three markets, then a small table: market, the week's close and % move, 下周 牛 / 震 / 熊 probabilities with the main scenario in bold.
   - **本周总结**: one section per market (美股, 加股, 黄金): what happened, which stories drove it, what changed during the week, what turned out to be noise, and where each driver stands now.
   - **判断打分**: per market. The official call is the last weekly report's 下周展望: the probabilities given, the actual close and which range it landed in. Then how the daily 本周展望 odds moved during the week, which reasoning held, which failed and what to change. Keep a running count of how often the main scenario was right. The first weekly report (2026-12-05) has nothing to score; say so. The first scoring is 2026-12-12.
-  - **仓位决策打分**: scores last week's pages under Position Decision, as set out in Position decision scoring below. One short block per day, then the running count and what to change.
+  - **仓位决策打分**: scores last week's Position Decision pages, as set out in Position decision scoring below. One short block per day, then the running count and what to change.
   - **下周展望**: per market, three scenarios written in full, as described in the Direction call on that market's Instructions page. Window: this week's final close to next week's final close. This is the official call that gets scored.
   - **下周事件日历**: dated events in ET, one list for all three markets. Mark unconfirmed dates.
   - **PREF**: the full check (see PREF full check).
   - **系统复盘** (always the last section): see System retrospective below.
 - **PREF full check**: start with a one-line verdict: is any Class A buffer or fund company in trouble? Then (1) a buffer table for every PREF holding (take the list from Quadravest's PREF page): NAV per unit with as-of date, preferred downside protection, how far unit NAV can fall before Class A distributions stop (usually C$15 per unit for a C$10 preferred; verify by company and write 没查到 if unknown), Class A distribution status, DBRS rating. (2) Fund company check: suspensions, preferred arrears, release corrections, offerings, share splits and rising total payouts, term changes, DBRS actions, regulatory news. (3) What changed since the last full table. Raise an alert at the top of the page if any unit NAV is within 10% of its Class A threshold, downside protection is below 35%, or there is a suspension, arrears, downgrade or material correction. If something could not be checked, say 没查到 rather than "no problem". No probability for PREF.
-- **Position decision scoring**: score the daily pages under Position Decision for the week before the one being reported (the previous Monday to Friday), so every call has at least a week of follow-through. Never rewrite those pages.
+- **Position decision scoring**: score the daily Position Decision pages for the week before the one being reported (the previous Monday to Sunday), so every call has at least a week of follow-through. Never rewrite those pages.
   - **Price**: from each page's 决策价格 to this week's final close. A move inside the band counts as ➖: S&P 500 ±1.5%, TSX ±1.25%, gold ±2%. An 适合 is ✅ if the price rose beyond the band and ❌ if it fell beyond it (waiting was better). A 不适合 is the reverse. Score 定投 and 动用债券 separately, each on the asset the page put first (S&P 500 if nothing was to be bought).
   - **US low volatility**: use SPLV as the proxy, with a ±1.25% band. If a page has no 决策价格 for it, use its close on that day and say so.
   - **买什么**: compare the move of the asset put first with those put aside. ✅ if it turned out the better buy (rose more or fell less) by over 1 percentage point, ❌ if worse by over 1 point, otherwise ➖.

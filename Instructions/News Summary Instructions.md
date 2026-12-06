@@ -1,16 +1,15 @@
 # News Summary — Instructions
 
-Claude Sonnet runs this at 11:07pm ET on trading day D, as one main agent, which may use subagents if it decides they help (for example to read a page's text). One summary covers all markets (US, Canada and Gold) in one file, grouped under market headings.
+Claude Sonnet runs this at 11:07pm ET every day, the evening before D (the date of the Position Decision the summary is for), as one main agent, which may use subagents if it decides they help (for example to read a page's text). One summary covers all markets (US, Canada and Gold) in one file, grouped under market headings.
 
-Output: `Drafts/News/[D]/News Summary - [D].md`
+Output: `Drafts/[D]/News Summary.md`
 
 ## Steps
 
-1. Pull the repo. D is given by the orchestrator; if not, it is today's date in ET.
-2. Trading-day gate: open `Drafts/Data/Data Snapshot - [D].md` and read only its `Closed:` and `Status` lines, no prices. If the status is `skipped`, stop and write nothing. A single closed market does not stop the run: all four groups are still written. If the snapshot is missing, carry on.
-3. Fix the window. It starts at 23:00 ET on the previous trading day and ends at 23:00 ET on D. The previous trading day is the last day before D on which NYSE or TSX was open (use the exchange holiday calendar in `Instructions/Getting Market Data Instructions.md`). After a weekend or holiday the window covers the whole gap. Do not read earlier output to find it. News after the end belongs to the next run.
-4. Search and write the summary, following the Rules, What to keep and How to search sections below.
-5. End the file with a status line. Commit the file and push. If the push is rejected, pull with rebase and push once more.
+1. Pull the repo. Work out the date you are running on (ET) yourself, unless the prompt gives a date.
+2. Fix the window. It is the 24 hours ending at 23:00 ET on the day you run. Do not read earlier output to find it. News after the end belongs to the next run.
+3. Search and write the summary, following the Rules, What to keep and How to search sections below.
+4. End the file with a status line. Commit the file and push. If the push is rejected, pull with rebase and push once more.
 
 ## Rules
 

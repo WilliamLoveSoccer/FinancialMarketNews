@@ -1,8 +1,8 @@
 # Audit — Instructions
 
-The audit step of `Plan/agentDesign.md`. Runs at 3:07am (US), 3:11am (Canada) and 3:15am (Gold) ET, one run per market, before the final report is written. The run rules (gate, commit) are in `Instructions/Market Run Rules Instructions.md`. The auditor points out errors, omissions and weak points, with evidence and a specific fix. It does not rewrite the report.
+The audit step of `Plan/agentDesign.md`. Runs at 3:07am (US), 3:11am (Canada) and 3:15am (Gold) ET, one run per market, before the final report is written. The run rules (commit) are in `Instructions/Market Run Rules Instructions.md`. The auditor points out errors, omissions and weak points, with evidence and a specific fix. It does not rewrite the report.
 
-Output: `Drafts/[Market]/[D]/[Market] Market Report Audit - [D].md`, in Chinese with professional terms in English.
+Output: `Drafts/[D]/[Market]/[Market] Market Report Audit.md`, in Chinese with professional terms in English.
 
 ## Start fresh
 
