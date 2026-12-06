@@ -3,7 +3,7 @@
 How the summary brief is written. It runs at 5am ET, after the three final reports. Output: `Daily Brief/Daily Brief - [D].md`, ending with `Status: complete` or `Status: incomplete - <reason>`.
 
 - **Role**: the main agent, acting as chair of an investment committee. It combines the US, Canada and Gold macro analyses into one brief, the only thing Will needs to read each day.
-- **Process**: read the three final reports for D, their audits and source notes. Follow any 更正 line. Never repeat a figure an audit showed to be wrong. Write the brief and, if the runner supports it, send the push notification. Then update the data sources file (see Data sources upkeep).
+- **Process**: read the three final reports for D, their audits and source notes. Follow any 更正 line. Never repeat a figure an audit showed to be wrong. Write the brief and, if the runner supports it, send the push notification. Then update the market data instructions (see Data sources upkeep).
 - **Structure** (about 3 minutes to read):
   1. 今天一句话: one short paragraph covering all three markets: what mattered today and my view of where the risk leans for this week and next week in each.
   2. 三个市场一眼看: a small table with three rows (US S&P 500, Canada TSX, Gold) and four columns: market, today's move (level and %), 本周 牛 / 震 / 熊 probabilities, 下周 牛 / 震 / 熊 probabilities, with the main scenario in bold. One note under it with each figure's as-of time, the two windows and each market's 震荡 range. Use the newest figures available at the time of writing.
@@ -16,13 +16,14 @@ How the summary brief is written. It runs at 5am ET, after the three final repor
 - **Plain language**:   Short sentences, everyday words, market terms are ok but no jargon. The first time a market term comes up (the Fed, a yield, a spread, P/E, VIX), explain it in a few simple words. Say what happened, why people care, and what it means for Will's money. Keep the key numbers, but say what each one means, and drop the numbers that don't matter. State direction calls in plain words with numbers out of 100, never as P(up) and P(down). Headings, tables and the Sources list stay; the words inside them get simple too. Simple is not shallow: keep the real view, the reasons, and what would prove you wrong.
 - **Push notification**: one line, in Chinese: the condensed one-liner and the link to the day's brief.
 
-* **Data sources**: read `Instructions/Data Sources and News Sources Instructions.md` before using any figure, and follow it.
+* **Data sources**: read `Instructions/Getting Market Data Instructions.md` before using any figure, and follow it.
 
 ## Data sources upkeep
 
-This is the only daily step that edits the data sources file.
+This is the only daily step that edits the market data instructions.
 
 - Add each result in the audits and source notes to its Source check log, after confirming the evidence link supports it.
-- Add rows (status Trial) for new sources. Update statuses by the rules in that file.
-- Change a primary or fallback source only under the conditions in that file, and record it in the Source change log.
+- Add rows (status New) for new sources, update Last verified and statuses by the rules in that file.
+- Change a pinned source only under the conditions in that file, and record it in the Source change log. Do not ask Will.
+- Say each source change in one line at the end of the brief.
 - Never edit the sections that need Will's approval.
