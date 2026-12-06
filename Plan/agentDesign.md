@@ -14,7 +14,10 @@ This design says who does what, when, with which inputs and outputs, and why. It
 ## Timing and Dates
 All times are America/Toronto (ET). Clock times are start times. A step starts at its time with the inputs that exist and does not wait for a late one; the Handoffs table says what happens then.
 
-- **D** is the trading day being reported. The data snapshot, news summaries, market reports and Daily Brief file under D, even when they run after midnight. The orchestrator gives each agent D; if it is not given, D is today's date in ET.
+- **D** is the trading day being reported. The data snapshot, news summaries, market reports and Daily Brief file under D, even when they run after midnight. Every scheduled task works out D from its own start time, because no orchestrator hands it over, and passes D to its main agent and subagents, so a later step never has to guess it. A manual run may be given D in its start message, which then wins.
+    - S1 and S2 (Monday to Friday, evening): today's date in ET.
+    - S3 to S6 (Tuesday to Saturday, after midnight): yesterday's date in ET. If D was a holiday or closed day, the snapshot's `Closed:` and `Status` lines stop the step (see the trading-day gate).
+    - S7 and S8: the most recent weekday before today whose snapshot exists and is not `skipped`, the trading day of the latest reports.
 - The **Position Decision** file is named for the day the decision is made. The pre-decision update files under D, the trading day of the latest reports.
     - Example: reports for Friday 2026-12-04 feed Monday's decision. The decision is `Position Decision/Position Decision - 2026-12-07.md`; the update is `Drafts/US/2026-12-04/US Pre-decision Update - 2026-12-04.md`.
 - Monday's decision uses Friday's reports plus the pre-decision update, which covers the weekend.
