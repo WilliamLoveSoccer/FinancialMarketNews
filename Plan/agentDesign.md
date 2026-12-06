@@ -58,7 +58,7 @@ Reports run only for days the market traded (see the trading-day gate). Step nam
 
 **Main agents.** S3, S4, S5 and S7 each run as a main agent that starts subagents and checks their status lines. The main agent is always Sonnet. The Model column is the subagent's model, one subagent per open market. Subagents start with a fresh context holding only their own task. The main agent's rules are in [Market Steps Main Agent](../Instructions/Market%20Steps%20Main%20Agent%20Instructions.md). S1, S1b and S2 each run as one main agent.
 
-**Subagents.** A step must use subagents only where this design or the step's Instructions explicitly say so (for example S3, S4, S5, S7, the S8 challenger and the S9 weekly review). In every other step, and for any part of a step that this design does not describe, the agent decides for itself whether to start subagents. Main agents have no direct WebFetch tool: an agent that wants the text of a web page can have a subagent of type `web-fetch` read it, under the same rules as before for which URLs may be fetched.
+**Subagents.** Subagents are allowed. The main agent should follow the rule to spin up required subagents. For other cases, the main agent decides for itself whether to start subagents. 
 
 ## Data Snapshot and News Summary (S1, S2)
 These steps collect the inputs for the Daily Market Report.
@@ -70,13 +70,13 @@ These steps collect the inputs for the Daily Market Report.
 
 - **S2 News summary**
     - One summary covers all markets together: one file, grouped under market headings.
-    - The agent runs the trading-day gate, sets one time window, finds news by its own search (English-language sources only), writes the file, and commits and pushes it. It may use subagents if it decides they help.
+    - The agent runs the trading-day gate, sets one time window, finds news by its own search (English-language sources only), writes the file, and commits and pushes it.
     - Every claim carries a source link and a time.
 
 ## Watchlist (S1b)
 A persistent checklist of what could move the market, grouped by driver, with readings, arrows and trigger levels. There are no traffic lights or overall score.
 
-- A Sonnet agent runs at 10:37pm, after the snapshot. It may use subagents if it decides they help.
+- A Sonnet agent runs at 10:37pm, after the snapshot.
 - It reads the US final report for the previous trading day, so the watchlist follows the latest finished analysis, and then updates the watchlist from fresh sources and the snapshot.
 - Only the US watchlist exists now. Canada and Gold follow later with the same rules, each in its own folder.
 - Every run writes a new dated file, `Watchlist/US/[D]-watchlist.md`: a full copy of the latest earlier file with only the changed items updated. The list is not rebuilt each day, and a section at the top lists the day's changes, so the files can be compared day to day. The last line of the file is the status of that run.
