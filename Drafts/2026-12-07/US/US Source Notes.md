@@ -1,63 +1,79 @@
 # US Source Notes - 2026-12-07
 
-写于 2026-12-06 21:21 ET 之后（S5 测试运行，D = 2026-12-07）。对象：`Reports/2026-12-07/US Market Report.md`。依据：草稿、审计，以及我自己重新打开的来源。时间均为 ET，除非另注。
+写于 2026-12-07 约 04:10 ET 之后（S5 重跑，D = 2026-12-07）。对象：`Reports/2026-12-07/US Market Report.md`。依据：草稿（01:11 ET 版）、审计（03:16 ET 版），以及我这次自己重新打开的来源。这是重跑：替换 12/6 21:21 ET 的上一版来源说明（那一版对应更早的草稿和审计）；上一版已经核对过、这次没有重开的来源，下面标“上一轮 S5 核对”。时间均为 ET，除非另注。
 
 ## 失败的来源（读不到）
 
 | 来源 | 想要的内容 | 结果 | 处理 |
 | --- | --- | --- | --- |
-| [Bloomberg: Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments](https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments)（12/7） | 台湾下跌原因 | robots.txt 拒绝，只有搜索结果里的标题 | 改用同一家的市场综述（swissinfo 转载，正文可读），里面写了同样的归因 |
-| investingLive “Asian stocks slide as Friday's AI rout …”（审计引用，12/7 01:17 UTC） | S&P 500 期货 −0.5% | 本次读取被拒（链接不在可读集合内），搜索也没再找到 | 没有用 −0.5%，改用两家可读来源（见“新来源”） |
-| Taipei Times 12/6 头版（审计引用） | 台湾出货审查、台湾经济部考虑扩大出口管制 | 本次读取被拒 | 出货审查改用 SEC 原文；“台湾经济部考虑扩大管制”没写进终稿 |
-| Treasury Daily Par Yield Curve / Real Yield Curve（2026 年 12 月） | 12/4 的 2 年期收益率、10 年期 TIPS real yield | 本次读取被拒 | 2 年期只写盘中值；real yield 写没查到 |
-| pro.thestreet.com 12/7 财报页 | 周一财报名单 | 页面是 10/15 的缓存，正文写 0 家，标题写 MDB、GTLB、SAIC，自相矛盾 | 不用，改用 Stocktitan |
+| 审计引用的一批链接：SEC NT 10-Q、TradingKey FOMC 前瞻、swissinfo 92497430 旧标题版、NewsLantern 12/7、Phemex（SoftBank）、Kotak Neo（Oracle） | 逐条复核审计证据 | 读取工具拒绝（链接只出现在审计文件里，不在可读集合内） | 用搜索重新找到同一事实的其他来源：SEC 原文用 StockAnalysis 和 Reuters（The Standard）交叉；Bloomberg 综述找到同一 URL 的更新版；Oracle 用 Reuters 经 The Star；SoftBank 和 NewsLantern 找不到替代，终稿标 (Jin10) 或“只作参考” |
+| [FX Leaders: Dow Futures Slip as AI Trade Faces Fresh Scrutiny](https://www.fxleaders.com/news/2026/12/07/dow-futures-slip-as-ai-trade-faces-fresh-scrutiny-bonds-retreat/)（12/7） | 期货读数 | robots 拒绝 | 不用 |
+| [FourWeekMBA: Wall Street Starts 23-Hour Trading as Nvidia Slips 1%](https://fourweekmba.com/ai-wall-street-starts-23-hour-trading-as-nvidia-slips-1/)（12/7） | Nvidia 夜盘 | client_error | 改用 Bloomberg（一度 −2.7%）和 Reuters（约 $136.20） |
+| [CNBC 直播页](https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html)（12/6） | 期货读数 | client_error | 不用 |
+| [StockMarketWatch: Treasury Yields December 2026](https://stockmarketwatch.com/bonds/reports/december-2026) | 12/4 的 2 年期和 TIPS real yield | 服务器错误 | 2 年期改用 Mortgage News Daily 和 Saxo；real yield 写没查到 |
 
 ## 存疑的来源
 
 | 来源 | 问题 | 证据 | 处理 |
 | --- | --- | --- | --- |
-| [Newsquawk Treasury wrap](https://www.newsquawk.com/headlines/treasury-wrap-t-note-futures-h7-settles-12-ticks-higher-at-105-28)（12/4 20:50 UTC） | 结算读数“2-year −0.6bps at 4.858%”“10-year +0.8bps at 5.076%”和同一条的“T-note futures settles 12 ticks higher”以及“bull steepens”方向矛盾 | 12 ticks（0.375 点）约等于 10 年期收益率 −4 到 −5bp；Sheet 的 TNX 12/4 为 50.22、changepct −1.06%，推算 12/3 收盘约 5.076%，正好等于 Newsquawk 写的 12/4 数；Finimize 12/4 早盘 10 年期 5.036%（−4bp） | 这两个收益率都不用。10 年期按规则用 Sheet（5.022%）。审计 O3 建议用 4.858%，我不同意 |
-| 金十 20:05 “纳指期货下跌 1%”；[Global Eye 24](https://globaleye24.com/news/taiwans-taiex-plunges-5-pct-as-asian-stocks-and-us-futures-slide-4433) “Nasdaq futures deepened losses to 1.1%”（约 20:56） | 和同一时段两家主流来源差很多 | Bloomberg（swissinfo）20:33：Nasdaq 100 期货 −0.3%；Investing.com 20:51：−0.40%。可能是合约不同（Nasdaq Composite 相关产品 vs Nasdaq 100 期货）或时点不同，原文没说 | 终稿用 Bloomberg 和 Investing.com，把冲突写出来。Global Eye 24 自称“with AI assistance”，只用它的 Taiex 点位，并和 Bloomberg 的“超 4%”并列 |
-| 金十 12/6 09:24 “Nvidia 暗盘涨超 5.5%” | 周日上午没有常规的隔夜交易时段（Nasdaq 23 小时交易 21:00 才开始），交易场所、基准价都不明 | 同晚美股期货在跌、台湾大跌 | 只作新闻提及，不作概率的抵消项（同意审计 W3） |
-| 金十 12/6 19:57 华硕、仁宝否认暂停出货 vs [AI Weekly（转述 Nikkei）](https://aiweekly.co/alerts/compal-and-asus-freeze-nvidia-server-shipments-as-us-checks-bite)（12/2）、[Blockonomi](https://blockonomi.com/nvidia-corporation-nvda-stock-plunges-7-81-as-taiwan-ai-server-shipments-face-suspension/)（12/4） | 互相矛盾 | AI Weekly：“Compal and Asus halted all Nvidia AI server shipments pending Global Trade Compliance reviews”；Blockonomi：“Nvidia has asked Taiwanese manufacturing partners, including Compal and AsusTek, to suspend shipments”；两页都没有提到否认 | 两边都写进终稿，不下结论。AI Weekly 和 Blockonomi 都是转述，不是一手 |
-| [Global Eye 24](https://globaleye24.com/news/taiwans-taiex-plunges-5-pct-as-asian-stocks-and-us-futures-slide-4433) 的归因 | 把台湾下跌归因于周五费城半导体指数 −6.4%，没提 Nvidia 出货审查 | Bloomberg（swissinfo）写“Taiwan's benchmark index slumped over 4% as Nvidia said it's reevaluating some product shipments” | 归因用 Bloomberg |
-| Stocktitan 对 Oracle 12/14 财报日期 | 页面说引自 Oracle 投资者 FAQ，我没有读到 Oracle 原页面；审计说 Reuters 只写“mid-December” | [Stocktitan](https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026) | 终稿写“Stocktitan 引 Oracle FAQ，未读到原页面” |
-| Stocktitan 页面的自动摘要 | 页面后半段的机器摘要说周一没有财报，和同页表格（Toll Brothers 周一盘后）矛盾 | 同一页面 | 以表格为准 |
+| 金十 21:15 ET “S&P 期货持平、Nasdaq 期货 +0.1%”（草稿的主要依据） | 和同一时段及之后的英文读数不符 | Bloomberg 22:58 ET：S&P −0.2%、Nasdaq 100 −0.4%；Reuters 23:48 ET：−0.4% / −0.7%；FinScans 07:35 UTC 发布：−0.44% / −0.85%；investingLive 03:27 ET：−0.1% / −0.4% | 不用金十读数。终稿写“夜里最低约 −0.4%，03:27 ET 收窄到 −0.1%”，标明都是盘中 |
+| 各家期货读数之间 | 同一晚 S&P 期货从 −0.1% 到 −0.44% 不等，多数没有写读数时间 | IC Markets（06:38 UTC 发布）−0.23%；Tickmill（“欧洲开盘前”）−0.4%；Journal Arta（07:57 UTC）−0.1%（“in Asia”）；Reuters 早一版（03:18 UTC）−0.1% | 只用写明或可推定时间的 Bloomberg、Reuters、investingLive；薄成交的夜盘读数不单独调概率 |
+| 台湾加权指数的下跌原因 | Bloomberg 归因于 Nvidia 出货复查；Reuters 归因于台湾政府配合美方调查 AI 服务器转运到中国 | swissinfo（Bloomberg）：“losing 3.6% after Nvidia said it's reevaluating some product shipments”；AOL（Reuters）：“after the government said it was cooperating with US authorities investigating possible illegal transshipment” | 两种归因都写，终稿说明是同一件事的两面 |
+| 台湾加权指数收盘读数 | 各家数字不同：−3.6% 到 −5.07% | 盘中：Bloomberg −3.6%/−3.8%，Reuters −4.1%，Tickmill 约 −4.0%，Investing.com −4.7%（39,037.46）；收盘：FinScans −5.07%（审计另引 SBS 38,886.28，−5.07%） | 用 FinScans 的收盘 −5.07%，39,037.46 标为盘中。按 −4.7% 推算前收约 40,962.7，再按 −5.07% 得约 38,885.9，和审计引的 SBS 38,886.28 一致（我方算术） |
+| Newsquawk（StockNow）相关股票框 NVDA “$133.62 Close” | 和 Sheet 的 12/4 收盘 138.81 不符 | FinScans 写 Nvidia 周一亚洲时段一度 −3.7%，138.81 × 0.963 ≈ 133.67 | 判断为夜盘低点，不是收盘，不用 |
+| Newsquawk（StockNow）Dow 收盘 50,560 | 和 Journal Arta 行情条 50,760.79、Saxo 50,761 不符 | 三家对比 | 用 50,760.79，50,560 视为笔误 |
+| 金十 “被撤回的季度报告” | 用词错误 | StockAnalysis：“cannot file its third-quarter 10-Q on time”；Reuters（The Standard）：“plans to file the report within the extension period” | 终稿改为“延迟提交” |
+| 金十 SoftBank 5 年期 CDS 约 585bp、“2009 年 8 月以来最高” | 英文来源我没能打开（审计称 Phemex、Wisevoter 二手转述） | 可读锚点：NewsBytes（11/26）引 Bloomberg 数据 516bp，“not seen since October 2022”；两个说法不矛盾（585 若高于 2022 年 10 月的高点，“2009 年以来最高”可以成立） | 终稿标 (Jin10)，并写 516bp 锚点；写明是 12/5 东京上午即周五收盘状态 |
+| 金十 Oracle 2031 年债“约 8.55%” | 没找到英文来源 | Reuters 经 The Star（12/4）：2031 年债“rose to a record 8.47%”（Tradeweb），文中没有 8.55% | 终稿以 8.47% 为最后可核实值，8.55% 标 (Jin10)，删掉“周末还在上升”（公司债周末不交易） |
+| FedWatch 96.6% “比周五略高” | 读数时间早于 CME 18:00 ET 重新开盘 | 金十读数 12/6 17:03 ET；Reuters 周一亚洲盘“100% priced for an increase this week”；Saxo Morning Brew 写 94.7%/5.3%（没写读数时间，页面有未填完的占位符） | 终稿把 96.6% 定为周五收盘定价，现价用 Reuters；Saxo 的 94.7% 不用 |
+| Reuters “89 basis points of tightening by July” | 没写年份 | 上下文是本周加息 + 之后几次 | 按 2027 年 7 月理解，终稿写“到 7 月累计约 89bp” |
+| Longbridge（Wallstreetcn 来源）分析师语录“immediately followed by a Federal Reserve rate hike” | 和其他来源的时序不符（Fed 周三才开会） | Reuters、Bloomberg 都写周三决议 | 只用它的 TSMC −4.2% 作旁证，不用语录 |
+| Investing.com 台湾文章里的 TrendForce 下调（36% → 约 30%） | 审计读到（Yahoo 转载版），我这次读的加拿大版摘要没有这句 | — | 终稿标“审计读到，单一来源” |
+| Stocktitan 对 Oracle 12/14 财报日期 | 页面说引自 Oracle 投资者 FAQ，原页面没读到 | 上一轮 S5 核对 | 终稿写“未正式确认” |
 
 ## 核对一致的来源
 
 | 数据日期 | 指标 | 终稿用的数 | 核对来源 | 结果 |
 | --- | --- | --- | --- | --- |
-| 12/4 收盘 | S&P 500 7,297.07（−1.47%）、Nasdaq 24,186.78（−2.37%）、VIX 21.67（+17.39%）、TNX 50.22、NVDA 138.81（−7.81%）、ORCL 97.52（−9.42%）、SPLV 78.12（+0.45%） | 同 | Data Snapshot 2026-12-07 | 一致（金十写 S&P 7,297.03，按规则用 Sheet） |
-| 12/4 | 牛熊线 | 7,406.53 / 7,187.61 | 7,297.07 × 1.015 = 7,406.526；× 0.985 = 7,187.614 | 草稿的 7,187.62 已改（审计 E3） |
-| 12/4 | 距 10/6 高点 7,818.93 | −6.7% | 7,297.07 / 7,818.93 − 1 = −6.67%；高点来自 12/4 Position Decision | 一致 |
-| 12/4 | Nvidia NT 10-Q：material weakness、PwC 意见“should no longer be relied upon”、“did not result in a misstatement”、台湾管制产品出货重新评估 | 同 | [SEC NT 10-Q](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm)，签署日 12/4 | 一致。文件没写具体新期限，只勾选了 5 天宽限；12/9 是按到期日推算，和 watchlist、新闻摘要一致 |
-| 12/2–12/3 | Blanche：Nvidia 不是调查对象 | 同 | [RealClearPolitics](https://www.realclearpolitics.com/technology/video/ag-blanche-nvidia-is-a-good-corporate-citizen-and-not-a-target-of-doj-investigation-2026-12-03)（12/3，“they're not a target of an investigation. And they haven't been.”）；[Newsquawk](https://www.newsquawk.com/headlines/us-ag-blanche-on-nvidia-nvda-says-the-doj-is-not-investigating-its-chip-sales-doj-does-have-multiple-probes-of-illegal-sales-of-chips)（12/2 19:11 UTC） | 一致（审计 E2 成立） |
-| 12/6 | Blanche 在 ABC This Week：“no evidence of criminal wrongdoing” | 同 | [Investing.com](https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805)（12/6） | 一致，金十原话现在有了英文来源。注意 [GMA 11/24](https://www.goodmorningamerica.com/news/story/trump-administration-assured-nvidia-huang-facing-criminal-charges-138405808) 是另一场（司法部记者会），不是 12/6 |
-| 12/4 收盘定价 | FedWatch 12/9 加 25bp 96.6% | 同 | 金十 12/6 17:03 读数；[Kalshi 97%，FourWeekMBA](https://fourweekmba.com/ai-kalshi-puts-a-25bp-fed-hike-at-97-after-weak-jobs-data/)（12/4） | 数字一致；17:03 早于 18:00 期货开盘，所以是周五收盘的定价（审计 E1 成立） |
-| 12/4 | 非农 −6,000、失业率 4.0%、时薪 +0.2%；Dow Jones 共识 +8.6 万 | 同 | [StockAnalysis](https://stockanalysis.com/news/us-jobs-report-november-2026/)（12/4 8:55） | 一致；Reuters 调查 +9 万（watchlist），两种口径都写 |
-| 12/9 | Adobe 盘后，电话会 2–3pm PT | 同 | [Investing News Network](https://investingnews.com/adobe-to-announce-q4-fy2026-earnings-results-on-dec-9-2026/)（公司 11/30 公告） | 一致；12/5 周报写的 12/8 是错的 |
-| 12/7–12/10 | 财报日期和 EPS 共识：Toll Brothers $4.88（12/7 盘后）、AutoZone $36.06（12/8 盘前）、Synopsys $3.09、Lululemon $0.98（12/8 盘后）、Broadcom $3.45、Adobe $5.11（12/9 盘后，电话会 17:00）、Ciena $1.77（12/10 盘前）、Costco $4.89（12/10 盘后） | 同 | [Stocktitan](https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026)（12/4 04:54，Nasdaq 共识截至 12/4 4:01） | 一致 |
-| 12/4 | Oracle 5 年期 CDS 384.87bp（盘中）、2031 债 8.47%、2036 债 8.91% | 同 | watchlist（Reuters）；审计核对过 Reuters 转载 | 一致，本次没重开 |
-| 12/4 | WTI 结算 83.15、Brent 91.63 | 同 | Newsquawk 标题；审计用 Xinhua 独立核对 | 一致，本次没重开 |
-| 12/3 | HY OAS 3.48% | 同 | watchlist（FRED）；审计读到 FRED 下次更新 12/7 | 一致，本次没重开 |
-| — | VIX 一周标准差 21.67 ÷ √52 ≈ 3.0%；情景模型：基准 30.9/38.3/30.9，−0.7% 时 23.2/37.3/39.5，−0.5% 时 25.2/37.8/36.9，−0.26% 时 27.9/38.2/34.0 | 用 −0.26% | 我用 Python 复算 | 和审计 W1 的数一致 |
-| 10/28–29 等 | capex、云增速、未交付订单、FactSet 11/20、forward P/E、OpenAI 收入报道、CoreWeave、STT GDC、ZanKore、BCRED、通胀和就业分项 | 同 | 对照 watchlist 2026-12-07 的原文逐项比对 | 和 watchlist 一致；这些原始来源本次没有重开 |
-| 12/5 周报 | 上周概率 20/45/35、Broadcom 下季营收共识 $37.3B、Dow −0.77%、Broadcom 12/4 约 −7.8%、费城半导体 −6.4% | 同 | Weekly Report 2026-W49 | 和周报一致；$37.3B 的原始来源没有独立核实 |
+| 12/4 收盘 | S&P 500 7,297.07（−1.47%）、Nasdaq 24,186.78（−2.37%）、VIX 21.67（+17.39%）、TNX 50.22（5.022%）、NVDA 138.81（−7.81%）、ORCL 97.52（−9.42%）、SPLV 78.12（+0.45%） | 同 | Data Snapshot 2026-12-07；Journal Arta 行情条（S&P、Nasdaq 同数）；Saxo（S&P 7,297） | 一致（金十 S&P 7,297.03 是源错，按规则用 Sheet） |
+| 12/4 收盘 | Dow 50,760.79（−0.77%） | 同 | Journal Arta 行情条；Saxo 50,761；金十 | 一致 |
+| 12/4 收盘 | 2 年期 4.797%（−8.0bp） | 同 | [Mortgage News Daily](https://www.mortgagenewsdaily.com/treasury/2yr)；[Saxo](https://home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-7-2026-07122026)“about 8bps to 4.80%” | 两家独立来源一致。上一轮 S5 只有盘中 4.813%，这次换成收盘 |
+| 12/4 | 牛熊线 7,406.53 / 7,187.61 | 同 | Python：7,297.07 × 1.015 = 7,406.526；× 0.985 = 7,187.614 | 一致（草稿的 7,187.62 已改，审计 E4） |
+| 12/4 | 17.06 倍、盈利收益率 5.86%、EPS −3%/−5% 为 $414.87/$406.32、对应 17.59/17.96 倍；距 10/6 高点 −6.67%；21.67/√52 = 3.01%；VIX 前收 18.46 | 同 | Python 复算 | 一致 |
+| 12/7 盘中 | Nvidia 约 $136.20 相对 138.81 为 −1.88%；Brent 92.99 相对 91.63 为 +1.48%；WTI 84.43 相对 83.15 为 +1.54% | 约 −1.9%、约 +1.5% | Python 复算；Reuters 自己写 Brent +1.5%、WTI +1.5% | 一致 |
+| 12/4 | Nvidia NT 10-Q：延迟提交、material weakness、PwC 意见不再可依赖、已公布财报没有错报、台湾管制产品出货重新评估、出口管制违规调查 | 同 | [StockAnalysis](https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses)（12/4 17:48 ET）：“reviewing some shipments of controlled products in Taiwan”，期限“Wednesday, December 9”；[The Standard（Reuters）](https://www.thestandard.com.hk/finance/article/350521/Nvidia-delays-quarterly-filing-as-board-probes-CEO-Huang-export-control-practices)：“re-evaluating some product shipments in Taiwan to comply with US export regulations”；SEC 原文上一轮 S5 读过 | 一致（审计 E3、O1 成立） |
+| 12/6 | Blanche “no evidence” | 同 | [Bloomberg 经 swissinfo](https://www.swissinfo.ch/eng/stocks-slip-as-ai-trade-faces-scrutiny,-bonds-fall:-markets-wrap/92497430)；上一轮 S5 另有 Investing.com 12/6 | 一致（审计 O4 成立） |
+| 12/2–3 | Blanche：Nvidia 不是调查对象 | 同 | RealClearPolitics 文字稿、Newsquawk 12/2（上一轮 S5 核对） | 一致 |
+| 12/4 | Oracle 5 年期 CDS 384.87bp（+21.27bp，Markit）、2031 年债 8.47%、2036 年债 8.91%（Tradeweb）、BBB− | 同 | [The Star（Reuters）](https://www.thestar.com.my/tech/tech-news/2026/12/05/oracle039s-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high)；[PrimeXBT](https://primexbt.com/news/oracles-credit-default-swaps-hit-a-record-384-87-basis-points-as-ai-buildout-wor/)（转 Crypto Briefing，同数） | 一致 |
+| 12/6 22:58 ET 至 12/7 03:27 ET | 期货、10 年期 5.04%、USD/JPY 160.87–160.92、Brent 约 $93、WTI $84.38–84.43、金 $3,765–3,771、日经 −0.6%、Eurostoxx −0.2%、DAX −0.4%、Nvidia 夜盘一度 −2.7% | 同 | Bloomberg（swissinfo，两版）、Reuters（AOL，两版）、investingLive、Tickmill（USD/JPY 160.70、Brent 约 $92）、IC Markets（10 年期 5.034） | 各家在同一范围内，终稿给出范围或注明来源 |
+| 12/7 亚洲盘 | Fed：期货 100% 定价本周加息，到 7 月约 89bp；Citi 预计 1 月再加 | 同 | [Reuters 经 AOL](https://www.aol.com/articles/asia-shares-edge-down-wary-011220000.html)（04:48 UTC 更新）；[freedom969](https://www.freedom969.com/business/shares-slip-in-asia-nvidia-saga-keeps-focus-on-ai-risk)（早一版同句） | 一致 |
+| 12/7 | 黄仁勋 12/10 众议院情报委员会闭门会议 | 同 | Reuters（AOL）、Newsquawk（StockNow） | 一致，金十这条现在有英文来源 |
+| 12/7 | 23 小时交易从周日晚开始 | 同 | Bloomberg、Journal Arta、Saxo（“most liquid US stocks can be traded 23/5”） | 一致；金十说的 74 亿美元成交额没有英文来源，仍标 (Jin10) |
+| 12/7 | 鸿海 11 月营收 +49.3% 至 TWD 1.26 万亿；Anthropic/OpenAI 把 post-quantum 迁移提前到 2027 年上半年 | 同 | [Newsquawk 经 StockNow](https://stocknow.ai/en/breaking-news/f3q3hooqc39p7ry77n6b3itr/newsquawk-daily-european-equity-opening-news-7th-december-2026)（06:54 UTC）；Bloomberg 写“mid-2027” | 一致（时间表述有小差异，终稿两种都写） |
+| 12/1 | 拨款：12/11 到期、无协议、伊朗战争经费限制是卡点、Collins 折中、Golden Dome $5B | 同 | [WJLA](https://wjla.com/news/local/story/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland)；[IBTimes UK](https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057) | 一致；12/7 状态（审计引 NewsLantern）没能核对 |
+| 12/7–12/10 | 财报日期和 EPS 共识（Toll Brothers $4.88、AutoZone $36.06、Synopsys $3.09、Lululemon $0.98、Broadcom $3.45、Adobe $5.11、Ciena $1.77、Costco $4.89） | 同 | Stocktitan 12/4（上一轮 S5 核对）；Adobe 12/9 公司公告（审计核对） | 一致 |
+| 12/4 | FedWatch 96.6% / 3.4%，1 月 65.5% / 2.3% | 同 | 审计引 TradingKey 12/4；Kalshi 97%（FourWeekMBA，上一轮 S5 核对） | 数字一致；归属日期改为 12/4 收盘 |
+| 12/4 | WTI 83.15、Brent 91.63 结算 | 同 | Newsquawk 标题（草稿、审计、上一轮 S5 核对） | 一致，本次没重开 |
+| 其他经 watchlist 引用的条目 | capex、云增速、未交付订单、FactSet 11/20、$427.70、forward P/E、OpenAI 收入报道、CoreWeave、STT GDC、ZanKore、BCRED、HY 3.48%、通胀和就业分项 | 同 | 对照 watchlist 2026-12-07 原文 | 和 watchlist 一致；原始来源这次没有重开 |
 
 ## 新来源（这次新找到并用进终稿的）
 
-- [NVIDIA Form NT 10-Q（SEC）](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm)，12/4：一手来源。原文：“NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.” 内部调查也覆盖“whether there have been violations of export control rules”。这比审计用的 Taipei Times、Investing.com 转述更硬，以后同类事项先查 SEC EDGAR。
-- [Bloomberg 市场综述（swissinfo 转载）](https://www.swissinfo.ch/eng/stocks-drop-with-nasdaq-futures,-bitcoin-steady:-markets-wrap/92497430)，数据时点东京 10:33（20:33 ET）：S&P 500 期货 −0.2%，Nasdaq 100 期货 −0.3%，“Taiwan's benchmark index slumped over 4% as Nvidia said it's reevaluating some product shipments”。Bloomberg 原站读不到时，swissinfo 的转载正文可读。
-- [Investing.com 期货快讯](https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805)，20:51 ET：S&P 500 期货 −0.26% 报 7,285.75，Nasdaq 100 期货 −0.40% 报 26,826.50，Dow 期货 −0.4% 报 50,613.0；Blanche ABC 原话。注意：URL 写“rise”，正文标题已改成“fall”，页面在更新。
-- [Investing.com: Nvidia reviews Taiwan chip shipments](https://www.investing.com/news/company-news/nvidia-reviews-taiwan-chip-shipments-amid-us-export-compliance-concerns-5068711)，12/5：Gigabyte GB300 NVL72 机柜经保修记录追溯，Gigabyte 说 2025 年底凭台湾出口许可卖给马来西亚客户；台湾总部客户收入 $30.3B，约占 $115.8B 季度收入的 26%（按客户总部）。
-- [Reuters 经 Investing.com: Taiwan working with US to investigate transshipment](https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794)，12/6 晚：台湾经济部说正配合美方调查高端 AI 服务器经第三国转运到中国。
-- [Global Eye 24](https://globaleye24.com/news/taiwans-taiex-plunges-5-pct-as-asian-stocks-and-us-futures-slide-4433)，12/7 约 01:56 UTC：Taiex −5% 到 38,911.07，KOSPI −2%，日经 −0.51%。AI 辅助写作的聚合站，只作点位参考。
-- [Finimize](https://finimize.com/content/treasury-yields-slid-after-a-surprise-november-jobs-dip)，12/4 约 9:35 ET：2 年期盘中 4.813%（−4.9bp），10 年期盘中约 5.036%（−4bp）。盘中值，不是收盘。
+- [investingLive: European stock market open](https://investinglive.com/stocks/european-stock-market-open-a-tentative-start-as-tech-jitters-persist/)（12/7 08:27 UTC = 03:27 ET）：S&P 500 期货 −0.1%、Nasdaq 期货 −0.4%、Eurostoxx −0.2%、DAX −0.4%。离 S5 运行时间最近的带时间期货读数。
+- [Reuters 经 AOL: Asia shares edge down, with wary eye on Nvidia](https://www.aol.com/articles/asia-shares-edge-down-wary-011220000.html)（04:48 UTC 更新）：一条里有期货、台湾归因、Fed 定价、USD/JPY、油、Nvidia 价格，Reuters 正文可读的替代入口。
+- [Bloomberg 经 swissinfo，同一 URL 编号 92497430 的更新版](https://www.swissinfo.ch/eng/stocks-slip-as-ai-trade-faces-scrutiny,-bonds-fall:-markets-wrap/92497430)：标题随更新改变，旧链接（审计用的标题版）读不到时，搜索新标题能找到同一篇的新版本。
+- [FinScans](https://finscans.com/news/2026/12/07/global-stocks-slip-as-nvidia-woes-and-export-controls-hit)（07:35 UTC）：TAIEX 收跌 5.07%。小站，但收盘数和审计引的 SBS 一致。
+- [Mortgage News Daily: 2-year Treasury](https://www.mortgagenewsdaily.com/treasury/2yr)：每日 2 年期收盘表，带日期。表里有一行“Dec 06 2026”（周日）4.817，来源不明，不用。
+- [Saxo Morning Brew 12/7](https://home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-7-2026-07122026)：2 年期、10 年期周五变动。页面有未填完的占位符，只用作第二来源。
+- [Newsquawk 经 StockNow](https://stocknow.ai/en/breaking-news/f3q3hooqc39p7ry77n6b3itr/newsquawk-daily-european-equity-opening-news-7th-december-2026)（06:54 UTC）：鸿海营收、post-quantum、台湾芯片股归因。
+- [The Star（Reuters）Oracle CDS](https://www.thestar.com.my/tech/tech-news/2026/12/05/oracle039s-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high)：带 Markit 和 Tradeweb 出处的 Reuters 全文转载，比 Kotak Neo、PrimeXBT 更硬。
+- [NewsBytes SoftBank CDS](https://www.newsbytesapp.com/news/business/softbank-s-credit-risk-jumps-above-500-basis-points/story)（11/26）：516bp，Bloomberg 数据，作为 585bp 的英文锚点。
+- [WJLA](https://wjla.com/news/local/story/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland) 和 [IBTimes UK](https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057)（12/1）：拨款卡点的英文原文。
 
 ## 给后面步骤的提示
 
-- 12/9 之前，任何关于 Nvidia 10-Q 的判断先查 SEC EDGAR 有没有新文件（10-Q 或 8-K），不要只看转述。
-- 2 年期和 real yield：Treasury 和 FRED 的 12/4 数据预计 12/7 起可读，下一份报告补上，并说明本期只有盘中值。
+- 审计文件里的链接常常不能直接打开；先用搜索把同一篇找出来（标题可能已更新），再读。
+- 23 小时交易开始后，期货和 Nvidia 夜盘读数一晚上会来回好几次（这次 S&P 期货 −0.1% → −0.4% → −0.1%），引用时必须写读数时间，最好取离写作时间最近的一个。
+- 12/9 之前，Nvidia 10-Q 的判断先查 SEC EDGAR 有没有新文件（10-Q 或 8-K）。
+- 10 年期 TIPS real yield 和 12/4 的 high yield 利差这次都没拿到，下一份报告试 FRED 或 Treasury 的 Real Yield Curve 页面。
 
 Status: complete
