@@ -43,7 +43,7 @@ An input counts as **missing** when its file is absent or its last line is not `
 
 | ID | When | Step | Model | Instructions | Reads | Writes | If an input is missing |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| S1 | D-1, 6:05pm | Data snapshot | Sonnet | [Getting Market Data](../Instructions/Getting%20Market%20Data%20Instructions.md) | Google Sheet | `Drafts/[D]/Data Snapshot.md` | Writes an incomplete file |
+| S1 | D-1, 5:00pm | Data snapshot | Sonnet | [Getting Market Data](../Instructions/Getting%20Market%20Data%20Instructions.md) | Google Sheet | `Drafts/[D]/Data Snapshot.md` | Writes an incomplete file |
 | S1b | D-1, 6:05pm | Watchlist | Sonnet | [Watchlist](../Instructions/Watchlist%20Instructions.md) | The latest earlier watchlist, the latest earlier US final report, fresh sources | `Drafts/[D]/watchlist.md` | Runs on what exists and says so in its 今日变化 section |
 | S2 | D-1, 6:05pm | News summary | Sonnet | [News Summary](../Instructions/News%20Summary%20Instructions.md) | Web | `Drafts/[D]/News Summary.md` | Writes an incomplete file |
 | S3 | D-1: US 6:35pm (Canada 6:39pm and Gold 6:43pm: paused) | Draft report, one run per active market | Sonnet | [US](../Instructions/US%20Market%20Report%20Instructions.md), [Canada](../Instructions/Canada%20Market%20Report%20Instructions.md), [Gold](../Instructions/Gold%20Market%20Report%20Instructions.md) | Snapshot, news summary, the watchlist | `Drafts/[D]/[Market]/[Market] Market Report - Draft.md` | See Handoffs |
@@ -74,7 +74,7 @@ These steps collect the inputs for the Daily Market Report.
 ## Watchlist (S1b)
 A persistent checklist of what could move the market, grouped by driver, with readings, arrows and trigger levels. There are no traffic lights or overall score.
 
-- A Sonnet agent runs at 6:05pm, at the same time as the snapshot and the news summary.
+- A Sonnet agent runs at 6:05pm, after the snapshot (5:00pm), at the same time as the news summary.
 - It reads the latest earlier US final report, so the watchlist follows the latest finished analysis, and then updates the watchlist from fresh sources and the snapshot.
 - Only the US watchlist exists now. Canada and Gold would follow with the same rules if they are re-enabled.
 - Every run writes a new file, `Drafts/[D]/watchlist.md`: a full copy of the latest earlier file with only the changed items updated. The list is not rebuilt each day, and a section at the top lists the day's changes, so the files can be compared day to day. The last line of the file is the status of that run.
