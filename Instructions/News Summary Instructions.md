@@ -6,7 +6,7 @@ Output: `Drafts/[D]/News Summary.md`
 
 ## Task
 
-Browse recent news and write a summary of what matters for the US, Canada and Gold markets. The search should be broad and deep, and you are free to explore any area you think matters, such as financial news, policy news, etc. Do not waste tokens, and stop when appropriate. Focus primarily on today's news. Older news is fine as long as you clearly mark its date in the report. Use English-language sources only. Write in Chinese, with market terms, tickers and company names in English.
+Summarize today's news from the Jin10 file for the day you run, `code/data/jin10/YYYY-MM-DD.md` (the date is the day you run, in ET). Pull the repo first, because the file is updated every 30 minutes. Read the whole file, then write a summary of what matters for the US, Canada and Gold markets. Do not search the web and do not use other news sources. Skip items that have no clear link to these three markets. Write in Chinese, with market terms, tickers and company names in English.
 
 When done, commit the file and push. If the push is rejected, pull with rebase and push once more.
 
@@ -15,7 +15,7 @@ When done, commit the file and push. If the push is rejected, pull with rebase a
 ```
 # News Summary - [D]
 
-Window: [start] to [end] ET
+Window: [time of the earliest item used] to [time of the latest item used] ET
 
 ## 美股
 - ...
@@ -29,20 +29,7 @@ Window: [start] to [end] ET
 Status: complete
 ```
 
-- One bullet per news item, with a source link. Never combine several items in one bullet.
-- Bad bullet (several items jumbled in one bullet; write each as its own bullet instead):
-
-    ```
-    - 加息预期(2026-12-06 08:12 ET，引 CME FedWatch 周五读数): 12/9 加息 25bp 的概率约 92% 到 97%，加息 50bp 的概率从约 14% 降到约 7%。本周日程: 12/9(周三)14:00 ET Fed 决议，14:30 新闻发布会并公布新经济预测；Broadcom 12/9 收盘后公布财报(指引营收约 $348 亿)；Nvidia 称 10-Q 在 12/9 前提交；12/10(周四)08:30 ET 11 月 CPI；Oracle 12/14 公布财报(文章所述，未经公司官方页面核实)。12/7(周一)只有 consumer credit。[financefeeds](https://financefeeds.com/dow-jones-50760-sunday-futures-reopen-into-fed-hike-week-bull-51257-bear-50183/)
-    ```
-
-- Good bullet (illustrative only, not real news):
-
-    ```
-    - 美国 11 月 CPI 同比 3.1%，高于预期的 2.9%，核心 CPI 环比 0.3%；交易员下调 12 月降息预期。[Reuters](https://www.reuters.com/...)
-    ```
-
-    One item per bullet, kept short (one or two sentences), with the key numbers and units as the source gives them and a link to the specific article. Mark the date if the item is not from today.
+- One bullet per news item. Never combine several items in one bullet.
 - 跨市场 is news that moves more than one market.
 - Write each heading even if empty ("无").
-- End with `Status: complete`, or `Status: incomplete - <reason>` if something stopped you from finishing.
+- End with `Status: complete`, or `Status: incomplete - <reason>` if something stopped you from finishing, for example the Jin10 file for the day is missing.
