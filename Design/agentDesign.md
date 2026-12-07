@@ -152,8 +152,9 @@ Reads the week's final reports, Daily Briefs, audits and position decisions.
         - watchlist.md
         - Data Snapshot.md
         - News Summary.md
-- Plan
+- Design
     - agentDesign.md
+    - _archive (earlier versions of instructions)
 - Instructions
     - Getting Market Data Instructions.md
     - News Summary Instructions.md

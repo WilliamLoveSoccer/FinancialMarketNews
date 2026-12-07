@@ -15,7 +15,7 @@ Times are ET start times. The three markets do not depend on each other, so thei
 ## Steps
 
 1. **Pull the repo.** The market is named in the start message. Work out the date you are running on (ET) yourself, unless the prompt gives a date. D is the date of the Position Decision your files are for, which is the date you are running on.
-2. **Check inputs.** For S4 and S5, if the draft is missing (see Status lines in `Plan/agentDesign.md`), write the output file as the title and `Status: incomplete - draft missing`, push it, and stop. For S3, the news summary and watchlist rules are in the report instructions.
+2. **Check inputs.** For S4 and S5, if the draft is missing (see Status lines in `Design/agentDesign.md`), write the output file as the title and `Status: incomplete - draft missing`, push it, and stop. For S3, the news summary and watchlist rules are in the report instructions.
 3. **Do the step**, following its instruction file. Read only your own market's files. Never read another market's draft, audit or report. For S3, the watchlist is `Drafts/[D]/watchlist.md`; Canada and Gold lists will follow.
 4. **Check the output.** Each output file exists and its last line is a status line.
 5. **Commit and push your own files only.** If the push is rejected, pull with rebase and push once more; if it still fails, say so in the status line.
@@ -23,5 +23,5 @@ Times are ET start times. The three markets do not depend on each other, so thei
 
 ## Rules
 
-- A run never touches another run's files and never waits for another run. A missing input is handled as `Plan/agentDesign.md` says in its Handoffs table.
+- A run never touches another run's files and never waits for another run. A missing input is handled as `Design/agentDesign.md` says in its Handoffs table.
 - A run that finds its own output file already there is a rerun: replace it only with a complete result or a newer reading.
