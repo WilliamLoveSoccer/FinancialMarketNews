@@ -1,5 +1,7 @@
 # Canada Market Report — Instructions
 
+> **PAUSED since 2026-12-07.** No step runs for Canada: no draft, audit or final report, and no other step covers it. Kept as is for re-enabling; follow it only if Will re-enables Canada (see Paused markets in `Design/agentDesign.md`).
+
 How the Canada market report is written. The draft step and the final report step of `Design/agentDesign.md` both follow this page. Each is one run for this market only; the run rules (commit) are in `Instructions/Market Run Rules Instructions.md`.
 
 - **Files**: draft at `Drafts/[D]/Canada/Canada Market Report - Draft.md`; final at `Reports/[D]/Canada Market Report.md`. D is the date of the Position Decision the report is for; the report covers the market up to its last close. End each file with `Status: complete` or `Status: incomplete - <reason>`.

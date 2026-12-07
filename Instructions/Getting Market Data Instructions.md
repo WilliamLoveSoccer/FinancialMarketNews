@@ -21,7 +21,7 @@ Output: `Drafts/[D]/Data Snapshot.md`
 1. **Pull the repo.** Work out the date you are running on (ET) yourself, unless the prompt gives a date. D is the day after you run.
 2. **Read the sheet.** Follow the Sheet-tracked data section. Read all of Sheet1 through the Google Sheets connector. Never edit the sheet.
 3. **Check the rows.** Compare what you read with the table in the Sheet-tracked data section. A missing expected row is written with every cell empty and the note 没查到. A new row in the sheet is copied and noted 新增行.
-4. **Check the anchor rows.** For each market that traded on the day you run, its anchor row (S&P 500 for the US, S&P/TSX for Canada, GLD for Gold) should carry a tradetime dated that day. If it does not, still write the file, mark the row 旧数据, and end with `Status: incomplete - <row> not dated the run date`.
+4. **Check the anchor rows.** For each active market that traded on the day you run (US only while Canada and Gold are paused since 2026-12-07; the S&P/TSX and GLD rows are still copied but their anchor check is skipped), its anchor row (S&P 500 for the US, S&P/TSX for Canada, GLD for Gold) should carry a tradetime dated that day. If it does not, still write the file, mark the row 旧数据, and end with `Status: incomplete - <row> not dated the run date`.
 5. **Write the file** in the format below.
 
 ### Rules
@@ -92,6 +92,8 @@ The sheet is "Daily Market Tracker For Claude" (Sheet1; columns: name, ticker, p
 Changing this table needs Will's approval, and the snapshot step's row check follows it.
 
 ## Macro data to find
+
+**Paused:** Canada and Gold are paused since 2026-12-07. Skip the Canada and Gold items (Canada yields, BoC, StatCan, TSX calendar and releases, gold spot, GVZ, gold ETF flows) while paused; they stay listed for re-enabling.
 
 Search for each item. What to find, and a note where the definition matters.
 
