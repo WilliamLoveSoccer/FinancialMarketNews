@@ -113,7 +113,7 @@ Add fast, drop slowly.
 
 - By default an "Also watching" item that has not spread 1–2 weeks after its event is dropped (you may shorten or extend that, with a stated reason).
 - An item that stays calm with no dated event ahead moves to "Dormant", with the trigger that would bring it back written next to it. Do not delete it.
-- If a figure cannot be found three checks in a row, do not drop the item quietly: say so in 今日变化 and flag it so the Daily Brief tells Will.
+- If a figure cannot be found three checks in a row, do not drop the item quietly: say so in 今日变化 and flag it so Will sees it.
 - If an item's logic turns out to be wrong, drop it and write the evidence.
 
 ## No moving the goalposts

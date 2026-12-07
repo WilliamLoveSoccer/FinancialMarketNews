@@ -4,7 +4,7 @@ How the weekly report is written. It runs Saturday at 6:07am ET, after Friday's 
 
 - **Principle**: the daily reports write, the weekly report reads. It is built on this week's daily reports, which have already filtered the news. It is not a fresh search of the whole week, apart from the blind coverage check.
 - **Role**: the main agent, acting as chair of an investment committee. One page per week for the active markets. **Paused:** Canada and Gold are paused since 2026-12-07, so the page covers the US only; every Canada or Gold part below, including PREF (a Canadian fund holding), is skipped while paused and kept for re-enabling. A paused market's missing reports are not run-health problems.
-- **Process**: the main agent creates the page and sends out one subagent per active market at once (US only now; Canada and Gold when re-enabled). Each reads every daily report and audit for its market from this week, this week's Daily Briefs and the last weekly report, then writes its own sections. The main agent writes the rest and checks the whole page.
+- **Process**: the main agent creates the page and sends out one subagent per active market at once (US only now; Canada and Gold when re-enabled). Each reads every daily report and audit for its market from this week and the last weekly report, then writes its own sections. The main agent writes the rest and checks the whole page.
 - **What to check fresh**: add any news since Friday's final reports. Verify the week's closing prices and any figure a weekly conclusion rests on. If a daily report was wrong, correct it here and say so. Check next week's event dates. The PREF section is checked in full. If a daily report is missing, say which one. Score calls and answers as originally written: a 更正 line never changes the probabilities or answers being scored.
 - **Structure**: the parts below, then Sources (collapsed).
   - **本周速览**: one paragraph covering the active markets, then a small table: market, the week's close and % move, 下周 牛 / 震 / 熊 probabilities with the main scenario in bold.
@@ -39,7 +39,7 @@ Written in the 系统复盘 section.
 - **Scores**: a short summary of 判断打分 and 仓位决策打分. Classify each wrong call as missing information, reasoning error, or bad luck (an event nobody could have known).
 - **Error counts**: per report, the confirmed audit findings and the errors found after publishing, against last week's counts.
 - **Blind coverage check**: a separate agent that reads none of the reports lists the events of the week that mattered most for the S&P 500 (and, when active, Canadian equities and PREF holdings, and gold). Compare with what the reports covered.
-- **Quality check**: the Daily Briefs and position decisions have no daily audit. Verify at least five key figures or claims across them.
+- **Quality check**: position decisions have no daily audit. Verify at least five key figures or claims across them.
 - **Run health**: missing, unfinished or late files.
 - **Will's feedback**: comes first and needs only one occurrence.
 - 好的地方, 不好的地方, 怎么改.
@@ -75,4 +75,4 @@ Propose at most 3 changes a week; take the most important. If nothing meets the 
 
 ## Corrections
 
-Only for an error you verified yourself that affects a conclusion (a view, a probability, an alert, or a figure a decision rests on): add one line directly under the title of the affected Daily Brief, macro or weekly report: "更正（周报 MM-DD）：原文…；应为…。". Change nothing else, and never add the same correction twice. Never edit position decision files.
+Only for an error you verified yourself that affects a conclusion (a view, a probability, an alert, or a figure a decision rests on): add one line directly under the title of the affected macro or weekly report: "更正（周报 MM-DD）：原文…；应为…。". Change nothing else, and never add the same correction twice. Never edit position decision files.
