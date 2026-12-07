@@ -17,6 +17,8 @@ When done, commit the file and push. If the push is rejected, pull with rebase a
 
 Window: [time of the earliest item used] to [time of the latest item used] ET
 
+Source: Jin10 (all items)
+
 ## 美股
 - ...
 ## 加股
@@ -29,7 +31,7 @@ Window: [time of the earliest item used] to [time of the latest item used] ET
 Status: complete
 ```
 
-- One bullet per news item. Never combine several items in one bullet.
+- One bullet per news item. Never combine several items in one bullet. Do not attach a source link to any bullet; the Source line covers all items.
 - 跨市场 is news that moves more than one market.
 - Write each heading even if empty ("无").
 - End with `Status: complete`, or `Status: incomplete - <reason>` if something stopped you from finishing, for example the Jin10 file for the day is missing.
