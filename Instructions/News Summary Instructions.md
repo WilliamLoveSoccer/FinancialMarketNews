@@ -29,7 +29,20 @@ Window: [start] to [end] ET
 Status: complete
 ```
 
-- One bullet per news item, with a source link.
+- One bullet per news item, with a source link. Never combine several items in one bullet.
+- Bad bullet (several items jumbled in one bullet; write each as its own bullet instead):
+
+    ```
+    - 加息预期(2026-12-06 08:12 ET，引 CME FedWatch 周五读数): 12/9 加息 25bp 的概率约 92% 到 97%，加息 50bp 的概率从约 14% 降到约 7%。本周日程: 12/9(周三)14:00 ET Fed 决议，14:30 新闻发布会并公布新经济预测；Broadcom 12/9 收盘后公布财报(指引营收约 $348 亿)；Nvidia 称 10-Q 在 12/9 前提交；12/10(周四)08:30 ET 11 月 CPI；Oracle 12/14 公布财报(文章所述，未经公司官方页面核实)。12/7(周一)只有 consumer credit。[financefeeds](https://financefeeds.com/dow-jones-50760-sunday-futures-reopen-into-fed-hike-week-bull-51257-bear-50183/)
+    ```
+
+- Good bullet (illustrative only, not real news):
+
+    ```
+    - 美国 11 月 CPI 同比 3.1%，高于预期的 2.9%，核心 CPI 环比 0.3%；交易员下调 12 月降息预期。[Reuters](https://www.reuters.com/...)
+    ```
+
+    One item per bullet, kept short (one or two sentences), with the key numbers and units as the source gives them and a link to the specific article. Mark the date if the item is not from today.
 - 跨市场 is news that moves more than one market.
 - Write each heading even if empty ("无").
 - End with `Status: complete`, or `Status: incomplete - <reason>` if something stopped you from finishing.
