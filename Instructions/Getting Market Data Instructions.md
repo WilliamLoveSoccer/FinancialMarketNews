@@ -12,7 +12,7 @@ Who reads what:
 
 ## Data snapshot step
 
-Claude Sonnet runs this at 10:07pm ET every day, the evening before D (the date of the Position Decision the snapshot is for): read the Google Sheet and save what it shows. No news and no analysis. For this step the sheet is the only source: never use another source, and never look up a missing or doubtful value elsewhere.
+Claude Sonnet runs this at 6:05pm ET every day, the evening before D (the date of the Position Decision the snapshot is for): read the Google Sheet and save what it shows. No news and no analysis. For this step the sheet is the only source: never use another source, and never look up a missing or doubtful value elsewhere.
 
 Output: `Drafts/[D]/Data Snapshot.md`
 
@@ -28,7 +28,7 @@ Output: `Drafts/[D]/Data Snapshot.md`
 
 - Copy values exactly as the sheet shows them. Do not round, calculate or fill in. The one exception is TNX below.
 - Test only the date part of tradetime against the day you run. Copy the time as shown. The time zone of tradetime is not confirmed, so never convert times or compare them between rows.
-- Notes to use in the note column: a tradetime date that is not the day you run (旧数据); `#N/A` or an empty cell (没查到); an intraday value if you run before 4pm ET (盘中). Run at 10:07pm as scheduled, a value dated the day you run is that day's close and needs no mark.
+- Notes to use in the note column: a tradetime date that is not the day you run (旧数据); `#N/A` or an empty cell (没查到); an intraday value if you run before 4pm ET (盘中). Run at 6:05pm as scheduled, a value dated the day you run is that day's close and needs no mark.
 - INDEXCBOE:TNX: copy the raw value and give the yield (value ÷ 10) in the note.
 - USD/CAD has no tradetime: note the time you read it (ET).
 - changepct is a percent as the sheet shows it (-1.47 means -1.47%). Copy it as shown.

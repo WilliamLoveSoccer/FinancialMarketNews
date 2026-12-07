@@ -1,6 +1,6 @@
 # News Summary — Instructions
 
-Claude Sonnet runs this at 11:07pm ET every day, the evening before D (the date of the Position Decision the summary is for). One summary covers the active markets in one file. **Paused:** Canada and Gold are paused since 2026-12-07, so only the US is covered now; see the Paused notes below.
+Claude Sonnet runs this at 6:05pm ET every day, the evening before D (the date of the Position Decision the summary is for). One summary covers the active markets in one file. **Paused:** Canada and Gold are paused since 2026-12-07, so only the US is covered now; see the Paused notes below.
 
 Output: `Drafts/[D]/News Summary.md`
 

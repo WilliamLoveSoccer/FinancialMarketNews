@@ -6,15 +6,15 @@ Shared by S3 (Draft report), S4 (Audit) and S5 (Final report). Each of these ste
 
 | Step | Model | Follows | Writes | US | Canada (paused) | Gold (paused) |
 | --- | --- | --- | --- | --- | --- | --- |
-| S3 Draft report | Sonnet | That market's report instructions, draft step | `Drafts/[D]/[Market]/[Market] Market Report - Draft.md` | 1:07am | 1:11am | 1:15am |
-| S4 Audit | Opus | `Instructions/Audit Instructions.md` | `Drafts/[D]/[Market]/[Market] Market Report Audit.md` | 3:07am | 3:11am | 3:15am |
-| S5 Final report | Opus | That market's report instructions, final report step | `Reports/[D]/[Market] Market Report.md` and `Drafts/[D]/[Market]/[Market] Source Notes.md` | 4:07am | 4:11am | 4:15am |
+| S3 Draft report | Sonnet | That market's report instructions, draft step | `Drafts/[D]/[Market]/[Market] Market Report - Draft.md` | 6:35pm | 6:39pm | 6:43pm |
+| S4 Audit | Opus | `Instructions/Audit Instructions.md` | `Drafts/[D]/[Market]/[Market] Market Report Audit.md` | 6:55pm | 6:59pm | 7:03pm |
+| S5 Final report | Opus | That market's report instructions, final report step | `Reports/[D]/[Market] Market Report.md` and `Drafts/[D]/[Market]/[Market] Source Notes.md` | 7:15pm | 7:19pm | 7:23pm |
 
 Times are ET start times. The three markets do not depend on each other, so their runs start a few minutes apart, only to spread the load. Runs have no time limit: take the time the work needs. Market report instructions: `Instructions/US Market Report Instructions.md`, `Instructions/Canada Market Report Instructions.md`, `Instructions/Gold Market Report Instructions.md`.
 
 ## Steps
 
-1. **Pull the repo.** The market is named in the start message. Work out the date you are running on (ET) yourself, unless the prompt gives a date. D is the date of the Position Decision your files are for, which is the date you are running on.
+1. **Pull the repo.** The market is named in the start message. Work out the date you are running on (ET) yourself, unless the prompt gives a date. D is the date of the Position Decision your files are for, which is the day after you run: these steps run in the evening before D.
 2. **Check inputs.** For S4 and S5, if the draft is missing (see Status lines in `Design/agentDesign.md`), write the output file as the title and `Status: incomplete - draft missing`, push it, and stop. For S3, the news summary and watchlist rules are in the report instructions.
 3. **Do the step**, following its instruction file. Read only your own market's files. Never read another market's draft, audit or report. For S3, the watchlist is `Drafts/[D]/watchlist.md`; Canada and Gold lists will follow if those markets are re-enabled.
 4. **Check the output.** Each output file exists and its last line is a status line.

@@ -1,6 +1,6 @@
 # Watchlist — Instructions
 
-The watchlist step (S1b of `Design/agentDesign.md`). Claude Sonnet runs it as one main agent (subagents are allowed) at 10:37pm ET every day, the evening before D (the date of the Position Decision it is for), after the data snapshot. Will can also run it by hand at any time, or ask for an update in any chat; whoever updates a watchlist follows the rules below. Edit these rules and the next update follows them.
+The watchlist step (S1b of `Design/agentDesign.md`). Claude Sonnet runs it as one main agent (subagents are allowed) at 6:05pm ET every day, the evening before D (the date of the Position Decision it is for), at the same time as the data snapshot. Will can also run it by hand at any time, or ask for an update in any chat; whoever updates a watchlist follows the rules below. Edit these rules and the next update follows them.
 
 Output: `Drafts/[D]/watchlist.md`, a new file every run. Each file is a full copy of the latest earlier file with the day's changes applied, so the list itself does not need to be redone each day, and comparing two files shows what changed. Today only the US watchlist exists. Canada and Gold follow later with the same rules.
 
@@ -10,7 +10,7 @@ Keeps the watchlist current. A watchlist is a checklist of what could move the m
 
 ## When it runs
 
-Every day at 10:37pm ET, as its own scheduled step, with no push notification. Work out the date you are running on (ET) yourself, unless the prompt gives a date. D is the day after you run. Will can run it by hand whenever important news breaks, or ask in any chat ("update the watchlist, because of X"). A manual update follows these same rules, goes into 今日变化 with its date and time, and is marked "requested by Will".
+Every day at 6:05pm ET, as its own scheduled step, with no push notification. Work out the date you are running on (ET) yourself, unless the prompt gives a date. D is the day after you run. Will can run it by hand whenever important news breaks, or ask in any chat ("update the watchlist, because of X"). A manual update follows these same rules, goes into 今日变化 with its date and time, and is marked "requested by Will".
 
 ## What a run does
 

@@ -29,7 +29,7 @@ The system has three markets, US, Canada and Gold. Today only the **US** runs. *
 ## Timing and Dates
 All times are America/Toronto (ET). Clock times are start times. A step starts at its time with the inputs that exist and does not wait for a late one; the Handoffs table says what happens then.
 
-- **D** is the date of the Position Decision that a step's files are for, the day the user opens it. Everything made for that decision files under D. The evening steps (S1, S1b, S2) run the evening before D; the rest run on D. Every step runs every day, including weekends and exchange holidays. Each agent works out the date itself, unless the prompt gives a specific date, and decides what to do when a market is closed.
+- **D** is the date of the Position Decision that a step's files are for, the day the user opens it. Everything made for that decision files under D. The evening steps (S1 to S5) run the evening before D; the rest run on D. Every step runs every day, including weekends and exchange holidays. Each agent works out the date itself, unless the prompt gives a specific date, and decides what to do when a market is closed.
 
 ## Status lines
 Every output ends with one status line:
@@ -43,12 +43,12 @@ An input counts as **missing** when its file is absent or its last line is not `
 
 | ID | When | Step | Model | Instructions | Reads | Writes | If an input is missing |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| S1 | D-1, 10:07pm | Data snapshot | Sonnet | [Getting Market Data](../Instructions/Getting%20Market%20Data%20Instructions.md) | Google Sheet | `Drafts/[D]/Data Snapshot.md` | Writes an incomplete file |
-| S1b | D-1, 10:37pm | Watchlist | Sonnet | [Watchlist](../Instructions/Watchlist%20Instructions.md) | The latest earlier watchlist, the latest earlier US final report, fresh sources | `Drafts/[D]/watchlist.md` | Runs on what exists and says so in its 今日变化 section |
-| S2 | D-1, 11:07pm | News summary | Sonnet | [News Summary](../Instructions/News%20Summary%20Instructions.md) | Web | `Drafts/[D]/News Summary.md` | Writes an incomplete file |
-| S3 | D: US 1:07am (Canada 1:11am and Gold 1:15am: paused) | Draft report, one run per active market | Sonnet | [US](../Instructions/US%20Market%20Report%20Instructions.md), [Canada](../Instructions/Canada%20Market%20Report%20Instructions.md), [Gold](../Instructions/Gold%20Market%20Report%20Instructions.md) | Snapshot, news summary, the watchlist | `Drafts/[D]/[Market]/[Market] Market Report - Draft.md` | See Handoffs |
-| S4 | D: US 3:07am (Canada 3:11am and Gold 3:15am: paused) | Audit, one run per active market | Opus | [Audit](../Instructions/Audit%20Instructions.md) | Draft, snapshot, summary, original sources | `Drafts/[D]/[Market]/[Market] Market Report Audit.md` | See Handoffs |
-| S5 | D: US 4:07am (Canada 4:11am and Gold 4:15am: paused) | Final report, one run per active market | Opus | Same market report instructions as S3 | Draft, audit | `Reports/[D]/[Market] Market Report.md` and `Drafts/[D]/[Market]/[Market] Source Notes.md` | See Handoffs |
+| S1 | D-1, 6:05pm | Data snapshot | Sonnet | [Getting Market Data](../Instructions/Getting%20Market%20Data%20Instructions.md) | Google Sheet | `Drafts/[D]/Data Snapshot.md` | Writes an incomplete file |
+| S1b | D-1, 6:05pm | Watchlist | Sonnet | [Watchlist](../Instructions/Watchlist%20Instructions.md) | The latest earlier watchlist, the latest earlier US final report, fresh sources | `Drafts/[D]/watchlist.md` | Runs on what exists and says so in its 今日变化 section |
+| S2 | D-1, 6:05pm | News summary | Sonnet | [News Summary](../Instructions/News%20Summary%20Instructions.md) | Web | `Drafts/[D]/News Summary.md` | Writes an incomplete file |
+| S3 | D-1: US 6:35pm (Canada 6:39pm and Gold 6:43pm: paused) | Draft report, one run per active market | Sonnet | [US](../Instructions/US%20Market%20Report%20Instructions.md), [Canada](../Instructions/Canada%20Market%20Report%20Instructions.md), [Gold](../Instructions/Gold%20Market%20Report%20Instructions.md) | Snapshot, news summary, the watchlist | `Drafts/[D]/[Market]/[Market] Market Report - Draft.md` | See Handoffs |
+| S4 | D-1: US 6:55pm (Canada 6:59pm and Gold 7:03pm: paused) | Audit, one run per active market | Opus | [Audit](../Instructions/Audit%20Instructions.md) | Draft, snapshot, summary, original sources | `Drafts/[D]/[Market]/[Market] Market Report Audit.md` | See Handoffs |
+| S5 | D-1: US 7:15pm (Canada 7:19pm and Gold 7:23pm: paused) | Final report, one run per active market | Opus | Same market report instructions as S3 | Draft, audit | `Reports/[D]/[Market] Market Report.md` and `Drafts/[D]/[Market]/[Market] Source Notes.md` | See Handoffs |
 | S6 | D, 8:50am | Pre-decision update, one run for all active markets | Sonnet | [Pre-decision Update](../Instructions/Pre-decision%20Update%20Instructions.md) | The news summary, the Jin10 files in the repo, current prices from the Google Sheet | `Drafts/[D]/[Market]/[Market] Pre-decision Update.md` | See Handoffs |
 | S7 | D, 9:20am | Position Decision | Opus (plus a separate challenger agent) | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) | Final reports, updates | `Reports/[D]/Position Decision.md` | See Handoffs |
 | S8 | Saturday, 6:07am | Weekly Review | Sonnet | [Weekly Report](../Instructions/Weekly%20Report%20Instructions.md) | The week's final reports, audits, decisions | `Weekly Reports/Weekly Report - [Week of year].md` | See Handoffs |
@@ -57,7 +57,6 @@ Step names above are the ones the instruction files use. The Daily Brief step (o
 
 **Runs.** Every step is one agent run. S3, S4 and S5 are one run per active market (three each when all markets are active, one each now), so each run starts with a fresh context holding only its own market and step; the runs have no dispatcher and no per-market subagents. Their shared rules (commit) are in [Market Run Rules](../Instructions/Market%20Run%20Rules%20Instructions.md). S1, S1b, S2 and S6 are each one run; S6 covers the active markets in turn.
 
-**Subagents.** A step uses subagents only where this design or the step's Instructions say so (the S7 challenger and the S8 weekly review). Otherwise an agent may use one for a narrow helper job, such as a `web-fetch` agent to read a page, but never to split a step by market.
 
 ## Data Snapshot and News Summary (S1, S2)
 These steps collect the inputs for the Daily Market Report.
@@ -75,7 +74,7 @@ These steps collect the inputs for the Daily Market Report.
 ## Watchlist (S1b)
 A persistent checklist of what could move the market, grouped by driver, with readings, arrows and trigger levels. There are no traffic lights or overall score.
 
-- A Sonnet agent runs at 10:37pm, after the snapshot.
+- A Sonnet agent runs at 6:05pm, at the same time as the snapshot and the news summary.
 - It reads the latest earlier US final report, so the watchlist follows the latest finished analysis, and then updates the watchlist from fresh sources and the snapshot.
 - Only the US watchlist exists now. Canada and Gold would follow with the same rules if they are re-enabled.
 - Every run writes a new file, `Drafts/[D]/watchlist.md`: a full copy of the latest earlier file with only the changed items updated. The list is not rebuilt each day, and a section at the top lists the day's changes, so the files can be compared day to day. The last line of the file is the status of that run.
