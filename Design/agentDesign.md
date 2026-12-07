@@ -50,8 +50,8 @@ An input counts as **missing** when its file is absent or its last line is not `
 | S4 | D: US 3:07am (Canada 3:11am and Gold 3:15am: paused) | Audit, one run per active market | Opus | [Audit](../Instructions/Audit%20Instructions.md) | Draft, snapshot, summary, original sources | `Drafts/[D]/[Market]/[Market] Market Report Audit.md` | See Handoffs |
 | S5 | D: US 4:07am (Canada 4:11am and Gold 4:15am: paused) | Final report, one run per active market | Opus | Same market report instructions as S3 | Draft, audit | `Reports/[D]/[Market] Market Report.md` and `Drafts/[D]/[Market]/[Market] Source Notes.md` | See Handoffs |
 | S6 | D, 5:17am | Daily Brief | Sonnet | [Daily Brief](../Instructions/Daily%20Brief%20Instructions.md) | Final reports, audits, source notes of the active markets | `Reports/[D]/Daily Brief.md` | See Handoffs |
-| S7 | D, 9:23am | Pre-decision update, one run for all active markets | Sonnet | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) (its pre-decision section) | The news summary, new news and prices | `Drafts/[D]/[Market]/[Market] Pre-decision Update.md` | See Handoffs |
-| S8 | D, 10:10am | Position Decision | Opus (plus a separate challenger agent) | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) | Final reports, Daily Brief, updates | `Reports/[D]/Position Decision.md` | See Handoffs |
+| S7 | D, 8:50am | Pre-decision update, one run for all active markets | Sonnet | [Pre-decision Update](../Instructions/Pre-decision%20Update%20Instructions.md) | The news summary, the Jin10 files in the repo, current prices from the Google Sheet | `Drafts/[D]/[Market]/[Market] Pre-decision Update.md` | See Handoffs |
+| S8 | D, 9:20am | Position Decision | Opus (plus a separate challenger agent) | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) | Final reports, Daily Brief, updates | `Reports/[D]/Position Decision.md` | See Handoffs |
 | S9 | Saturday, 6:07am | Weekly Review | Sonnet | [Weekly Report](../Instructions/Weekly%20Report%20Instructions.md) | The week's final reports, briefs, audits, decisions | `Weekly Reports/Weekly Report - [Week of year].md` | See Handoffs |
 
 Step names above are the ones the instruction files use.
@@ -111,8 +111,8 @@ Starts at 5:17am and uses the reports that exist.
 - Combines the final reports of the active markets into one short brief (the US report only while the others are paused).
 
 ## Daily Position Decision Report (S7, S8)
-- **S7 Pre-decision update:** one main agent does the active markets one at a time in the order US, Canada, Gold (US only now), with no time limit; the Position Decision starts at 10:10 with whatever updates exist. It collects, for each market, what changed since the news summary ran: overnight news, 8:30 releases, current prices.
-- **S8 Decision:** reads the final reports, the Daily Brief and the updates. A separate agent argues against the draft decision in both directions before it is final. 10:10 allows for 10:00 data releases.
+- **S7 Pre-decision update:** one main agent does the active markets one at a time in the order US, Canada, Gold (US only now), with no time limit; the Position Decision starts at 9:20 with whatever updates exist. It collects, for each market, what changed since the news summary ran: overnight news and 8:30 releases from the Jin10 files in the repo only (no web search), and current prices from the Google Sheet.
+- **S8 Decision:** reads the final reports, the Daily Brief and the updates. A separate agent argues against the draft decision in both directions before it is final. 9:20 comes after the 8:30 releases, but before 10:00 releases (for example ISM), which the page names as pending.
 
 ## Handoffs and Failures
 Each step checks its inputs before starting. "Missing" is defined under Status lines.
@@ -177,7 +177,8 @@ Reads the week's final reports, Daily Briefs, audits and position decisions.
     - Audit Instructions.md
     - Daily Brief Instructions.md
     - Watchlist Instructions.md
-    - Position Decision Instructions.md (also covers the pre-decision update)
+    - Pre-decision Update Instructions.md
+    - Position Decision Instructions.md
     - Market Run Rules Instructions.md (shared run rules for S3, S4 and S5)
     - Weekly Report Instructions.md
 - code

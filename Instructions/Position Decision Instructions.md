@@ -1,6 +1,6 @@
 # Position Decision — Instructions
 
-Runs at 10:10 ET every day and follows this page. Output: `Reports/[D]/Position Decision.md`, where D is the day of the decision.
+Runs at 9:20 ET every day and follows this page. Output: `Reports/[D]/Position Decision.md`, where D is the day of the decision.
 
 ## The investor
 
@@ -11,11 +11,9 @@ Runs at 10:10 ET every day and follows this page. Output: `Reports/[D]/Position 
 - Living cash is already set aside. Do not discuss it.
 - Holdings and trades are not tracked. Always assume nothing has been bought. Never infer or accumulate past purchases.
 
-## Pre-decision update (9:23 ET)
+## Pre-decision update (8:50 ET)
 
-A separate run, one agent for all active markets (US only while Canada and Gold are paused) with no per-market subagents, writes one file per market, `Drafts/[D]/[Market]/[Market] Pre-decision Update.md`, where D is the day of the decision. Each says what changed since the last news summary ran. It covers overnight and weekend news, 8:30 releases against consensus, and current prices with times. Same claim format as the News Summary Instructions. It reports changes only and gives no view. It ends with a status line.
-
-Run it as follows. Pull the repo. Work out the date you are running on (ET) yourself, unless the prompt gives a date; that is D. Do the active markets in the order US, Canada, Gold (US only now). After each market, check that its file ends with a status line, then commit and push it (pull with rebase and push once more if rejected), so a later failure never loses finished work. If a market fails, write its file as the title and `Status: incomplete - <reason>` and go on to the next. End with one line per market and its status line.
+A separate step writes one file per active market before this page runs, `Drafts/[D]/[Market]/[Market] Pre-decision Update.md`, following `Instructions/Pre-decision Update Instructions.md`. This page only reads it (see Required reading).
 
 ## The two daily questions
 
@@ -61,7 +59,7 @@ A separate agent argues against the draft answers, in both directions: too eager
 
 ## Files
 
-This process writes only its own decision file and the pre-decision updates. Past decision files are never rewritten. The weekly report scores them (rules in the Weekly Report Instructions).
+This process writes only its own decision file. Past decision files are never rewritten. The weekly report scores them (rules in the Weekly Report Instructions).
 
 ## Daily page (in Chinese, professional terms in English)
 
@@ -78,4 +76,4 @@ The page has these sections, in this order. The reader must be able to see how t
 
 Be specific, but keep it readable on a phone: short sentences, plain words, no wide tables, no filler. On the last trading day of the month, add one line at the top: if this month's 定投 has not been bought, today is the day, and what to buy first.
 
-**Data sources**: before fetching any figure, read `Instructions/Getting Market Data Instructions.md` and follow it. Read it only, and note any failed or doubtful source in 第一步. At 10:10 the Google Sheet shows delayed intraday prices: give the time and call them 盘中. The gold 决策价格 is GLD (USD per share). End the file with `Status: complete` or `Status: incomplete - <reason>`.
+**Data sources**: before fetching any figure, read `Instructions/Getting Market Data Instructions.md` and follow it. Read it only, and note any failed or doubtful source in 第一步. At 9:20 the Google Sheet shows delayed intraday prices: give the time and call them 盘中. Data released after 9:20 (for example the 10:00 releases) is not in the decision; list any such release due today under 什么情况会改变看法. The gold 决策价格 is GLD (USD per share). End the file with `Status: complete` or `Status: incomplete - <reason>`.
