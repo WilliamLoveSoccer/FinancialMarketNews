@@ -1,41 +1,49 @@
 # News Summary - 2026-12-07
 
-Window: 2026-12-05 23:00 to 2026-12-06 23:00 ET
+Window: 2026-12-05 23:00 to 2026-12-06 23:00 ET (Saturday night to Sunday night, a weekend with no US or Canada exchange sessions). This run was read at about 19:30 ET on 2026-12-06, so coverage stops there. News after that time belongs to a rerun or to the next run.
 
-运行说明：本次在 2026-12-06 18:56 ET 前后运行（早于 23:07 的计划时间），窗口末端 23:00 ET 尚未到达，因此只覆盖到约 18:56 ET；之后的新闻未覆盖。窗口为周六晚到周日，美股、加股和黄金现货主要市场休市，窗口内没有定期数据发布。窗口开始之前（周五 12/4）的事件（如美国 11 月非农、加拿大 11 月劳动力调查、Nvidia 下跌、霍尔木兹海峡水雷袭击）不在窗口内，不在此重复，只在窗口内的来源引用它们时作为该来源的说法出现，并注明事件发生时间。
+D = 2026-12-07 (Monday). NYSE and TSX are both open on D; the NYSE calendar shows no holiday or early close between 2026-12-01 and 2027-01-05 other than 12/24 (early close, 13:00 ET) and 12/25 (closed). TSX holidays were not read (see 来源问题).
 
 ## 美股
-- Reuters "Wall St Week Ahead"：标普 500 周五收盘约比 10 月 6 日历史高点低 7%，但年内仍约上涨 7%（文章未给出指数点位）；Broadcom 周三发布财报；Nvidia 被报道将推迟提交季度报告（10-Q）。其中 Nvidia 推迟 10-Q 为周五 12/4 的事件（事件时间在窗口前） — 12/6（页面只显示日期，未显示时间）· [Business Day 转载的 Reuters](https://www.businessday.co.za/world/americas/2026-12-06-wall-st-week-ahead-fed-rate-decision-puts-stock-markets-shaky-recovery-to-the-test/) · wire · single source
+无。窗口内没有找到带发布时间、且发布时间落在窗口内的可核实条目。周末没有美股交易和定期数据发布。窗口之前的最近一批新闻(12/4 的 11 月非农、Reuters 周前瞻等)属于前一次汇总的窗口，这里不重复。
 
 ## 加股
-- The Hub：11 月加拿大就业 +24,000，失业率 6.4%（10 月 6.7%）；BoC 隔夜利率 2.5%（10 月 28 日由 2.25% 加息）；下一次决议 12/9。据 LSEG，12 月加息概率在就业数据发布后一度达到 98%，周五中午前后"略高于 90%"；Reuters 调查中 30 位经济学家有 24 位预期加息。就业数据和概率读数均为周五 12/4 的事件（事件时间在窗口前） — 12/6（页面只显示日期，未显示时间）· [The Hub](https://thehub.ca/2026/12/06/job-gains-of-24000-bolster-forecasts-of-a-second-bank-of-canada-rate-hike/) · media · single source
-- BoC 下一次利率决议在 12/9 周三 9:45 ET，是 2026 年八次公布中的最后一次；隔夜利率目标 2.5%（2026-10-28 由 2.25% 上调） — 12/6 10:00 ET · [The Maple Markets](https://themaplemarkets.ca/en/newsroom/bank-of-canada-december-9-2026-rate-decision-jobs-report-gdp-inflation) · media · confirmed（另有 [CTC News](https://ctcnews.ca/2026/12/06/canadian-dollar-rises-jobs-data-rate-decision/) 12/6 14:12 EST 同样给出 12/9 9:45 ET 和 2.50%；两家来源质量都一般，未读到 BoC 官方页面）
-- CTC News 引用 BoC 日均汇率：12/4（周五）USD/CAD 为 C$1.4213，前一日为 C$1.4266；国家银行、CIBC、ING 预测 2027 年前 USD/CAD 在 1.35–1.40。汇率读数为周五 12/4 的数据 — 12/6 14:12 EST · [CTC News](https://ctcnews.ca/2026/12/06/canadian-dollar-rises-jobs-data-rate-decision/) · media · single source
-- PREF 持仓公司（加股优先股基金公司）：窗口内没有找到相关新闻（见 没查到）。
+无。窗口内没有找到带发布时间、且发布时间落在窗口内的可核实条目。(PREF 持仓公司没有查到窗口内的公告。)
 
 ## 黄金
-无经核实的条目。窗口内没有找到官方或 wire/主流媒体对黄金的新报道；唯一的 12/6 黄金来源质量存疑，其说法列在 未核实。
+无。窗口内没有找到带发布时间、且发布时间落在窗口内的可核实条目。
 
 ## 跨市场
-- Fed 本周三（Reuters 文中只写 "Wednesday"，未给日期；按 12/6 星期日推算为 12/9）召开 2026 年最后一次会议，Fed 主席 Kevin Warsh 将在决议后举行记者会。文章称 Fed 在 9 月三年来首次加息，10 月维持利率在 3.75%-4%；据 CME FedWatch 周五数据，期货定价"接近确定"本周加息一个标准的 25 个基点，另有小概率加息 50 个基点；AllianceBernstein 的 Eric Winograd 称投资者预期点阵图显示明年约再加息两次；10 月核心 PCE 同比 +3.3%；CPI 将在"下周四"公布；特朗普周五（12/4）称"利率必须降低"。11 月非农为"疲弱"（文章未给数字，事件为周五 12/4） — 12/6（页面只显示日期，未显示时间）· [Business Day 转载的 Reuters](https://www.businessday.co.za/world/americas/2026-12-06-wall-st-week-ahead-fed-rate-decision-puts-stock-markets-shaky-recovery-to-the-test/) · wire · single source
+无。窗口内没有找到带发布时间、且发布时间落在窗口内的可核实条目。伊朗与霍尔木兹海峡的最新可读报道发布时间都在窗口开始之前，见 没查到。
 
 ## 未核实
-- 黄金日报（The Library, 12/6 07:26 PT = 10:26 ET）：称现货金收于 $3,794.59，周涨 3.90%；DXY 104.86，一度触及 105.16 的"21 个月高点"；FedWatch 约 94% 概率加息至 4.00%–4.25%；周三 12/9 决议、周四 12/10 CPI；世界黄金协会称 10 月央行购金 40 吨（中国 26 吨、波兰 17 吨）。该站点页面混有体育和填字栏目，来源只写名称无链接，同页还并列相互矛盾的价格序列，不能作为已核实来源。[链接](https://thelibraryestate.com/precious-metals-daily-briefing-gold-holds-its-second-weekly-gain-at-3795-on-a-quiet-sunday-into-the-fed-week-dec-6-2026/)
+- 窗口内可能存在但没能读到全文或确认发布时间的报道，因此不作为 claim 记录:
+    - ms.now 一篇关于美伊通过 Doha 谈判、Hormuz 方案的报道: 页面无法读取，发布时间不明。
+    - political.org 2026-12-06 一篇称 CIA 局长 Ratcliffe 谈伊朗 IRGC 的文章: 来源不在允许清单内，只在搜索结果标题中看到，未读取。
+    - CGTN 2026-12-06 一篇称伊朗对与美国谈判持开放态度: 不是允许清单内的来源，未采用。
 
 ## 来源问题
-- Reuters "Wall St Week Ahead" 的 Fidelity 页面（含 12/6 09:00 的 URL 标记）正文未加载，只有模板占位符；改读 Business Day 转载版，该页只显示日期、不显示时间，因此以上 Reuters 条目的时间只写到日期。CNBC 12/6 "week ahead" 页面读取失败（站点拒绝）。
-- 官方页面（Fed、BLS、BoC、StatCan 日历和发布页，BLS 就业报告）本次无法读取：抓取工具对这些网址返回 "URL not in provenance set"。因此所有 Fed、BoC、CPI 日期都来自媒体，没有官方确认。
-- CTC News：真实命名的加拿大媒体，但署名只有 "CTC News"，页脚带无关链接，可信度低于通讯社。The Hub 标注为 Analysis，评论性强。The Maple Markets 有署名和来源列表，但无法核实其历史表现。三家都不是 wire。
-- The Hub 称 Q3 GDP 年化 2.2%，The Maple Markets 称 Q3 GDP 环比 +0.5%：单位不同，无法对齐，且事件在窗口前，未收录。
-- The Library：见 未核实。
-- 多个搜索结果的年份混杂（2025 年内容），已只采用页面本身标明 2026 年的内容。
+- Free Press Journal(IANS 自动稿，引 IRNA、Xinhua): 页面时间为 2026-12-06 07:44 AM IST，换算为 2026-12-05 21:14 ET，在窗口开始之前，不采用。
+- investingLive 一篇关于 Warsh 与 12 月加息概率(约 88% 到 82%)的文章: 页面没有发布日期，内容像是已过去的某次 Fed 会议后的评论，无法确认日期，不采用。
+- Trading Economics 的 Brent 和黄金页面(news/511257、news/509411)是 2025 年的旧文章，数字(Brent 约 $60、黄金约 $4,300)已过时，不采用。
+- 搜索结果里大量 2025 年的旧文章(Fed 降息周、BoC 12 月 2025 决议等)与 2026 年的情况不同，一律不采用。
+- NYSE 假期页面可读，但页面没有显示更新日期。TSX/TMX 假期页面没有搜索，TSX 假期没有核对。
+- 搜索工具对限定域名的两次查询(Reuters/AP 等、加拿大媒体)返回 HTTP 400，未能重试成功。
+- 本次运行在 23:00 ET 窗口结束之前，覆盖只到约 19:30 ET，所以不是完整窗口。
 
 ## 没查到
-- 窗口内（周六晚到周日）美股、加股、黄金的 wire 或主流媒体新闻：搜索了 "stock futures Sunday December 6 2026"、"Reuters December 6 2026 markets"、"gold price December 6 2026"、"Kitco gold"、"Globe and Mail / Financial Post 加拿大银行 优先股"，没有找到注明 12/5 或 12/6 发生的新事件。周日晚 6:00 PM ET 的美股期货重开情况也未覆盖。
-- 窗口内的石油和 OPEC+ 新闻：搜索了 "OPEC+ meeting December 6 2026"，只找到 11 月 1 日 Reuters 稿（OPEC+ 七个核心成员维持 12 月产量目标，称 11/29 召开全体会议决定 2027 配额），没有找到 11/29 会议结果，也没有 12/5–12/6 的新闻。
-- 窗口内中东和霍尔木兹海峡的新事件：读到的 Reuters/gCaptain、Al Jazeera 稿件均为 12/4 及更早，没有 12/5–12/6 内容。
-- 官方发布日历（Fed FOMC、BLS 12 月日程、BoC、StatCan 12/7–12/11）和 NYSE/TSX 休市日历：官方页面读取失败。周日窗口内无定期发布；NYSE 和 TSX 在 12/7（周一）是否正常开市没有官方日历确认（已知 12 月的假期要到 12 月 25 日前后）。
-- PREF 持仓公司（加股优先股基金）的公司新闻：没有找到。
-- BoC 12/9 加息概率的第二个独立来源：只找到 The Hub 转引的 LSEG 数据，没有第二个独立来源。
+- 窗口内(12/5 23:00 至 12/6 约 19:30 ET)的美股、加股、黄金、油价、伊朗/霍尔木兹、关税、Fed 官员讲话的新条目: 搜索了 Reuters/AP/CNBC 等周末市场新闻、期货周日晚间报道、Kitco 黄金、Brent/OPEC+、Globe and Mail、Bessent/Hassett/Warsh 周日访谈、加拿大新闻，没有找到发布时间落在窗口内且能读取的英文来源条目。
+- 窗口内的定期数据发布: 没有(周末)。
+- 窗口之前、已被前一次汇总覆盖的最近相关报道，只作为方向提示，不是本窗口的 claim:
+    - 12/4 的 Reuters(Kitco 转载)称 Fed 12 月会议被广泛预期加息。
+    - 12/4 的 BLS 11 月非农、StatCan 11 月 LFS、Kitco/Reuters 的 BoC 12/9 加息预期。
+    - 12/4 的 Al Jazeera 和 Newsquawk 关于 Hormuz 袭击加剧和 IRGC 声明。
+    - 12/5(周六)Araghchi 在 Doha Forum 说谈判渠道仍然开放，该条时间在窗口之前。
+- 下一个交易日之后的官方日程(官方页面，作为参考，不是窗口内新闻):
+    - FOMC: 2026-12-08 至 12-09，12 月 9 日为决议日(federalreserve.gov FOMC calendar，页面标注 Last Update 2026-11-18，该更新日期来自抓取摘要，可信度较低)。
+    - BLS: 12/8 08:30 ET Productivity and Costs (Q3 revised)；12/10 08:30 ET CPI (November 2026)。12/7、12/9、12/11 没有 BLS 发布(bls.gov 12 月日程，Last Modified 2026-11-09)。
+    - BoC: 12/9 09:45 ET 利率决议(bankofcanada.ca 2026 日程页，原文 2025-08-06 发布，元数据修改日期 2026-07-24)；12/15 Macklem 在 Vancouver 讲话。
+    - 财报: Oracle 与 Broadcom 的 12 月财报日期只看到 2025 年的页面和媒体转述，没有读到公司官方的 2026 日期，没有核实。
+- ISM、StatCan 的 12 月日程没有读取。
 
-Status: incomplete - run started at 18:56 ET, before the window end (23:00 ET); coverage runs only to about 18:56 ET on 2026-12-06, and the official calendars and release pages could not be read
+Status: incomplete - this run read the news at about 19:30 ET, before the window end (23:00 ET), so the window is not fully covered; no in-window items were found, and several searches or official pages (TSX holidays, StatCan and ISM calendars, company earnings dates) were not read. A rerun after 23:00 ET should replace this file.
