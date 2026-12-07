@@ -1,127 +1,150 @@
 # US Market Report Audit - 2026-12-07
 
-审计对象：`Drafts/2026-12-07/US/US Market Report - Draft.md`（Status: complete）。对照材料：`Drafts/2026-12-07/Data Snapshot.md`、`Drafts/2026-12-07/News Summary.md`、`Drafts/2026-12-07/watchlist.md`、`Weekly Reports/Weekly Report - 2026-W49.md`，以及下面列出的英文原始来源。审计于 2026-12-06 21:07 ET 开始（本次是测试运行，按指定的 D = 2026-12-07 审计）。D 是周一，美股正常交易；报告覆盖的最后一次收盘是 12/4（周五），没有休市问题。
+审计对象：`Drafts/2026-12-07/US/US Market Report - Draft.md`（S3 重跑版，12/7 01:11 ET 提交，Status: complete）。对照材料：`Drafts/2026-12-07/Data Snapshot.md`（12/6 22:08 ET 读取）、`Drafts/2026-12-07/News Summary.md`（窗口到 12/6 22:45 ET）、`Instructions/US Market Report Instructions.md`、`Instructions/Getting Market Data Instructions.md`，以及下面列出的英文原始来源。审计开始于 2026-12-07 03:08 ET。
+
+日期说明：D = 2026-12-07（周一），美股正常交易；报告覆盖的最后一次收盘是 12/4（周五），12/5–12/6 周末休市，不存在休市处理问题。这是重跑：12/6 21:13 ET 已有一份审计，但它审的是 21:02 ET 的旧版草稿；草稿已在 01:11 ET 重写，所以本文件用对新版草稿的审计替换旧审计。
 
 ## 结论：修改后通过
 
-数字层面基本干净：抽查的 9 项关键数字和日期里，8 项和英文原始来源一致，1 项是熊市线的四舍五入差 0.01 点。问题在一处会改变判断的漏报：草稿说“没查到台湾下跌的原因，也不能把它和 Nvidia 联系起来”，但 Nvidia 自己在 12/4 的文件里披露，它在重新评估台湾的部分管制产品出货是否符合美国出口规定；Bloomberg 12/7 的标题直接把台湾 −5% 归因于此。这会改变“重要新闻”的选择、Nvidia 驱动因素的箭头和本周概率的理由。另外有一处误读：周日 17:03 ET 的 FedWatch 读数是在 CME 期货 18:00 重新开盘之前，不是“周末又升了”。
+数字本身很干净：抽查 20 多项数字和日期，收盘价、Nvidia NT 10-Q 内容、Oracle CDS、FactSet EPS、油价结算、Fed 和 CPI 日程、财报日期都和英文原始来源对得上，算术也都对。问题在三处会改变判断的地方：
+
+1. **漏了周日晚最重要的新闻。** 草稿两次说“台湾 −5% 没查到原因”，但原因就在草稿自己引用的 Nvidia NT 10-Q 里：Nvidia 正在“re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications”。Bloomberg、Investing.com 都把台湾 −5%、TSMC −4~5% 归因于此。这会改变“重要新闻”的选择、Nvidia 驱动因素的箭头和“我的看法”里的一条底线。
+2. **期货读数过时，结论方向反了。** 草稿据金十 21:15 ET 的“S&P 期货持平、Nasdaq 期货 +0.1%”，写“上一版担心的周一大幅低开现在没有证据”，还把这一条作为熊市概率从 38% 降回 36% 的主要理由。英文来源在草稿写作前后都显示期货是跌的：Bloomberg 12/6 20:33 ET S&P 期货 −0.2%；Newsquawk 12/7 01:10 ET “US equity futures are lower, but off worst levels”；Yahoo/Investing.com 约 01:46 ET 的行情 S&P 期货 −0.44%、Nasdaq 期货 −0.87%。
+3. **FedWatch 误读。** 96.6% 不是周末新升上去的，12/4 收盘后英文来源已是 96.6%；周日 17:03 ET 的读数在 CME 18:00 重新开盘之前，就是周五的最后读数。草稿把它当作“比周五略高”的理由之一。
+
+这三处修好后，Nvidia 驱动因素应改 🔺，本周熊市概率应重新评估（见下）。其他内容可以保留。
 
 ## 好的地方
 
-- **结构完整，符合 Instructions。** 今日速览五段齐全，末尾有数据时间说明；重要新闻 5 条；市场分析每节都有 今天变了什么 / 市场押注什么 / 我的判断 / 我错了，如果 / 下次检验；市场基本面放第一且写满四部分；五个必需驱动因素在结论里都有一条；本周展望按“五天都还在前面”写全版，下周展望写短版。保留。
-- **数字诚实。** 没查到的就写没查到（FactSet 12/4 版、CY2027 美元 EPS、S&P 期货数字），金十条目逐条标 (Jin10)，DXY 一行明确写“实时报价，不是收盘”，Oracle CDS 标“盘中”。保留这个习惯。
-- **独立的判断。** “供给端数字仍强、被质疑的是需求端”“Jalapeño 是份额问题，不是 OpenAI 收入问题”“Fed 在看到 CPI 之前做决定，CPI 的冲击出现在 Fed 之后”，这几处都是真正的分析，不是复述新闻。
-- **利益声明。** 在 OpenAI 和 NSA 两处主动说明 Anthropic 的利益关系，并给出可检验的替代标准（看 Broadcom 和 Oracle 怎么说）。保留。
-- **事件表的阈值大多是数字**（CDS 370/400bp、HY 3.8%、10 年期 4.95%/5.15%、核心 CPI 0.2/0.3%），之后可以直接打分。
+- **数字诚实、标注清楚。** 每个金十条目都标 (Jin10)；DXY 105.04 明确写“周日晚实时报价，不是收盘”；Oracle CDS 384.87bp 标“盘中”（BigGo 的发布时间 12/4 11:55 ET 证明确是盘中）；没读到的写“没查到”。保留。
+- **自己发现并解决来源冲突。** 金十的 S&P 收盘 7,297.03 和 Sheet 的 7,297.07 不一致，草稿用 Sheet；英文来源（Reuters 经 Yahoo、The Company Chronicle）都是 7,297.07，草稿选对了。Adobe 财报日期，草稿用 Stocktitan 的 12/9 而不是周报的 12/8，Adobe 自己的公告也是 12/9，草稿对、周报错。
+- **市场基本面写得最深。** 1a 把 FactSet CY2027 EPS $427.70 换算成 17.06 倍和 3–5% 下调后的 17.6–18.0 倍，这是可以打分的估值锚；1b 区分“供给端仍强、需求端被质疑”、Jalapeño 是“份额问题不是收入问题”，都是真分析。保留。
+- **概率有起点、有调整、有路标。** “为什么是这些概率”从普通周的分布出发再调整；路标给了具体的升降幅度（例如 Brent 过 $100 熊市 +5–10 点）。事件表的阈值大多是数字，周报可以直接打分。
+- **利益声明。** OpenAI 和 NSA 两处都主动说明 Anthropic 的利益关系，并给出外部检验标准。保留。
+- **结构符合 Instructions。** 五个必需驱动因素在结论里各有一条，市场基本面在最前且四部分写满；本周展望全版、下周展望短版，符合“五天都还在前面”。
 
 ## 审计发现
 
 ### 错误
 
-**E1. 周末 FedWatch 读数被当成“周末又升”（影响本周概率的理由）**
-- 原文：“Fed 加息预期周末又升了一点（12/6 17:03 ET，(Jin10) 引 CME FedWatch）。12/9 加 25bp 的概率 96.6%……12/4 当天英文来源（CME 视频标题）是 94.6%。”以及本周概率“为什么变了”第（2）条：“Fed 12/9 加息概率 96.6%、1 月再加约 65%，比周五更鹰”。
-- 证据：CME 利率期货周日 18:00 ET 才重新开盘，17:03 ET 的 FedWatch 只能反映周五收盘时的定价，不是周末的新交易。94.6% 是 CME 12/4 当天视频标题里的读数（盘中某时），二者的差是“周五盘中 vs 周五收盘”，不是周末变化。第二个独立来源：Kalshi 12/4 14:00 UTC 读数 97%（[FourWeekMBA](https://fourweekmba.com/ai-kalshi-puts-a-25bp-fed-hike-at-97-after-weak-jobs-data/)），和 96.6% 一致，说明市场在周五就已经是这个水平。
-- 影响：本周熊市 +3 的四条理由里有一条不成立。不会单独翻转结论，但理由要换（见 O1，有更强的理由可替换）。
-- 修改：把“周末又升了一点”改为“周五收盘定价 96.6%（Jin10 引 CME，12/6 17:03 ET 读数，早于 18:00 期货开盘，所以反映的是周五收盘）；Kalshi 12/4 为 97%”。从“为什么变了”里删除第（2）条，利率与 Fed 的 🔺 改为 ➖（周末没有新的利率信息），或说明 🔺 只相对于 12/5 周报写的 92.6%（数据后读数）。
-
-**E2. Blanche 的表态被写成“第一个缓和信号”**
-- 原文：“Nvidia 的治理问题周末出现了第一个缓和信号。”以及“英文来源我只核实到 Blanche 11/24 的类似表态，12/6 原话没核实。”
-- 证据：12/2–12/3 Blanche 已经在 Fox News《America Reports》上说 “These do not include investigations in Nvidia… they're not a target of an investigation”，并说 “we have multiple investigations into the illegal sale of chips”、“Nvidia is cooperating”（[RealClearPolitics 文字稿，12/3](https://www.realclearpolitics.com/technology/video/ag-blanche-nvidia-is-a-good-corporate-citizen-and-not-a-target-of-doj-investigation-2026-12-03)；[Let's Data Science，12/2](https://letsdatascience.com/news/blanche-says-nvidia-is-not-target-of-doj-chip-probes-fd864ffd)）。12/6 ABC 的“没有证据”原话，我也没有在英文来源里找到。
-- 影响：12/6 的话是重复，不是新的缓和；周五 Nvidia 跌 7.81% 时这个表态已经存在，市场并没有因此放过 Nvidia。把它当作“重要新闻”，并据此把 Nvidia 驱动因素标 🔻，都高估了它。
-- 修改：改为“Blanche 12/6 重申（12/2–3 已在 Fox 说过 Nvidia 不是调查对象），不是新信息”，引用上面两个英文链接；12/6 ABC 原话继续标 (Jin10)、未核实。重要新闻换成 O1 的出口合规审查。
-
-**E3. 熊市线四舍五入差 0.01 点（小）**
-- 原文：“熊市线 7,187.62（−1.5%）”，表格同。
-- 证据：7,297.07 × 0.985 = 7,187.614，应为 7,187.61。牛市线 7,297.07 × 1.015 = 7,406.526 → 7,406.53，正确。
-- 影响：打分边界差 0.01 点，几乎不会影响结果，但打分是按收盘价机械判断的，最好一致。
-- 修改：三处 7,187.62 改为 7,187.61。
-
-### 漏报
-
-**O1. Nvidia 的台湾出货出口合规审查，以及它和周日晚台湾 −5% 的关系（最重要，影响结论）**
-- 原文：“我没有查到台湾下跌的原因，也不能把它和 Nvidia 或 TSMC 联系起来”；“这是政策风险，不是账务风险”；Nvidia 驱动因素标 🔻。
+**E1. 周日晚美股期货：用了过时读数，结论反了（影响一句话总结、1d、本周展望）**
+- 原文：一句话总结“Nasdaq 期货 20:05 ET 一度 −1%，到 21:15 回到 +0.1%，S&P 500 期货持平 (Jin10)，所以上一版担心的‘周一大幅低开’现在没有证据”；本周展望“为什么变了（1）上一版加的‘低开’因素去掉了”；“今天的调整：……现在这个依据没有了”。
 - 证据：
-  - Nvidia 在 12/4 的监管文件里披露：“NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with US rules and regulations”，同一份文件里宣布 10-Q 因 material weakness 延交（[Taipei Times / Bloomberg，12/6 头版](https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960)；[Investing.com，12/5](https://www.investing.com/news/company-news/nvidia-reviews-taiwan-chip-shipments-amid-us-export-compliance-concerns-5068711)；[Bloomberg 12/5 标题](https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review)）。Taipei Times 同文：台湾经济部在考虑扩大先进芯片出口管制。
-  - 12/7 的台湾下跌：[Bloomberg 标题](https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments) “Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments”（正文被拦，只有标题）；[investingLive，2026-12-07 01:17 UTC](https://investinglive.com/stock-market-update/asian-stocks-slide-as-friday-s-ai-rout-and-surprise-us-jobs-drop-spill-over-taiwan-down-4/) 写 “Taiwan was also weighed down by a pause in AI server shipments under new US export rules”；[Global Eye 24](https://globaleye24.com/news/taiwans-taiex-plunges-5-pct-as-asian-stocks-and-us-futures-slide-4433) 写 Taiex 跌 5% 到 38,911.07，并归因于周五费城半导体指数 −6.4%。
-  - 背景：11 月底起 Nvidia 已要求服务器伙伴暂停向东南亚等地出货（[TrendForce 引 FT，11/26](https://www.trendforce.com/news/2026-11-26/news-nvidia-reportedly-suspends-ai-server-shipments-to-four-southeast-asian-countries-as-u-s-targets-chinese-ai-access/)）。新闻摘要 19:57 条目里华硕和仁宝否认“Nvidia 要求暂停出货”，草稿没用这一条；它和英文报道相互矛盾，两边都应写出来。
-- 影响：
-  1. 周日晚亚洲下跌有一个具体的、和 Nvidia 直接相关的原因，草稿“原因没查到、不能联系 Nvidia”的说法不成立。
-  2. “这是政策风险，不是账务风险”的区分站不住：出口合规审查和内控缺陷写在同一份文件里，12/9 的 10-Q 很可能包含出口合规的披露。12/9 的检验因此不只是“能不能按时交”，还有“10-Q 里出口审查写了什么”。
-  3. Nvidia 驱动因素的 🔻 不合适：刑事“不是调查对象”的说法是旧的（E2），新增的是公司自己披露的出口审查，加上台湾市场 −5% 的反应，应为 🔺 或至少 ➖。
-  4. 本周熊市上调的理由应换成这条（替代 E1 删掉的那条），38% 的数字本身可以保留或再议，但理由要写对。
+  - Bloomberg 经 Swissinfo（12/7 10:33 东京时间 = 12/6 20:33 ET）：“S&P 500 futures fell 0.2%”，Nasdaq 100 期货 −0.3%，“Stocks Drop With Nasdaq Futures”。[Swissinfo](https://www.swissinfo.ch/eng/stocks-drop-with-nasdaq-futures,-bitcoin-steady:-markets-wrap/92497430)
+  - Newsquawk 欧洲开盘前瞻，快照时间 12/7 01:10 ET：“US equity futures are lower, but off worst levels”。[Newsquawk via StockNow](https://stocknow.ai/en/breaking-news/j4n8v1tj7zjoulgq6zr608x7/newsquawk-daily-european-opening-news-7th-december-2026)
+  - Yahoo Finance 页面（Investing.com 文章，12/7 06:23 UTC 发布，页面行情约 01:46 ET 抓取，行情条本身没有时间戳）：S&P 500 期货 7,272.50（−0.44%），Nasdaq 期货 26,704.00（−0.87%），Dow 期货 50,625（−0.36%）。[Yahoo](https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-slide-nvidia-reviews-062338674.html)
+  - FX Leaders 12/7 标题：“Dow Futures Slip as AI Trade Faces Fresh Scrutiny, Bonds Retreat”（正文没读到）。
+- 对结论的影响：草稿把熊市从上一版的 38% 降回 36%，主要理由就是“低开因素没了”。按草稿自己的逻辑，这个理由不成立。S&P 期货 −0.44% 意味着本周起点已经走掉熊市线（−1.5%）距离的约三成。
+- 修改：S5 写最终报告前，从英文来源读一个带时间戳的最新期货读数（例如 Reuters/Bloomberg 的亚洲盘或欧洲盘综述），替换 21:15 的金十读数，并标出读数时间。如果 S&P 期货仍在 −0.3% 或更低，删掉“低开没有证据”这句话，把“为什么变了”第（1）条改成“低开信号仍在（S&P 期货约 −0.4%，时间）”，熊市概率回到上一版的 38% 左右，震荡相应下调。如果期货确实回到 ±0.1%，保留 36%，但要用英文来源和时间戳支撑。
+
+**E2. FedWatch：把周五的读数当成周末的变化（影响 3. 利率与 Fed、本周展望第（4）条）**
+- 原文：“CME FedWatch（(Jin10)，12/6 17:03 ET）：12/9 加 25bp 96.6%（12/4 是 94.6%，经 watchlist 引 GazeWire）”；“箭头标 ➖：12 月的概率只高了约 2 个百分点”；本周展望“（4）12/9 加息概率 96.6%，比周五略高”。
+- 证据：TradingKey 12/4 16:17 发布的 FOMC 前瞻已经写 CME FedWatch 25bp 96.6%、50bp 3.4%，1 月 27 日目标 4.25–4.50% 的概率 65.5%、4.50–4.75% 2.3%，和金十周日 17:03 的数字完全一样。[TradingKey](https://www.tradingkey.com/analysis/commodities/metal/262335505-us-december-fomc-preview-weak-payrolls-fed-hike-expectations-gold-tradingkey) Admirals 引 CNBC，12/4 早上（非农前）是 91.5%。[Admirals](https://admiralmarkets.com/education/articles/fundamental-analysys/warsh-press-conference-preview-december-9-2026) CME 期货周日 18:00 ET 才重新开盘，17:03 的读数只能是周五的最后读数。94.6% 是周五某个盘中时刻的读数，和 96.6% 的差是周五盘中的变化，不是周末的变化。
+- 对结论的影响：小。它是本周概率调整的四条理由之一，删掉后熊市 +1 的理由更少。
+- 修改：改成“CME FedWatch 12/4 收盘后：25bp 96.6%、50bp 3.4%（TradingKey 12/4；金十 12/6 17:03 ET 读到的数字相同，CME 期货当时还没开盘）；非农前约 91.5%（CNBC 经 Admirals）”。删掉“比周五略高”和“只高了约 2 个百分点”。箭头 ➖ 保留，理由改为“周末没有新的定价”。另外，Bloomberg 12/7 说掉期“still fully price in a quarter-point increase this week, followed by at least two more hikes next year”，非农前是“nearly four increases in total”，可以作为“市场只削减了 2027 年押注”这句话的英文来源。[Swissinfo](https://www.swissinfo.ch/eng/stocks-drop-with-nasdaq-futures,-bitcoin-steady:-markets-wrap/92497430)
+
+**E3. Nvidia 季度报告不是“被撤回”（1a、2.、重要新闻解读）**
+- 原文：“被撤回的季度报告必须在周三前重交 (Jin10)”；“Nvidia 因内部控制存在‘重大缺陷’而撤回的季度报告”。
+- 证据：Nvidia 12/4 提交的是 Form 12b-25（NT 10-Q），fiscal Q3（截至 10/25）的 10-Q 从未提交过，所以谈不上撤回；文件说“intends to file its Form 10-Q within the extension period”，没有写具体日期。12/9 是 40 天期限（10/25 + 40 = 12/4）加 5 天宽限推算出来的，草稿 1a 的“新期限 12/9”这个结论是对的。[SEC NT 10-Q](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm)
+- 对结论的影响：不改变判断，但“撤回”暗示已发布的财报有问题，而文件明确说内控缺陷“did not result in a misstatement”。
+- 修改：两处都改成“延迟提交的 fiscal Q3 10-Q（NT 10-Q，12/4），按 5 天宽限推算最晚 12/9；文件只说会在宽限期内提交，没写日期”。金十的“撤回”不要沿用。
+
+**E4. 熊市线四舍五入（本周展望）**
+- 原文：熊市线 7,187.62。
+- 证据：7,297.07 × 0.985 = 7,187.614，四舍五入是 7,187.61。牛市线 7,297.07 × 1.015 = 7,406.526 → 7,406.53，正确。
+- 影响：只有收盘恰好落在 7,187.614 到 7,187.62 之间才会判错，几乎不可能，但打分用的线应该精确。
+- 修改：熊市线改为 7,187.61（摘要、情景表两处）。
+
+### 遗漏
+
+**O1. Nvidia 自己披露在复查台湾的管制产品出货，台股因此 −5%（影响重要新闻、我的看法、2. Nvidia 治理、本周展望）**
+- 原文：“我的看法”写“不要把周日晚台湾的 −5% 当成熊市证据，因为我没查到原因，也没有之后的读数”；“未取得的数据：台湾加权指数 20:13 之后的读数和下跌原因”。1a 详细引用了 NT 10-Q，但漏了同一份文件的 “Additional Reviews” 一节。
+- 证据：
+  - NT 10-Q（12/4）原文：“NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.” 同一节还说正在“re-evaluating and reviewing its disclosures following recent hearings before U.S. Congressional committees”。文件还说董事会调查在审查“whether there have been violations of export control rules”。[SEC NT 10-Q](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm)
+  - Bloomberg 经 Taipei Times（12/6）：“Nvidia flags Taiwan chip shipments in compliance review”；Nvidia 来自台湾总部客户的收入 $30.3B，占总销售 $115.8B 的四分之一以上。[Taipei Times](https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960)
+  - Investing.com 经 Yahoo（12/7 06:23 UTC）：“The Taiwan Weighted index fell 4.7% to 39,037.46, after losing as much as 5% earlier in the session”，TSMC −4.4%；TrendForce 把 2027 年 AI 服务器出货增速预测从 36% 下调到约 30%。[Yahoo](https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-slide-nvidia-reviews-062338674.html) SBS 报台股收 38,886.28（−5.07%），TSMC −5.31%（SBS 转引其他门户，作为第二读数）。[SBS](https://news.sbs.co.kr/english/article.do?news_id=N1008881443) Bloomberg 12/7 标题：“Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments”。[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments)
+  - 华硕、仁宝否认“暂停出货”（草稿第 2 节已有这条，金十），Asia Daily 也报了否认，但没有给出最初传闻的来源。[Asia Daily](https://asiadaily.org/news/22337/)
+  - 台股 13:30 台北时间收盘，即 00:30 ET，在草稿写作（约 01:07 ET）之前，收盘读数当时已经有了。12/6 21:13 的旧审计也已指出原因，重跑版没有采纳。
+- 对结论的影响：大。（1）这使台湾 −5% 不再是“原因不明的噪音”，而是 Nvidia 出口合规问题第一次传导到供应链价格：TSMC 是 S&P 权重股（ADR）的上游，Nvidia 四分之一以上收入来自台湾总部客户。（2）它把出口合规问题和会计、财报、内控直接挂钩，这正是 12/9 10-Q 的风险所在，草稿 2. 节“刑事风险下降、内控风险没变”的判断需要加上“出口合规可能影响收入确认”这一层。（3）Blanche 的“没有证据”和这条一起看，市场的投票（台股 −5%、Nvidia 夜盘 −1%+、期货下跌）比草稿写的更清楚。
 - 修改：
-  - 重要新闻换成“Nvidia 在 12/4 文件中披露重新评估台湾管制产品出货；周一台湾 −5%”，附上面的英文链接；Blanche 降为次要条目。
-  - 第 2 节“Nvidia 治理与监管”加一段“出口合规审查”，箭头改为 🔺，“我错了，如果”加一条：12/9 的 10-Q 对台湾出货审查的结论是“未发现违规”或金额很小。
-  - 12/9 事件表的熊市信号加一项：“10-Q 披露出口违规发现、向 BIS 自愿披露，或出货暂停延长到下季”；牛市信号加“10-Q 说审查结论是无违规”。
-  - 删去“我没有查到台湾下跌的原因，也不能把它和 Nvidia 或 TSMC 联系起来”，改写为上面的归因，并注明 Bloomberg 正文没读到、只有标题。
+  - 今日速览“重要新闻”换成这一条：“Nvidia 在 12/4 的 NT 10-Q 里披露正在复查台湾的管制产品出货是否合规，并评估对会计和内控的影响；台股 12/7 收跌约 5%（38,886–39,037），TSMC −4~5%（Investing.com、SBS）。”解读一句：出口合规问题第一次压到供应链，10-Q 风险从“治理”扩大到“收入和出口”。Blanche 的表态降为第 2 条。
+  - “我的看法”删掉“我没查到原因”那条底线，改为如何看这条新闻。
+  - 1a 的 NT 10-Q 段落补上 “Additional Reviews” 的原文。
+  - 2. Nvidia 治理与监管：箭头由 ➖ 改为 🔺；“我错了，如果”加一条：“10-Q 披露台湾出货复查没有影响收入确认”。
+  - 市场段落里台湾那行改成收盘读数和来源；未取得数据清单删掉这一项。
+  - 本周展望“为什么变了”加上这一条，作为维持或上调熊市的理由。
 
-**O2. 周日晚 S&P 500 期货有英文数字可用**
-- 原文：“S&P 和 Dow 期货的数字原文没给”；概率调整用的是“假设 S&P 跟 Nasdaq −1% 的约 −0.7%”。
-- 证据：[investingLive，12/7 01:17 UTC（12/6 20:17 ET）](https://investinglive.com/stock-market-update/asian-stocks-slide-as-friday-s-ai-rout-and-surprise-us-jobs-drop-spill-over-taiwan-down-4/)：“Nasdaq futures down 1.1%, with S&P 500 futures down 0.5%”。在草稿 1:07am 写作之前已经发布。
-- 影响：起点是约 −0.5%，不是假设的 −0.7%；熊市上调的幅度应该略小。
-- 修改：用 −0.5%（investingLive，12/6 约 20:17 ET，盘中）替换假设值，并按 W1 的方法重算。
+**O2. 美元兑日元站上 160（影响“其他驱动因素的处理”、5. 信用与资金）**
+- 原文：“日元、BoJ、美元……目前没有数据表明它在推动价格”。
+- 证据：Bloomberg 经 Swissinfo，12/7 10:33 东京时间：USD/JPY “little changed at 160.85 per dollar”；Newsquawk 12/7 01:10 ET：“USD/JPY is firmly above the 160.00 handle”。
+- 对结论的影响：中低。日元在 160 以上、BoJ 12/17–18 预计加息，这是草稿自己提的 carry trade 旁路的实际读数；单凭它不改变概率，但“没有数据”的说法不对。
+- 修改：在“其他驱动因素的处理”里补“USD/JPY 160.85（12/7 东京早盘，Bloomberg）”，并在路标里加一条，例如“USD/JPY 一周内跌破 155（日元急升）视为 carry trade 平仓信号”。阈值是我的建议，不是来源给的。
 
-**O3. US 2 年期收益率没有写（必需的宏观项）**
-- 原文：“2 年期美债收益率和 10 年期 TIPS real yield 这次没有读到新数字……所以不写。”
-- 证据：[Newsquawk Treasury wrap，12/4 20:50 UTC](https://www.newsquawk.com/headlines/treasury-wrap-t-note-futures-h7-settles-12-ticks-higher-at-105-28) 给出结算时 2 年期 4.858%；[Finimize，12/4](https://finimize.com/content/treasury-yields-slid-after-a-surprise-november-jobs-dip) 写盘中 2 年期跌 4.9bp 到 4.813%。两个来源时点不同、数字不一致。同一份 Newsquawk 写 10 年期 5.076%，和 Sheet 的 TNX 5.022%（13:59）也有差距。
-- 影响：不改变结论（没有概率依赖 2 年期），但“没读到”不准确：数字存在，只是两个来源冲突。
-- 修改：写“2 年期 12/4 结算约 4.858%（Newsquawk）；Finimize 盘中 4.813%，两者时点不同”。10 年期继续以 Sheet 的 5.022% 为准（规则），但在 Source Notes 里记下 Newsquawk 5.076% 这个冲突，供 S5 处理。
+**O3. 政府拨款：12/2 之后的进展有英文来源（6. 政策与地缘、事件表 12/11）**
+- 原文：“12/2 之后的进展没查到”。
+- 证据：NewsLantern 12/7 转述 ABC7 WJLA：12/11 到期，12/12 起停摆；12 个 FY2027 拨款法案一个都没成法；主要卡点仍是 Democrats 要求限制伊朗战争经费（Van Hollen 等 11/12 联合声明）；白宫的修改清单要 $5B 给 Golden Dome；预测市场目前不预期停摆，但没有协议；参议院需要至少 7 票 Democrats。[NewsLantern](https://newslantern.com/news/26925/2026-12-07/congress-faces-december-11-shutdown-deadline-as-iran-war-funding) 注意这是聚合转述，最好找 WJLA 或 The Hill 原文。
+- 对结论的影响：小。事件表“谈判破裂，12/12 起关门”这一档的概率有了依据（预测市场不预期）。
+- 修改：替换“12/2 之后的进展没查到”，写上 12/7 的状态和来源。
 
-**O4. 周一 12/7 有没有重要财报，没有交代（小）**
-- 原文：事件表从周二 12/8 开始；Key earnings 要求检查“下一个交易日”的大公司财报。
-- 证据：草稿没有一句话说明 12/7 有没有 S&P 权重股或 AI 链公司发财报。我没有核实 12/7 的名单。
-- 修改：加一行“12/7（周一）：没有 S&P 权重股或 AI 链财报（来源：Stocktitan 本周日历）”，或列出有的公司。
+**O4. 可以补的英文来源（降低对金十的依赖）**
+- SoftBank 5 年期 CDS 约 585bp（as of 12/5）、2009 年 8 月以来最高、11/25 破 500bp：Phemex（12/7）和 Wisevoter（12/6 21:14 ET，转引 TokenPost）都有，mlq.ai 的标题称来自 Bloomberg（该页没读到）。[Phemex](https://phemex.com/news/article/softbank-credit-risk-hits-highest-since-2009-as-openai-growth-concerns-mount-105846)、[Wisevoter](https://wisevoter.com/world/2026/12/07/softbank-cds-spread-highest-since-2009)。草稿写“SoftBank 的 585bp 英文没核实”，可改为引这两条，但注明是二手转述、原始数据来源未见。
+- Blanche “no evidence”：Bloomberg 12/7（经 Swissinfo）写“The Justice Department’s Todd Blanche said it has ‘no evidence’ the company or Huang committed crimes”；Newsquawk 12/7 同样。草稿写“12/6 原话没核实”，可改为引这两条。
+- 12/4 Brent 结算 91.63、WTI 83.15：Newsquawk 标题“CRUDE WRAP: WTI (F7) SETTLES USD 1.21 LOWER AT 83.15/BBL; BRENT (G7) SETTLES USD 1.31 LOWER AT 91.63/BBL”。[Newsquawk](https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-121-lower-at-8315bbl) 草稿 Brent 只标 (Jin10)，可改用这个英文来源。
 
 ### 弱点
 
-**W1. 概率调整的算术和自己写的方法对不上**
-- 原文：“起点就比 12/4 收盘低 0.7%……按一周 3% 的标准差粗算，熊市约 39%、牛市约 23%。但……我只取一半的调整：熊市 +3、牛市 −1、震荡 −2。”
-- 证据（按草稿自己的假设计算）：σ = 3% 时，不偏移的基准是 牛 30.9 / 震 38.3 / 熊 30.9；起点 −0.7% 后是 牛 23.2 / 震 37.4 / 熊 39.5。变化是牛 −7.7、熊 +8.6。“一半的调整”应该是牛约 −4、熊约 +4。草稿拿 39/23 直接和周报的 35/20 比，而 23 > 20 意味着牛市要上调，方向反了；最后写的 “牛市 −1” 两种算法都得不出来。用 O2 的 −0.5% 重算：牛 25.2 / 熊 36.9，变化 −5.7 / +6.0，一半约 −3 / +3，从 20/45/35 得到约 17/45/38。
-- 影响：熊市 38% 恰好没变，但牛市应在 17% 左右而不是 19%，震荡不必下调。差 2 个点，主情景不变。
-- 修改：要么把这一段改成一致的算法（基准和偏移都用同一个 σ 模型，再把“一半”的变化加到周报的 20/45/35 上），要么明说这是判断，不写看似计算出来的 39%/23%。
+**W1. SoftBank 和 Oracle 的“周末新信号”其实是周五的市场状态（影响 1.、5.、本周展望）**
+- 原文：“周末没有回答其中任何一个，只是又添了两个信用信号”；“Oracle 2031 年债 12/4 是 8.47%……所以 8.55% 说明周末这个数还在上升”；本周展望“（3）新增的信用信号偏负面……熊市 +1”。
+- 证据：SoftBank 的 585bp 标的是“截至 12/5 上午”，东京 12/5 周六上午 = 纽约 12/4 周五晚，CDS 周末不交易，这是周五的收盘状态。美国公司债周末也不交易，8.55% 不可能是“周末还在上升”；我没找到任何英文来源给出 Oracle 2031 年债 8.55%，能核实的最新读数是 Tradeweb 12/4 的 8.47%（2036 年债 8.91%，2050 年债 8.729%）。[Kotak Neo](https://www.kotakneo.com/news/global-markets/oracles-five-year-cds-widens-to-a-record-high-of-384-87-bps-as-2031-bond-yield-hits-8-47-percent-on-openai-concerns/)、[BigGo](https://finance.biggo.com/news/a0813873-86e5-49f8-859f-4c99625a2014) 8.55% 可能是另一只 2031 年债，或者是周五更晚的读数。
+- 对结论的影响：小到中。这两条对报告是新信息，但市场在 12/4 收盘时已经看到了，所以不应作为“收盘后新增的负面信息”来调概率。草稿真正的新信息是 O1（台湾）和 E1（期货），它们恰好被漏掉或读错了。
+- 修改：把“周末又添了两个信用信号”改为“周末的报道补充了周五信用市场的状态：SoftBank CDS 约 585bp（12/4 收盘状态）”；删掉“8.55% 说明周末这个数还在上升”，改为“金十称 2031 年债约 8.55%，英文来源没找到，最后可核实的是 8.47%（Tradeweb，12/4）”；本周展望第（3）条的理由换成 O1 和 E1。
 
-**W2. 金十数字直接承载概率理由**
-- 原文：本周概率“为什么变了”第（1）条全部来自金十（Nasdaq 期货 −1%、台湾 −5%、KOSPI −2%）。
-- 证据：`Getting Market Data Instructions.md` 规定金十条目只能作为数据发布的预期和前值、以及当天的金价油价初值；概率依赖的数字要有第二个独立来源。英文来源已经存在：investingLive（Nasdaq 期货 −1.1%、S&P 期货 −0.5%、KOSPI −2%）、Global Eye 24（Taiex −5% 到 38,911.07）。
-- 修改：第（1）条改用上面两个英文来源，金十只作补充。
+**W2. 1. 市场基本面开头说“今天是休市日”**
+- 原文：“这是对 Will 的 S&P 500 最重要的驱动因素，今天是休市日，但这一节照常写满。”
+- 证据：D = 12/7 周一正常交易，休市的是周日 12/6。
+- 修改：改为“周末休市、没有新收盘价，但这一节照常写满”。
 
-**W3. Nvidia“盘外涨超 5.5%”被当作反向缓冲**
-- 原文：概率理由（4）把它当作抵消因素。
-- 证据：周日 09:24 ET 没有常规的隔夜交易时段（Nasdaq 23 小时交易从周日 21:00 才开始），基准价和交易场所都不明。周日晚的英文报道里 Nasdaq 期货在跌，台湾因 Nvidia 出货审查大跌（O1）。
-- 修改：注明“交易场所和基准价不明，周日晚期货已转跌”，不作为概率的抵消项；或在路标 1 里只用周一常规时段的 Nvidia 表现来判断。
+**W3. 手机阅读：段落过长**
+- 1b“今天变了什么”一条塞了 9 个数据点（capex、云增速、积压订单、Jalapeño、Colossus 2、HBM、IDC、三星基板），6. 政策与地缘“市场押注什么”一条混了油价、汽油、拨款、农业法案。手机上很难找到结论。
+- 修改：1b 拆成“确认没变的”（capex、云、积压订单）和“周末新信息”（Jalapeño、Colossus、存储）两条；6. 把农业法案删掉（草稿自己说“与大盘无关”，按 Instructions 的“Cut filler”应删）。
 
-**W4. 小的表述问题**
-- HY 利差：“12/4 的值这次没读到”。FRED 页面写最新观测是 12/3 的 3.48，下一次更新在 12/7（[FRED](https://fred.stlouisfed.org/graph?graph_id=1073044)）。改为“12/4 值 FRED 尚未发布（12/7 更新）”，不是读取失败。
-- Adobe 日期：草稿写“需要在审计时核对”。已核实：12/9（周三）收盘后，电话会 2pm PT / 5pm ET（[Investing News Network，11/30](https://investingnews.com/adobe-to-announce-q4-fy2026-earnings-results-on-dec-9-2026/)）。删去这句提示，加上这个来源；12/5 周报写的 12/8 是错的。
-- 非农预期：草稿写“约 +9 万”，Dow Jones 共识是 +8.6 万（[StockAnalysis，12/4](https://stockanalysis.com/news/us-jobs-report-november-2026/)），Newsquawk 是 +9 万。写成“+8.6–9 万”或注明口径。
-- 手机阅读：事件与信号表有 4 列，每格都是长句，在手机上要横向拖动。可以把“🟡 震荡信号”一列并入说明，或把长格子拆成要点。这只是建议，不是规则。
+**W4. 1d 波动率的判断依赖了 E1 的过时读数**
+- 原文：“周一开盘 VIX 没有明显的跳升依据”；“我只看 21:15 之后的方向”。
+- 证据：21:15 之后的方向（见 E1）是向下的。
+- 修改：随 E1 一起改；如果期货仍在 −0.4% 左右，写“VIX 周一可能小幅上行，但离 30 还远”。
 
 ## 来源核对
 
-| 数据日期 | 指标 | 草稿用的来源 | 结果 | 证据链接 |
+| 日期 | 指标 | 来源 | 结果 | 证据链接 |
 | --- | --- | --- | --- | --- |
-| 12/9 | Broadcom Q4 FY2026 财报日期、电话会 5pm ET | Stocktitan、周报 | 一致 | [Broadcom 新闻稿（Finviz 转载，11/9）](https://finviz.com/news/418980/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results-on-wednesday-december-9-2026) |
-| 9 月给出 | Broadcom 本季营收指引约 $34.8B（AI $21.7B） | watchlist、周报 | 一致（发布日 9/2 没核实） | [Motley Fool，12/2](https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9) |
-| 12/9 | Adobe 财报日期（盘后） | Stocktitan | 一致；周报写 12/8 是错的 | [Investing News Network，11/30](https://investingnews.com/adobe-to-announce-q4-fy2026-earnings-results-on-dec-9-2026/) |
-| 12/10 | 11 月 CPI 发布时间 8:30 ET | 周报 | 一致（PPI 12/15） | [BLS 12 月日程](https://www.bls.gov/schedule/2026/12_sched_list.htm) |
-| 12/4 | Oracle 5 年期 CDS 384.87bp（+21.27）、2031 债 8.47%、2036 债 8.91% | watchlist（Reuters） | 一致；来源没给时刻，草稿标“盘中”是谨慎做法 | [Reuters（The Star 转载）](https://www.thestar.com.my/tech/tech-news/2026/12/05/oracle039s-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high) |
-| 12/4 | WTI 结算 83.15、Brent 结算 91.63 | Newsquawk 标题 | 一致（独立来源 Xinhua） | [The Star / Xinhua](https://www.thestar.com.my/news/world/2026/12/05/crude-futures-settle-lower) |
-| 11 月（12/4 发布） | 非农 −6,000、失业率 4.0%、时薪 +0.2% | 周报（BLS） | 一致；预期口径 8.6 万 vs 9 万 | [StockAnalysis，12/4](https://stockanalysis.com/news/us-jobs-report-november-2026/) |
-| 12/3 | HY OAS 3.48% | watchlist（FRED） | 一致；12/4 值尚未发布 | [FRED](https://fred.stlouisfed.org/graph?graph_id=1073044) |
-| 12/4 收盘定价 | FedWatch 12/9 加 25bp 96.6% | 新闻摘要（Jin10） | 数字一致（Kalshi 97%）；草稿把它读成周末变化，是误读（E1） | [FourWeekMBA / Kalshi，12/4](https://fourweekmba.com/ai-kalshi-puts-a-25bp-fed-hike-at-97-after-weak-jobs-data/) |
-| 12/2–12/6 | Blanche：Nvidia 不是调查对象 | 新闻摘要（Jin10，12/6 ABC） | 草稿没找全：12/2–3 已有同样表态（E2）；12/6 ABC“没有证据”原话英文没找到 | [RealClearPolitics，12/3](https://www.realclearpolitics.com/technology/video/ag-blanche-nvidia-is-a-good-corporate-citizen-and-not-a-target-of-doj-investigation-2026-12-03) |
-| 12/7 亚洲盘 | 台湾 −5%、Nasdaq 期货 −1.1%、S&P 期货 −0.5%、KOSPI −2% | 新闻摘要（Jin10） | 数字一致；原因草稿没查到，实际有（O1） | [investingLive](https://investinglive.com/stock-market-update/asian-stocks-slide-as-friday-s-ai-rout-and-surprise-us-jobs-drop-spill-over-taiwan-down-4/)，[Global Eye 24](https://globaleye24.com/news/taiwans-taiex-plunges-5-pct-as-asian-stocks-and-us-futures-slide-4433) |
-| 12/4 | Nvidia 文件：台湾出货出口合规审查 | 草稿没写 | 漏报（O1） | [Taipei Times / Bloomberg](https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960) |
-| 12/4 | 2 年期收益率 | 草稿写没读到 | 有数字，两个来源冲突（O3） | [Newsquawk](https://www.newsquawk.com/headlines/treasury-wrap-t-note-futures-h7-settles-12-ticks-higher-at-105-28)，[Finimize](https://finimize.com/content/treasury-yields-slid-after-a-surprise-november-jobs-dip) |
-| 12/4 | S&P 500 收盘 7,297.07 / 牛熊线 | Data Snapshot | Sheet 为准，一致；熊市线差 0.01（E3）。新闻摘要（Jin10）写 7,297.03，按规则不用 | Data Snapshot 2026-12-07 |
+| 12/4 | S&P 500 收 7,297.07（−1.47%） | The Company Chronicle；Reuters 经 Yahoo | match（金十 7,297.03 是源错） | [Company Chronicle](https://thecompanychronicle.com/story/stocks-close-openai-nvidia-nasdaq-chips-slide-sp-500-flat-week-december-4-2026) |
+| 12/4 | Nasdaq 24,186.78（−2.37%）、Dow 50,760.79（−0.77%）、VIX 21.67（+17.39%） | 同上 | match | [Yahoo/Reuters](https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html) |
+| 12/4 | NVDA 138.81（−7.8%）、ORCL 97.52（−9.4%）、AVGO −7.8%、SOX −6.4% | The Company Chronicle；Nacionale（ORCL −9.44%） | match | [Company Chronicle](https://thecompanychronicle.com/story/stocks-close-openai-nvidia-nasdaq-chips-slide-sp-500-flat-week-december-4-2026) |
+| 12/4 | Nvidia NT 10-Q：material weakness、“tone at the top”、10-K ICFR 结论和 PwC 意见不再可依赖、无重述 | SEC | match | [SEC](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm) |
+| 12/4 | Nvidia NT 10-Q：台湾管制产品出货复查 | SEC；Taipei Times（Bloomberg） | agent misread（漏读同一份文件，见 O1） | [Taipei Times](https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960) |
+| 12/4 | “被撤回的季度报告” | SEC | source wrong（金十用词；10-Q 未提交过，见 E3） | [SEC](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm) |
+| 12/7 | 台湾加权指数和原因 | Investing.com 经 Yahoo；SBS；Bloomberg 标题 | agent misread（草稿写没查到，见 O1） | [Yahoo](https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-slide-nvidia-reviews-062338674.html) |
+| 12/6–12/7 | 美股期货 | Bloomberg 经 Swissinfo（20:33 ET）；Newsquawk（01:10 ET）；Yahoo 行情（约 01:46 ET） | source wrong（金十 21:15 读数已过时，见 E1） | [Swissinfo](https://www.swissinfo.ch/eng/stocks-drop-with-nasdaq-futures,-bitcoin-steady:-markets-wrap/92497430) |
+| 12/4 | FedWatch 12 月 25bp 96.6%、50bp 3.4%；1 月 65.5% / 2.3% | TradingKey 12/4 16:17 | 数字 match；“比周五高”是 agent misread（见 E2） | [TradingKey](https://www.tradingkey.com/analysis/commodities/metal/262335505-us-december-fomc-preview-weak-payrolls-fed-hike-expectations-gold-tradingkey) |
+| 12/4 | 联邦基金 3.75–4.00%；FOMC 12/8–9，14:00 声明、14:30 记者会 | Admirals | match | [Admirals](https://admiralmarkets.com/education/articles/fundamental-analysys/warsh-press-conference-preview-december-9-2026) |
+| 12/10 | 11 月 CPI 8:30 ET | BLS 12 月日程 | match | [BLS](https://www.bls.gov/schedule/2026/12_sched_list.htm) |
+| 12/4 | 非农 −6,000（预期约 +9 万）、失业率 4.0%、时薪 +0.2% | TradingKey；Admirals；Company Chronicle | match（参与率 61.8% 没查） | [TradingKey](https://www.tradingkey.com/analysis/commodities/metal/262335505-us-december-fomc-preview-weak-payrolls-fed-hike-expectations-gold-tradingkey) |
+| 12/4 | Oracle 5 年 CDS 384.87bp（+21.27bp，Markit，盘中）；2031 年债 8.47%、2036 年债 8.91%；BBB− | Kotak Neo；BigGo | match | [BigGo](https://finance.biggo.com/news/a0813873-86e5-49f8-859f-4c99625a2014) |
+| 12/6 | Oracle 2031 年债约 8.55% | 只有金十 | 没找到英文来源；“周末上升”的推论不成立（见 W1） | — |
+| 12/5 | SoftBank 5 年 CDS 约 585bp，2009 年 8 月以来最高 | Phemex；Wisevoter | match（二手转述） | [Phemex](https://phemex.com/news/article/softbank-credit-risk-hits-highest-since-2009-as-openai-growth-concerns-mount-105846) |
+| 11 月底 | OpenAI 年化收入约 $50B，两个月持平，比 Q4 目标低近 20% | Kotak Neo；Company Chronicle（转 WSJ/Fortune） | match | [Kotak Neo](https://www.kotakneo.com/news/global-markets/oracles-five-year-cds-widens-to-a-record-high-of-384-87-bps-as-2031-bond-yield-hits-8-47-percent-on-openai-concerns/) |
+| 12/3 | FactSet CY2027 自下而上 EPS $427.70 | FactSet Insight 12/4 | match | [FactSet](https://insight.factset.com/are-industry-analysts-overestimating-sp-500-eps-for-2027) |
+| 12/4 | WTI 结算 83.15、Brent 结算 91.63 | Newsquawk 标题 | match | [Newsquawk](https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-121-lower-at-8315bbl) |
+| 12/9 | Broadcom 财报日；Adobe 财报日 | Broadcom IR；Adobe 公告（Finviz） | match（周报写的 Adobe 12/8 是错的） | [Broadcom](https://finviz.com/news/418980/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results-on-wednesday-december-9-2026)、[Adobe](https://finviz.com/news/428037/adobe-to-announce-q4-fy2026-earnings-results-on-dec-9-2026) |
+| 12/6 | Blanche：“no evidence” | Bloomberg 经 Swissinfo；Newsquawk | match | [Swissinfo](https://www.swissinfo.ch/eng/stocks-drop-with-nasdaq-futures,-bitcoin-steady:-markets-wrap/92497430) |
+| 12/11 | 政府拨款到期 | NewsLantern（转 WJLA） | match（进展可补，见 O3） | [NewsLantern](https://newslantern.com/news/26925/2026-12-07/congress-faces-december-11-shutdown-deadline-as-iran-war-funding) |
+| 12/4 | 算术：牛市线 7,406.53；17.06 倍；距 10/6 高点 −6.7%；Nvidia 夜盘 −1.3%；Brent +0.8%；VIX 前收 18.46；21.67/√52 ≈ 3.0% | 自己重算 | match，只有熊市线应为 7,187.61（见 E4） | — |
 
 ## 本次没查到的和局限
 
-- Bloomberg 两篇（12/5、12/7）正文被拦，只读到标题；台湾 −5% 和 Nvidia 出货审查的因果关系，依据是 Bloomberg 标题加 investingLive 的正文，没有读到 Bloomberg 的原文。
-- 12/6 Blanche 在 ABC 上“没有证据”的原话，英文来源没找到。
-- 没有核实：Broadcom 下季营收共识 $37.3B（周报引用）、Adobe 和 Synopsys 等的 EPS 共识、劳动参与率 61.8%、密歇根 12 月初值 3.5%、ISM 价格分项、10 月核心 PCE 3.3%、forward P/E 17 倍（Reuters 12/1）、联邦基金区间 3.75–4.00%、S&P 对 Nvidia 的 CreditWatch、12/7 当天的财报名单、Oracle 12/14 财报日期（Reuters 只说“mid-December”）。
-- FactSet 12/4 版 Earnings Insight，我也没找到（搜索只见到 11/20 版），所以草稿写“没查到”是对的。
-- 10 年期：Newsquawk 结算 5.076% 和 Sheet TNX 5.022%（13:59）之间有约 5bp 的差，我没有查清原因，交给 S5 写入 Source Notes。
-- 本次审计在周日 21:07 ET 后进行，周一亚洲盘还在进行中，台湾和期货的数字是写作时的盘中读数，不是收盘。
+- 没核实：劳动参与率 61.8%；high yield 利差 3.48%（FRED，12/3；FRED 图页这次读不出数值）；10 年期 TIPS real yield 和 2 年期收益率（草稿写没查到；我只找到 Finimize 12/4 09:35 ET 的盘中 2 年期 4.813%，不是收盘，不建议使用；S5 可以试 Treasury.gov 的 Daily Par Yield Curve）；AAII、SPLV 全周涨跌；Stocktitan 的 EPS 共识数字；CoreWeave、STT GDC、ZanKore、BCRED 等经 watchlist 转引的条目；NSA、网络攻击等金十条目。
+- Bloomberg、Investing.com 正文、CNBC 直播页、The Hill 原文没读到（站点拒绝或出错），相关事实用的是转载或聚合页，已在上面注明。
+- Yahoo 页面的期货行情条没有时间戳，我按页面“距开盘 7h44m”推断为约 01:46 ET，可能更早；E1 的结论另有 Bloomberg 和 Newsquawk 两个带时间的来源支撑。
+- 审计于 12/7 03:08 ET 开始，期货和亚洲盘都还在交易，E1 的读数到 S5 运行时（4:07 ET）可能已经变了，所以修改建议是“重新读一个带时间戳的读数”，而不是直接用我的数字。
 
 Status: complete
