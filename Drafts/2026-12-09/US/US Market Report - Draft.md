@@ -1,6 +1,6 @@
 # US Market Report - 2026-12-09（草稿）
 
-输入状态：Data Snapshot（12/8 17:02 ET 读表）、News Summary（窗口 12/8 00:16–17:50 ET，只有 Jin10 一个来源）、watchlist（D = 2026-12-09，12/8 18:12 ET）都在，最后一行都是 Status: complete。写于 12/8（周二）约 18:35–19:20 ET，D 是 12/9（周三）。12/8 美股正常交易，下面的收盘价是 12/8 收盘。标 (Jin10) 的条目没有找英文来源核对。情景名按 Direction call 写作 看涨 / 震荡 / 看跌（Instructions 的 Language 一条仍写 牛市 / 震荡 / 熊市，两处不一致）。
+输入状态：Data Snapshot（12/8 17:02 ET 读表）、News Summary（窗口 12/8 00:16–17:50 ET，只有 Jin10 一个来源）、watchlist（D = 2026-12-09，12/8 18:12 ET）都在，最后一行都是 Status: complete。写于 12/8（周二）约 18:35–18:45 ET，D 是 12/9（周三）。12/8 美股正常交易，下面的收盘价是 12/8 收盘。标 (Jin10) 的条目没有找英文来源核对。情景名按 Direction call 写作 看涨 / 震荡 / 看跌（Instructions 的 Language 一条仍写 牛市 / 震荡 / 熊市，两处不一致）。
 
 ## 今日速览
 
