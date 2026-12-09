@@ -8,7 +8,7 @@ S&P 500 的观察清单，按“影响美股的驱动因素”分组。每项写
 
 ## 今日变化
 
-- **2026-12-09 18:15 ET，定时运行（D = 2026-12-10）。** 周三正常交易，Fed 决议日。用了 `Drafts/2026-12-10/Data Snapshot.md`（17:02 ET 读表，complete）、上一份 watchlist（Dec 9）、美股终稿 `Reports/2026-12-09/US Market Report.md`、金十到 17:50 ET 的条目和英文来源。D 的 News Summary 本次运行时还没有。今天不是周五，不做周复盘。收盘：S&P 500 7,258.07（+0.01%，决议后一度跌约 1%），Nasdaq 24,063.38（+0.16%），VIX 20.73，10年期 4.937%，NVDA $132.82（+2.28%），ORCL $99.35（+2.23%），DXY 104.58。
+- **2026-12-09 18:15 ET，定时运行（D = 2026-12-10）。** 周三正常交易，Fed 决议日。用了 `Drafts/2026-12-10/Data Snapshot.md`（17:02 ET 读表，complete）、上一份 watchlist（Dec 9）、美股终稿 `Reports/2026-12-09/US Market Report.md`、金十到 17:50 ET 的条目和英文来源。没有用 D 的 News Summary（和本步同时运行，开始时还没有）。今天不是周五，不做周复盘。收盘：S&P 500 7,258.07（+0.01%，决议后一度跌约 1%），Nasdaq 24,063.38（+0.16%），VIX 20.73，10年期 4.937%，NVDA $132.82（+2.28%），ORCL $99.35（+2.23%），DXY 104.58。
   - **变严重：**
     - 第1项 Fed 加息路径 ↑：加息 25bp 到 4.00–4.25%（12-0）；2027 年末点阵图中值 4.1% → 4.6%；1月再加的定价 67% → 73.5%（[InvestmentNews](https://www.investmentnews.com/equities/fed-delivers-rate-hike-as-advisors-face-prospect-of-another-in-2027/269398)）。
     - 第22项 Nvidia 治理和 10-Q ↑：10-Q 按期交了，逾期风险解除；但公司确认 SEC、DOJ、Commerce 在调查（[10-Q](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm)），加入时定的“调查得到确认”条件现在满足。市场盘后反应是正面的（约 +1.6%，[Reuters](https://www.investing.com/news/stock-market-news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay-5077739)）。
