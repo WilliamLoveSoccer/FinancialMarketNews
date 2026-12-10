@@ -18,7 +18,7 @@ The system has three markets, US, Canada and Gold. Today only the **US** runs. *
 - A paused market is not "missing": no step names it as missing, and no step reads its older files.
 - Shared steps (S1, S1b, S2, S6, S7, S8) work on the active markets only. Each instruction file says what changes. They keep the pause notes marked **Paused**.
 - The snapshot still copies every sheet row, so Canada and Gold prices keep their history for when they return.
-- **To re-enable a market**: enable its three scheduled runs, delete the **Paused** notes for it in the Instructions (search for `Paused` or `PAUSED`), and restore its rows in the Position Decision, Weekly Report and News Summary. Then remove it from this section.
+- **To re-enable a market**: enable its three scheduled runs, delete the **Paused** notes for it in the Instructions (search for `Paused` or `PAUSED`), and restore its rows in the Weekly Report and News Summary (the Position Decision trades the S&P 500 only). Then remove it from this section.
 
 | Market | State |
 | --- | --- |
@@ -50,8 +50,8 @@ An input counts as **missing** when its file is absent or its last line is not `
 | S4 | D-1: US 6:55pm (Canada 6:59pm and Gold 7:03pm: paused) | Audit, one run per active market | Opus | [Audit](../Instructions/Audit%20Instructions.md) | Draft, snapshot, summary, original sources | `Drafts/[D]/[Market]/[Market] Market Report Audit.md` | See Handoffs |
 | S5 | D-1: US 7:15pm (Canada 7:19pm and Gold 7:23pm: paused) | Final report, one run per active market | Opus | Same market report instructions as S3 | Draft, audit | `Reports/[D]/[Market] Market Report.md` and `Drafts/[D]/[Market]/[Market] Source Notes.md` | See Handoffs |
 | S6 | D, 8:50am | Pre-decision update, one run for all active markets | Sonnet | [Pre-decision Update](../Instructions/Pre-decision%20Update%20Instructions.md) | The news summary, the Jin10 files in the repo, current prices from the Google Sheet | `Drafts/[D]/[Market]/[Market] Pre-decision Update.md` | See Handoffs |
-| S7 | D, 9:20am | Position Decision | Opus (plus a separate challenger agent) | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) | Final reports, updates | `Reports/[D]/Position Decision.md` | See Handoffs |
-| S8 | Saturday, 6:07am | Weekly Review | Sonnet | [Weekly Report](../Instructions/Weekly%20Report%20Instructions.md) | The week's final reports, audits, decisions | `Weekly Reports/Weekly Report - [Week of year].md` | See Handoffs |
+| S7 | D, 9:20am | Position Decision | Opus (plus a separate challenger agent) | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) | Ledger (Google Sheet), final reports, updates | `Reports/[D]/Position Decision.md`, today's buy in the ledger | See Handoffs |
+| S8 | Saturday, 6:07am | Weekly Review | Sonnet | [Weekly Report](../Instructions/Weekly%20Report%20Instructions.md) | The week's final reports, audits, decisions, the ledger | `Weekly Reports/Weekly Report - [Week of year].md` | See Handoffs |
 
 Step names above are the ones the instruction files use. The Daily Brief step (once S6) was removed on 2026-12-07 because Will did not read it, and the later steps were renumbered.
 
@@ -103,7 +103,7 @@ S3, S4 and S5 each run once per active market, starting a few minutes apart when
 
 ## Daily Position Decision Report (S6, S7)
 - **S6 Pre-decision update:** one main agent does the active markets one at a time in the order US, Canada, Gold (US only now), with no time limit; the Position Decision starts at 9:20 with whatever updates exist. It collects, for each market, what changed since the news summary ran: overnight news and 8:30 releases from the Jin10 files in the repo only (no web search), and current prices from the Google Sheet.
-- **S7 Decision:** reads the final reports and the updates. A separate agent argues against the draft decision in both directions before it is final. 9:20 comes after the 8:30 releases, but before 10:00 releases (for example ISM), which the page names as pending.
+- **S7 Decision:** an agent acting as a professional trader runs a paper buy-only S&P 500 account to maximize total return, so Will can follow its pace. It reads the ledger, the final reports and the updates, and decides how much to buy, if anything. A separate agent argues against the draft order in both directions before it is final. 9:20 comes after the 8:30 releases, but before 10:00 releases (for example ISM), which the page names as pending.
 
 ## Handoffs and Failures
 Each step checks its inputs before starting. "Missing" is defined under Status lines.
@@ -128,7 +128,7 @@ Git and reruns:
 Reads the week's final reports, audits and position decisions.
 
 - **Retrospective**
-    - Scores: scenario probabilities against actual closes, and 适合 / 不适合 calls against later prices.
+    - Scores: scenario probabilities against actual closes, the trader's orders against later prices, and its account against the benchmark.
     - Error counts per report, from audits and from errors found after publishing.
     - Coverage: important events the reports missed.
     - What is good, what is bad and how to improve.
