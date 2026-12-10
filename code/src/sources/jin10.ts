@@ -1,6 +1,9 @@
 import { setTimeout as sleep } from "node:timers/promises";
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
-import { StreamableHTTPClientTransport } from "@modelcontextprotocol/sdk/client/streamableHttp.js";
+import {
+  StreamableHTTPClientTransport,
+  StreamableHTTPError,
+} from "@modelcontextprotocol/sdk/client/streamableHttp.js";
 import type { DayStore, NewsItem } from "../store.ts";
 
 interface RawItem {
@@ -35,15 +38,72 @@ export function throttle(fetchPage: FetchPage, gapMs: number): FetchPage {
   };
 }
 
+const TRANSIENT_CODES = new Set([
+  "ETIMEDOUT",
+  "ECONNRESET",
+  "ECONNREFUSED",
+  "ENETUNREACH",
+  "EHOSTUNREACH",
+  "EAI_AGAIN",
+  "EPIPE",
+  "UND_ERR_CONNECT_TIMEOUT",
+  "UND_ERR_HEADERS_TIMEOUT",
+  "UND_ERR_BODY_TIMEOUT",
+  "UND_ERR_SOCKET",
+]);
+
+/** True for failures worth another try: network errors, timeouts, HTTP 429 and 5xx. Never for a bad token or a bad response. */
+export function isTransient(err: unknown, seen = new Set<unknown>()): boolean {
+  if (!(err instanceof Error) || seen.has(err)) return false;
+  seen.add(err);
+  if (err instanceof StreamableHTTPError) {
+    return typeof err.code === "number" && (err.code === 429 || err.code >= 500);
+  }
+  const e = err as Error & { code?: unknown; errors?: unknown[] };
+  if (typeof e.code === "string" && TRANSIENT_CODES.has(e.code)) return true;
+  if (err instanceof TypeError && err.message === "fetch failed") return true;
+  return isTransient(e.cause, seen) || (e.errors ?? []).some((sub) => isTransient(sub, seen));
+}
+
+/**
+ * Retries `run` when it fails with a transient error, waiting baseMs, then 3x, then 9x... between tries.
+ * Only for read-only calls: a retried call may have reached the server the first time.
+ */
+export async function withRetry<T>(
+  run: () => Promise<T>,
+  label: string,
+  options: { attempts?: number; baseMs?: number } = {},
+): Promise<T> {
+  const { attempts = 4, baseMs = 5_000 } = options;
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await run();
+    } catch (err) {
+      if (attempt >= attempts || !isTransient(err)) throw err;
+      const delay = baseMs * 3 ** (attempt - 1);
+      const reason = err instanceof Error ? err.message : String(err);
+      console.warn(`${label}: attempt ${attempt}/${attempts} failed (${reason}); retrying in ${delay / 1000}s`);
+      await sleep(delay);
+    }
+  }
+}
+
 export async function connectJin10(url: string, token: string, requestGapMs: number) {
-  const client = new Client({ name: "news-collector", version: "1.0.0" });
-  const transport = new StreamableHTTPClientTransport(new URL(url), {
-    requestInit: { headers: { Authorization: `Bearer ${token}` } },
-  });
-  await client.connect(transport);
+  // A failed handshake leaves the client unusable, so each try builds a fresh one.
+  const client = await withRetry(async () => {
+    const c = new Client({ name: "news-collector", version: "1.0.0" });
+    const transport = new StreamableHTTPClientTransport(new URL(url), {
+      requestInit: { headers: { Authorization: `Bearer ${token}` } },
+    });
+    await c.connect(transport);
+    return c;
+  }, "jin10 connect");
 
   const fetchPage: FetchPage = async (tool, cursor) => {
-    const result = await client.callTool({ name: tool, arguments: cursor ? { cursor } : {} });
+    const result = await withRetry(
+      () => client.callTool({ name: tool, arguments: cursor ? { cursor } : {} }),
+      `jin10 ${tool}`,
+    );
     const text = (result.content as { type: string; text?: string }[] | undefined)?.find(
       (c) => c.type === "text",
     )?.text;

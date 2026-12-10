@@ -10,7 +10,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 import { z } from "zod";
 import { DayStore } from "../src/store.ts";
-import { collectNew, throttle, toItem, type FetchPage } from "../src/sources/jin10.ts";
+import { collectNew, isTransient, throttle, toItem, withRetry, type FetchPage } from "../src/sources/jin10.ts";
 
 const flash = (time: string, content: string) => ({
   time,
@@ -64,6 +64,34 @@ test("spaces out consecutive requests, including after a failure", async () => {
   await assert.rejects(slow("list_flash"), /limit/);
   await slow("list_news");
   assert.ok(starts[1] - starts[0] >= 95 && starts[2] - starts[1] >= 95);
+});
+
+test("retries network errors and timeouts, but not other failures", async () => {
+  // The real shape of the GitHub Actions failure: "fetch failed" caused by an AggregateError of connect errors.
+  const timeout = Object.assign(new Error("connect ETIMEDOUT 1.2.3.4:443"), { code: "ETIMEDOUT" });
+  const noV6 = Object.assign(new Error("connect ENETUNREACH ::1:443"), { code: "ENETUNREACH" });
+  const aggregate = new AggregateError([timeout, noV6]);
+  const fetchFailed = new TypeError("fetch failed", { cause: aggregate });
+  assert.ok(isTransient(fetchFailed));
+  assert.ok(isTransient(Object.assign(new Error("x"), { code: "ECONNRESET" })));
+  assert.ok(!isTransient(new Error("jin10: unexpected response")));
+  assert.ok(!isTransient(new TypeError("Invalid URL")));
+
+  let calls = 0;
+  const flaky = async () => {
+    if (++calls < 3) throw fetchFailed;
+    return "ok";
+  };
+  assert.equal(await withRetry(flaky, "t", { baseMs: 1 }), "ok");
+  assert.equal(calls, 3);
+
+  calls = 0;
+  await assert.rejects(withRetry(async () => (calls++, Promise.reject(fetchFailed)), "t", { attempts: 3, baseMs: 1 }), /fetch failed/);
+  assert.equal(calls, 3);
+
+  calls = 0;
+  await assert.rejects(withRetry(async () => (calls++, Promise.reject(new Error("bad token"))), "t", { baseMs: 1 }), /bad token/);
+  assert.equal(calls, 1);
 });
 
 test("end to end: real script against a local mock MCP server", async () => {
