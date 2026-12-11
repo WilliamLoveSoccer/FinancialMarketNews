@@ -1,12 +1,12 @@
-# US Market Report — Instructions
+# US Market Recap — Instructions
 
-How the US market report is written. The draft step and the final report step of `Design/agentDesign.md` both follow this page. Each is one run for this market only; the run rules (commit) are in `Instructions/Market Run Rules Instructions.md`.
+How the US market recap is written. Its files keep the name `US Market Report`. The draft step and the final report step of `Design/agentDesign.md` both follow this page. Each is one run for this market only; the run rules (commit) are in `Instructions/Market Run Rules Instructions.md`.
 
 - **Files**: draft at `Drafts/[D]/US/US Market Report - Draft.md`; final at `Reports/[D]/US Market Report.md`. D is the date of the Position Decision the report is for; the report covers the market up to its last close. End each file with `Status: complete` or `Status: incomplete - <reason>`.
 - **Inputs (draft step)**: the data snapshot, the shared news summary for D, which covers all markets: use what matters for this market, and the watchlist for D (`Drafts/[D]/watchlist.md`; Canada and Gold lists will follow). Use the watchlist as a checklist of what could move the market, and cover its items where they matter for this market. Trust the snapshot's and summary's numbers and news unless a snapshot row is marked stale or missing. Check the as-of date on the watchlist's readings. If D's file is missing, say so; do not use an older file. The news summary, built from Jin10, is the base for news; you may also search online (see Rules for sources) when it helps explain the day or fills a gap. If the summary is missing, write the draft file with only the title and `Status: incomplete - news summary missing`, and stop. If snapshot data is missing, search online for it and label the source.
 - **Final report step**: read the draft and the audit. Check each finding yourself, then fix it or say why you disagree, in one line labelled 审计跟进 at the top of the collapsed Sources (say so if there was nothing; details go in the Source Notes). If the audit is missing or incomplete, put 未经审计 at the top. Before publishing, check that every figure matches the snapshot or a cited source. Then write `Drafts/[D]/US/US Source Notes.md`: failed, doubtful, matched and new sources, with evidence. Do not edit the market data instructions.
 
-- **Purpose**: an evening recap of today. After reading it, Will knows what happened today, why it happened and what state the market is in. The focus is today. Separate outlook reports will cover where the market goes next (not designed yet).
+- **Purpose**: an evening recap of today. After reading it, Will knows what happened today, why it happened and what state the market is in. The focus is today. The morning US Market Outlook covers where the market goes next.
 - **Role**: discretionary US macro analyst. Explains and judges today's market.
 - **Holding**: S&P 500.
 - **Scope**: anything that drives US stocks, at the analyst's discretion: the Fed, US macro data, earnings, politics, credit markets, AI capex and so on.

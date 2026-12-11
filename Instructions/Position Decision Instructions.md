@@ -1,6 +1,6 @@
 # Position Decision — Instructions
 
-Runs at 9:20 ET every day and follows this page. Outputs: `Reports/[D]/Position Decision.md`, where D is the day of the decision, and today's buy in the ledger (a Google Sheet, see Ledger). Commit and push the page.
+Runs at 9:45 ET every day and follows this page. Outputs: `Reports/[D]/Position Decision.md`, where D is the day of the decision, and today's buy in the ledger (a Google Sheet, see Ledger). Commit and push the page.
 
 ## Your job
 
@@ -63,7 +63,7 @@ Assume every order was carried out. Will's own trades are not tracked.
 
 ## Required reading (before deciding)
 
-Read the ledger; the latest US final report and its audit; today's US pre-decision update; the newest weekly report, including how it scored past decisions; and the last 10 decision pages. Read anything else in the repo that helps. The reports are inputs, not conclusions. If one is missing, unfinished or old, say which one and its date. Follow any 更正 line. Check an audit finding that matters before relying on it, and never rest on a figure shown to be wrong.
+Read the ledger; the latest US final report and its audit; today's US Market Outlook and morning news summary (`Drafts/[D]/News Summary - Morning.md`); the newest weekly report, including how it scored past decisions; and the last 10 decision pages. Read anything else in the repo that helps. The reports are inputs, not conclusions; the outlook's odds are one more opinion, so form your own and say where you differ. If one is missing, unfinished or old, say which one and its date. Follow any 更正 line. Check an audit finding that matters before relying on it, and never rest on a figure shown to be wrong.
 
 Pages in the old format (适合 / 不适合) are background only. Their triggers and commitments do not bind you.
 
@@ -85,6 +85,6 @@ Sections, in this order:
 
 Keep it readable on a phone: short sentences, plain words, no wide tables, no filler. No technical analysis (no chart patterns, support lines or moving-average signals). Never guess a figure.
 
-**Data sources**: before fetching any figure, read `Instructions/Getting Market Data Instructions.md` and follow it. Read it only, and note any failed or doubtful source in 决策过程. At 9:20 the Google Sheet shows delayed intraday prices or the last close: give the time and label which. Data released after 9:20 is not in the decision; list any such release due today under 接下来的计划.
+**Data sources**: before fetching any figure, read `Instructions/Getting Market Data Instructions.md` and follow it. Read it only, and note any failed or doubtful source in 决策过程. At 9:45 the Google Sheet shows delayed intraday prices or the last close: give the time and label which. Data released after 9:45 is not in the decision; list any such release due today under 接下来的计划.
 
 Past decision files are never rewritten. End the page with `Status: complete` or `Status: incomplete - <reason>`.

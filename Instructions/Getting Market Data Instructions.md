@@ -56,9 +56,9 @@ Status: complete
 
 For every step except the data snapshot.
 
-- D is the date of the Position Decision. Use the data as of the last close before D, and for the later steps (the pre-decision update and the decision) the latest data, labelled with its time. If something cannot be found, say so; never guess. Write 没查到; the last dated value may be shown, labelled with its date.
+- D is the date of the Position Decision. Use the data as of the last close before D, and for the later steps (the US Market Outlook and the decision) the latest data, labelled with its time. If something cannot be found, say so; never guess. Write 没查到; the last dated value may be shown, labelled with its date.
 - Label every figure with the date of the data itself, not the date you fetched it.
-- **Sheet-tracked figures** come from the saved snapshot `Drafts/[D]/Data Snapshot.md`, not from reading the sheet again. Past closes also come from earlier snapshots. Steps that run on D (the pre-decision update and the decision) read the sheet themselves.
+- **Sheet-tracked figures** come from the saved snapshot `Drafts/[D]/Data Snapshot.md`, not from reading the sheet again. Past closes also come from earlier snapshots. Steps that run on D (the US Market Outlook and the decision) read the sheet themselves.
 - **Macro figures and releases** are found by searching, under Macro data rules.
 - An intraday price is labelled intraday (盘中) with its time. It is never reported as a close.
 - Use the same instrument at both ends of any calculation (day move, weekly window, decision price and scoring).

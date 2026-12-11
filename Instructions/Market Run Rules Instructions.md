@@ -10,7 +10,7 @@ Shared by S3 (Draft report), S4 (Audit) and S5 (Final report). Each of these ste
 | S4 Audit | Opus | `Instructions/Audit Instructions.md` | `Drafts/[D]/[Market]/[Market] Market Report Audit.md` | 6:55pm | 6:59pm | 7:03pm |
 | S5 Final report | Opus | That market's report instructions, final report step | `Reports/[D]/[Market] Market Report.md` and `Drafts/[D]/[Market]/[Market] Source Notes.md` | 7:15pm | 7:19pm | 7:23pm |
 
-Times are ET start times. The three markets do not depend on each other, so their runs start a few minutes apart, only to spread the load. Runs have no time limit: take the time the work needs. Market report instructions: `Instructions/US Market Report Instructions.md`, `Instructions/Canada Market Report Instructions.md`, `Instructions/Gold Market Report Instructions.md`.
+Times are ET start times. The three markets do not depend on each other, so their runs start a few minutes apart, only to spread the load. Runs have no time limit: take the time the work needs. Market report instructions: `Instructions/US Market Recap Instructions.md`, `Instructions/Canada Market Report Instructions.md`, `Instructions/Gold Market Report Instructions.md`.
 
 ## Steps
 
