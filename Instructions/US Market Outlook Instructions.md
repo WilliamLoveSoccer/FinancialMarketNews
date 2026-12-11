@@ -15,7 +15,7 @@ Output: `Reports/[D]/US Market Outlook.md`
 - The morning news summary (`Drafts/[D]/News Summary - Morning.md`) and the evening one (`Drafts/[D]/News Summary.md`).
 - The watchlist (`Drafts/[D]/watchlist.md`) and the data snapshot (`Drafts/[D]/Data Snapshot.md`) for past closes.
 - Current prices from the Google Sheet through its connector, following `Instructions/Getting Market Data Instructions.md` (Sheet-tracked data section). Label them 盘中 or pre-market with their tradetime, never as a close. A row whose tradetime date is not today is stale: show its date. Never edit the sheet.
-- The newest weekly report and the previous outlook.
+- The previous outlook.
 
 You may search online to check a figure, an event date or a driver. If an input is missing, unfinished or old, say which one and its date, and go on. If the morning news summary is missing, read the Jin10 files yourself (`code/data/jin10/YYYY-MM-DD.md`) from where the evening summary ends, and say so.
 
@@ -34,17 +34,16 @@ For each window give the odds that the S&P 500 closes it higher (涨) or lower (
 - Each row of the overview table has one short note: the main reason.
 - Under the table, give the last close the odds are measured from, and what pre-market trading shows if you have it.
 - Start from 50/50 and move away only for reasons you can name. Most days are close to even; say so rather than invent an edge.
-- If your 下周 odds differ from the weekly report's, say why.
 
 ### What each window needs
 
 今天, 本周剩下 and 下周 each get these three parts, in this order and under these names, every day:
 
-1. **判断**: a bold verdict line with which way the risk leans in plain words (风险偏下, 略偏上, or 方向不明), the 涨 / 跌 odds, and whether a fall or a rise would likely be bigger. For 本周剩下, add the week-to-date move. Then one or two sentences: your view, and the main way it could be wrong.
+1. **判断**: a bold verdict line with which way the risk leans in plain words (风险偏下, 略偏上, or 方向不明), the 涨 / 跌 odds, and whether a fall or a rise would likely be bigger. For 本周剩下, add the week-to-date move. Then a short paragraph to describe your view.
 2. **主导因素**: this answers why the odds are what they are. Pick the two to four forces most likely to move the S&P 500 in this window (for example the Fed path and Treasury yields, oil, AI and big-tech news, credit, positioning). They can differ between windows; include a long-term factor only if something in the window could change it. For each, in a short block rather than a table:
    - **现状**: where it stands, with a figure and its date.
-   - **下一步**: how you think it will develop within the window. Take a view.
-   - **为什么**: why it goes that way, and what that means for the S&P 500. If the market already expects it, say so: it should move little.
+   - **下一步**: your call on how this factor develops and heads in this window. Justify your call. Mention how confident you are when you make your call. 
+   - **对 SPY 的影响**: what the call means for SPY in this window: direction (涨 / 跌 / 影响不大) and rough size (小 / 中 / 大, or a % range only if you have a basis, and say it is your own). A factor that gets better usually helps stocks, but not always, so say which way it pushes SPY. If the market already expects it, say so: it should move little. If the call is wrong, say what SPY does then.
 
    End with one or two sentences on how the factors net out to your odds. No points or odds arithmetic here.
 3. **事件与信号**: a table of the dated events in the window, in ET, and any other trigger that would change your view: 事件, 涨的信号, 跌的信号. Give numeric thresholds where possible, and say they are your own.
