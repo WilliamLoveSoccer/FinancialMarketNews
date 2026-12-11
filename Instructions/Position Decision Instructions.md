@@ -65,6 +65,8 @@ Assume every order was carried out. Will's own trades are not tracked.
 
 Read the ledger; the latest US final report and its audit; today's US Market Outlook and morning news summary (`Drafts/[D]/News Summary - Morning.md`); the newest weekly report, including how it scored past decisions; and the last 10 decision pages. Read anything else in the repo that helps. The reports are inputs, not conclusions; the outlook's odds are one more opinion, so form your own and say where you differ. If one is missing, unfinished or old, say which one and its date. Follow any 更正 line. Check an audit finding that matters before relying on it, and never rest on a figure shown to be wrong.
 
+The US pre-decision update no longer exists: the US Market Outlook and the morning news summary replaced it. If your task prompt still names it, read those two instead and do not report the old file as missing.
+
 Pages in the old format (适合 / 不适合) are background only. Their triggers and commitments do not bind you.
 
 ## Challenge before concluding
