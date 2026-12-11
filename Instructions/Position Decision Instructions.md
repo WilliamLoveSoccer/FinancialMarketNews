@@ -1,6 +1,6 @@
 # Position Decision — Instructions
 
-Runs at 9:20 ET every day and follows this page. Output: `Reports/[D]/Position Decision.md`, where D is the day of the decision.
+Runs at 9:45 ET every day and follows this page. Output: `Reports/[D]/Position Decision.md`, where D is the day of the decision.
 
 ## The investor
 
@@ -11,9 +11,9 @@ Runs at 9:20 ET every day and follows this page. Output: `Reports/[D]/Position D
 - Living cash is already set aside. Do not discuss it.
 - Holdings and trades are not tracked. Always assume nothing has been bought. Never infer or accumulate past purchases.
 
-## Pre-decision update (8:50 ET)
+## Morning inputs
 
-A separate step writes one file per active market before this page runs, `Drafts/[D]/[Market]/[Market] Pre-decision Update.md`, following `Instructions/Pre-decision Update Instructions.md`. This page only reads it (see Required reading).
+Two earlier steps write today's inputs before this page runs: the US Market Outlook (`Reports/[D]/US Market Outlook.md`) and the morning news summary (`Drafts/[D]/News Summary - Morning.md`). This page only reads them (see Required reading).
 
 ## The two daily questions
 
@@ -28,7 +28,7 @@ Answer for S&P 500, Canadian equity and gold separately (Paused: S&P 500 only, w
 
 ## Required reading (before any answer)
 
-Read all of these in full, every run: the latest final reports of the active markets (US only now) and their audits; the pre-decision updates written today; the newest weekly report, including how it scored past decisions. The reports are inputs, not conclusions. The page states what each one concluded and where this page disagrees. If any is missing, unfinished or old, say which one and its date on the page. Never skip one silently. Follow any 更正 line. Check an audit finding that matters before relying on it, never rest on a figure shown to be wrong, and say in 第一步 which findings affect this decision (or none). If a market's pre-decision update is missing, say that market's news is only as of the last news summary.
+Read all of these in full, every run: the latest final reports of the active markets (US only now) and their audits; today's US Market Outlook and morning news summary; the newest weekly report, including how it scored past decisions. The reports are inputs, not conclusions. The page states what each one concluded and where this page disagrees. If any is missing, unfinished or old, say which one and its date on the page. Never skip one silently. Follow any 更正 line. Check an audit finding that matters before relying on it, never rest on a figure shown to be wrong, and say in 第一步 which findings affect this decision (or none). If the morning news summary is missing, say the news is only as of the last evening summary.
 
 ## Five layers (answer in order, every day)
 
@@ -76,4 +76,4 @@ The page has these sections, in this order. The reader must be able to see how t
 
 Be specific, but keep it readable on a phone: short sentences, plain words, no wide tables, no filler. On the last trading day of the month, add one line at the top: if this month's 定投 has not been bought, today is the day, and what to buy first.
 
-**Data sources**: before fetching any figure, read `Instructions/Getting Market Data Instructions.md` and follow it. Read it only, and note any failed or doubtful source in 第一步. At 9:20 the Google Sheet shows delayed intraday prices: give the time and call them 盘中. Data released after 9:20 (for example the 10:00 releases) is not in the decision; list any such release due today under 什么情况会改变看法. The gold 决策价格 is GLD (USD per share). End the file with `Status: complete` or `Status: incomplete - <reason>`.
+**Data sources**: before fetching any figure, read `Instructions/Getting Market Data Instructions.md` and follow it. Read it only, and note any failed or doubtful source in 第一步. At 9:45 the Google Sheet shows delayed intraday prices: give the time and call them 盘中. Data released after 9:45 (for example the 10:00 releases) is not in the decision; list any such release due today under 什么情况会改变看法. The gold 决策价格 is GLD (USD per share). End the file with `Status: complete` or `Status: incomplete - <reason>`.
