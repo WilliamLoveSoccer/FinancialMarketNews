@@ -33,20 +33,23 @@ For each window give the odds that the S&P 500 closes it higher (涨) or lower (
 - When the market is closed today, leave out 今天. If no trading day is left this week, leave out 本周剩下 too; 下周 then starts from the last close.
 - Each row of the overview table has one short note: the main reason.
 - Under the table, give the last close the odds are measured from, and what pre-market trading shows if you have it.
-- Start from normal odds (the S&P 500 rises on a little more than half of days and weeks) and move away only for reasons you can name. Most days are close to even; say so rather than invent an edge.
+- Start from 50/50 and move away only for reasons you can name. Most days are close to even; say so rather than invent an edge.
 - If your 下周 odds differ from the weekly report's, say why.
 
 ### What each window needs
 
-今天, 本周剩下 and 下周 each get these five parts, in this order and under these names, every day:
+今天, 本周剩下 and 下周 each get these three parts, in this order and under these names, every day:
 
-1. **判断**: a bold verdict line with which way the risk leans in plain words (风险偏下, 略偏上, or 方向不明), the 涨 / 跌 odds, and whether a fall or a rise would likely be bigger. For 本周剩下, add the week-to-date move.
-2. **事件与信号**: a table of the dated events and news in the window, in ET: 事件, 涨的信号, 跌的信号. Give numeric thresholds for the signals where possible, and say they are your own.
-3. **情景的预演**: one for 涨 and one for 跌, marking the more likely one: how it unfolds, the market logic, who leads and who falls, and my view.
-4. **为什么是这些概率**: start from the normal odds for a window of that length, then list each adjustment, which way and by how much, so the steps add up to your number.
-5. **什么情况会改概率**: the checkpoints that would move the odds, each with the direction and roughly how many points.
+1. **判断**: a bold verdict line with which way the risk leans in plain words (风险偏下, 略偏上, or 方向不明), the 涨 / 跌 odds, and whether a fall or a rise would likely be bigger. For 本周剩下, add the week-to-date move. Then one or two sentences: your view, and the main way it could be wrong.
+2. **主导因素**: this answers why the odds are what they are. Pick the two to four forces most likely to move the S&P 500 in this window (for example the Fed path and Treasury yields, oil, AI and big-tech news, credit, positioning). They can differ between windows; include a long-term factor only if something in the window could change it. For each, in a short block rather than a table:
+   - **现状**: where it stands, with a figure and its date.
+   - **下一步**: how you think it will develop within the window. Take a view.
+   - **为什么**: why it goes that way, and what that means for the S&P 500. If the market already expects it, say so: it should move little.
 
-For 今天 the parts can be short when little is going on, but keep all five.
+   End with one or two sentences on how the factors net out to your odds. No points or odds arithmetic here.
+3. **事件与信号**: a table of the dated events in the window, in ET, and any other trigger that would change your view: 事件, 涨的信号, 跌的信号. Give numeric thresholds where possible, and say they are your own.
+
+For 今天 the parts can be short when little is going on, but keep all three. In a later window, do not repeat what an earlier one already said about a factor; give only what is different.
 
 ## Long-term view
 
@@ -61,8 +64,8 @@ For 今天 the parts can be short when little is going on, but keep all five.
 In Chinese, with market terms, tickers and company names in English. Short sentences and everyday words; explain a term the first time. Readable on a phone: narrow tables. No length limit, but cut filler. Sections in this order:
 
 1. **概率总览**: one narrow table (时间, 涨 / 跌, 要知道什么) with the short-term windows and the long-term view, then one short paragraph.
-2. **今天**: first what changed overnight, 8:30 releases against consensus and prior, current prices, and releases still to come (say which come after 9:45, because the Position Decision does not see them); then the five parts. If the market is closed, say so and cover only what matters for the next trading day.
-3. **本周剩下**, then **下周**: the five parts for each.
+2. **今天**: first what changed overnight, 8:30 releases against consensus and prior, current prices, and releases still to come (say which come after 9:45, because the Position Decision does not see them); then the three parts. If the market is closed, say so and cover only what matters for the next trading day.
+3. **本周剩下**, then **下周**: the three parts for each.
 4. **长期**: the factors and the verdict.
 5. **和上次比**: which odds or factors changed, and why. On the first run, say there is nothing to compare.
 
