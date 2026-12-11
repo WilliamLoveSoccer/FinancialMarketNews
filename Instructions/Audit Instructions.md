@@ -14,7 +14,7 @@ Check what could change a conclusion first, and mark anything not checked.
 
 1. **Figures and claims**: verify at least five key figures or claims against their original sources, including every one a probability or alert rests on. A match with the news summary is not enough. For a claimed error, use a source independent of the one the report used.
 2. **Coverage**: compare the draft with the summary and your own quick search. A miss counts only if it plausibly moved the market or changes a view.
-3. **Reasoning**: does each page state a clear conclusion, connect drivers to it, and say what would prove it wrong?
+3. **Reasoning**: does each page state a clear conclusion, connect drivers to it, and say what would prove it wrong? (The US daily report has no direction call: check instead that the reason given for the day's broad move fits what the market did, and that it says so when it is unsure or there is no clear cause. It does not need to explain swings inside the day.)
 4. **Rules**: does the draft follow its Instructions, date its figures, read plainly on a phone, and explain any contradiction with recent reports?
 
 ## Output

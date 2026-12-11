@@ -83,6 +83,8 @@ A persistent checklist of what could move the market, grouped by driver, with re
 ## Daily Market Report (S3 to S5)
 The system is divided by market: US, Canada and Gold (Canada and Gold paused, see Paused markets). Each active market runs the same workflow, starting from the snapshot and news summary above. Each market's run picks out what matters for its market from the shared news summary.
 
+The US evening report is a recap: what happened today, why, and the state of the market, with no direction call. Outlook (prospective) reports are to be a separate set, not designed yet. Until then the weekly report holds the only scored outlook.
+
 S3, S4 and S5 each run once per active market, starting a few minutes apart when more than one market is active (see the Steps table) only to spread the load. The runs have no time limit. A market that fails does not affect the others. The markets are independent of each other, so a run never sees another market's files. Steps S3, S4 and S5 are separate sessions at their own clock times, so the auditor never inherits the drafter's context.
 
 - **S3 Draft report**
