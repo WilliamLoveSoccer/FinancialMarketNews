@@ -37,18 +37,18 @@ For each window give the odds that the S&P 500 closes it higher (涨) or lower (
 
 ### What each window needs
 
-今天, 本周剩下 and 下周 each get these three parts, in this order and under these names, every day:
+今天, 本周剩下 and 下周 each get these three parts, in this order and under these names, every day (今天 may shorten 主导因素, see below):
 
 1. **判断**: a bold verdict line with which way the risk leans in plain words (风险偏下, 略偏上, or 方向不明), the 涨 / 跌 odds, and whether a fall or a rise would likely be bigger. For 本周剩下, add the week-to-date move. Then a short paragraph to describe your view.
 2. **主导因素**: this answers why the odds are what they are. Pick the two to four forces most likely to move the S&P 500 in this window (for example the Fed path and Treasury yields, oil, AI and big-tech news, credit, positioning). They can differ between windows; include a long-term factor only if something in the window could change it. For each, in a short block rather than a table:
    - **现状**: where it stands, with a figure and its date.
-   - **下一步**: your call on how this factor develops and heads in this window. Justify your call. Mention how confident you are when you make your call. 
+   - **下一步**: your call on how this factor develops and heads in this window. Justify your call. Mention how confident you are when you make your call.
    - **对 SPY 的影响**: what the call means for SPY in this window: direction (涨 / 跌 / 影响不大) and rough size (小 / 中 / 大, or a % range only if you have a basis, and say it is your own). A factor that gets better usually helps stocks, but not always, so say which way it pushes SPY. If the market already expects it, say so: it should move little. If the call is wrong, say what SPY does then.
 
    End with one or two sentences on how the factors net out to your odds. No points or odds arithmetic here.
 3. **事件与信号**: a table of the dated events in the window, in ET, and any other trigger that would change your view: 事件, 涨的信号, 跌的信号. Give numeric thresholds where possible, and say they are your own.
 
-For 今天 the parts can be short when little is going on, but keep all three. In a later window, do not repeat what an earlier one already said about a factor; give only what is different.
+For 今天, always give 判断 and 事件与信号 (the Position Decision needs the day's data schedule, including what comes after 9:45). Give 主导因素 only when something specific is moving the market today: a data release, a scheduled event, or a pre-market move of about 0.5% or more (a rough guide). On a quiet day, replace it with one line saying there is no clear driver and the odds are near even. In a later window, do not repeat what an earlier one already said about a factor; give only what is different.
 
 ## Long-term view
 
@@ -63,7 +63,7 @@ For 今天 the parts can be short when little is going on, but keep all three. I
 In Chinese, with market terms, tickers and company names in English. Short sentences and everyday words; explain a term the first time. Readable on a phone: narrow tables. No length limit, but cut filler. Sections in this order:
 
 1. **概率总览**: one narrow table (时间, 涨 / 跌, 要知道什么) with the short-term windows and the long-term view, then one short paragraph.
-2. **今天**: first what changed overnight, 8:30 releases against consensus and prior, current prices, and releases still to come (say which come after 9:45, because the Position Decision does not see them); then the three parts. If the market is closed, say so and cover only what matters for the next trading day.
+2. **今天**: first what changed overnight, 8:30 releases against consensus and prior, current prices, and releases still to come (say which come after 9:45, because the Position Decision does not see them); then 判断, 主导因素 (or its one-line version on a quiet day) and 事件与信号. If the market is closed, say so and cover only what matters for the next trading day.
 3. **本周剩下**, then **下周**: the three parts for each.
 4. **长期**: the factors and the verdict.
 5. **和上次比**: which odds or factors changed, and why. On the first run, say there is nothing to compare.
