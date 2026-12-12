@@ -23,12 +23,10 @@ How the weekly report is written. It runs Saturday at 6:07am ET, after Friday's 
   - **Long-term view**: do not score it on price. Check each factor in the latest outlook against what happened this week, and say whether the view changed during the week and whether the change was justified.
   - **Old calls**: the 2026-W49 call used three scenarios with ±1.5% ranges. Score it once, as written, by the range the close landed in, and keep it out of the running record.
 - **Position decision scoring**: score the daily Position Decision pages for the week before the one being reported (the previous Monday to Sunday), so every call has at least a week of follow-through. Never rewrite those pages.
-  - **Price**: from each page's 决策价格 to this week's final close. A move inside the band counts as ➖: S&P 500 ±1.5%, TSX ±1.25%, gold ±2%. While Canada and Gold are paused, score the S&P 500 and SPLV only; a week with no TSX or gold calls has nothing to score for them. An 适合 is ✅ if the price rose beyond the band and ❌ if it fell beyond it (waiting was better). A 不适合 is the reverse. Score 定投 and 动用债券 separately, each on the asset the page put first (S&P 500 if nothing was to be bought).
-  - **US low volatility**: use SPLV as the proxy, with a ±1.25% band. If a page has no 决策价格 for it, use its close on that day and say so.
-  - **买什么**: compare the move of the asset put first with those put aside. ✅ if it turned out the better buy (rose more or fell less) by over 1 percentage point, ❌ if worse by over 1 point, otherwise ➖.
+  - **收益风险比**: score each page's rating against the S&P 500 move from its 决策价格 to this week's final close. A move inside ±1.5% counts as ➖. A 好 is ✅ if the price rose beyond the band and ❌ if it fell beyond it. A 差 is the reverse. A 一般 is not scored by itself. Then show the average move for each rating (好 / 一般 / 差): 好 days should do better than 差 days.
   - **Reasoning**: did the facts and reasons hold, did a stated change trigger fire and did later pages act on it, and was each verdict on the counter-arguments (反方挑战与裁决) right: which rejected objections came true, and which adopted ones did not? Say when an answer was right for the wrong reason.
-  - **Running count and lessons**: keep separate ✅ ➖ ❌ totals for 定投 and 动用债券, carried from the last weekly report. Say what should change in the Position Decision Instructions, but do not edit them: Will decides. One week is mostly noise, so do not over-read it.
-  - **Month check**: in the first weekly report after a month ends, compare every 决策价格 of that month with the close on its last trading day, which is when Will buys if he has not bought. Show whether the 定投 适合 days beat waiting, by how much on average, and the same for the other answers.
+  - **Running count and lessons**: keep ✅ ➖ ❌ totals for 好 and 差, and the average move per rating, carried from the last weekly report. Say what should change in the Position Decision Instructions, but do not edit them: Will decides. One week is mostly noise, so do not over-read it.
+  - **Month check**: in the first weekly report after a month ends, compare every 决策价格 of that month with the close on its last trading day. Show the average move for each rating.
   - **Start**: the 2026-12-05 report has nothing to score; say so. The first scoring is 2026-12-12 (the 2026-12-04 page). The first month check covers December, in the 2027-01-02 report.
 - **Direction call**: the odds that the market closes the window higher (涨) or lower (跌); the two add to 100%. No 震荡 and no size cut-offs. In order: a bold verdict line with the two numbers and whether a fall or a rise would likely be bigger; a table of dated events and news with what would tilt toward 涨 or 跌 (numeric thresholds for data releases where possible); how a rise and a fall would each unfold (market logic, who leads or falls, my view); why these odds (start from how often the market rises in a normal week, then adjust for the drivers); what would change them. (When Canada or Gold is re-enabled, use the Direction call on its own page.)
 - **Length**: no limit, but every paragraph carries substance: numbers, reasoning, a view. Don't paste the daily reports together.
@@ -77,7 +75,7 @@ Propose at most 3 changes a week; take the most important. If nothing meets the 
 - Standing rules: English-language sources only (one exception: Jin10 items from this repo), report language, no use of memory, no technical analysis, check the date and use fresh data, never guess.
 - Numeric thresholds: scenario ranges and PREF alert levels.
 - Page structure (the sections and their order).
-- Position Decision: the decision context section, target mix, the two daily questions and their bars.
+- Position Decision: the 收益风险比 rating and what it is judged on.
 - Scheduled tasks, their prompts, schedules and models.
 
 ## Corrections
