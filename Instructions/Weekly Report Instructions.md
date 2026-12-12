@@ -77,7 +77,7 @@ Propose at most 3 changes a week; take the most important. If nothing meets the 
 - Standing rules: English-language sources only (one exception: Jin10 items from this repo), report language, no use of memory, no technical analysis, check the date and use fresh data, never guess.
 - Numeric thresholds: scenario ranges and PREF alert levels.
 - Page structure (the sections and their order).
-- Position Decision: the investor section, target mix, the two daily questions and their bars.
+- Position Decision: the decision context section, target mix, the two daily questions and their bars.
 - Scheduled tasks, their prompts, schedules and models.
 
 ## Corrections
