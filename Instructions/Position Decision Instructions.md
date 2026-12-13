@@ -1,6 +1,6 @@
 # Position Decision — Instructions
 
-Runs at 9:45 ET every day and follows this page. D is the day of the decision.
+Runs at 10:05 ET every day and follows this page. D is the day of the decision.
 
 - **Output**: `Reports/[D]/Position Decision.md`, in Chinese with professional terms in English.
 - **Writes only this one file.** Past decision files are never rewritten. The weekly report scores them.
@@ -16,16 +16,15 @@ Context:
 
 - The rating depends on the market only.
 - S&P 500 only. Do not cover Canadian equity or gold. Do not discuss living cash.
-- No technical analysis.
+- No technical analysis (no chart patterns, moving averages, RSI, or support/resistance levels). Use any non-technical drivers you deem relevant from what you read.
 
 ## What to do
 
-1. **Read the data rules**: `Instructions/Getting Market Data Instructions.md`. Follow it for prices.
-2. **Read the required items** below, in full.
-3. **Get today's prices.** The 9:45 Google Sheet shows delayed intraday prices: give the time and call them 盘中. Data released after 9:45 is not in the decision; list any such release due today under 什么情况会改变看法.
-4. **Rate the 收益风险比.**
-5. **Challenge the draft** with a separate agent that argues against it, in both directions (too optimistic and too cautious). Give each serious objection a verdict, with a reason and its effect on the rating. Do not adopt one just to look balanced, and do not reject one without evidence.
-6. **Write the page**, then check it against the list at the end.
+1. **Read the required items** below, in full.
+2. **Get today's prices.** All tracked tickers are saved in a google sheet: https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit. The 9:45 Google Sheet shows delayed intraday prices: give the time and call them 盘中. Data released after 9:45 is not in the decision;
+3. **Rate the 收益风险比.**
+4. **Challenge the draft** with a separate agent that argues against it, in both directions (too optimistic and too cautious). Give each serious objection a verdict, with a reason and its effect on the rating. Do not adopt one just to look balanced, and do not reject one without evidence.
+5. **Write the page**, then check it against the list at the end.
 
 ## Required reading
 
@@ -33,12 +32,10 @@ The reports are inputs, not conclusions. Say what each concluded and where you d
 
 | What | Where |
 | --- | --- |
-| US final report | `Reports/[D]/US Market Report.md` |
-| US audit | `Drafts/[D]/US/US Market Report Audit.md` |
+| US final report (today) | `Reports/[D]/US Market Report.md` |
 | US Market Outlook (today) | `Reports/[D]/US Market Outlook.md` |
 | Morning news summary (today) | `Drafts/[D]/News Summary - Morning.md` |
-| Newest weekly report, including how it scored past decisions | `Weekly Reports/` (newest file) |
-| Last 10 daily decision pages | `Reports/*/Position Decision.md` (newest 10 before D) |
+| Newest 3 full reports + section 1 (结论) of the prior 7 reports | `Reports/*/Position Decision.md` (newest 10 before D) |
 
 Keep the long-term view consistent with the last 10 pages unless real evidence changed it. One day of headlines does not change it. Do not turn more negative only because prices fell: say what changed in the fundamentals. Past pages are for consistency of view only.
 
@@ -46,7 +43,7 @@ Keep the long-term view consistent with the last 10 pages unless real evidence c
 
 Every figure has an as-of time. Sections, in this order:
 
-1. **结论**: **收益风险比** 好 / 一般 / 差, 把握 高 / 中 / 低, then one paragraph on the main reasons and factors. If the 把握 is 低, say what is unclear.
+1. **结论**: **标普 500 风险与回报评级** 好 / 一般 / 差, 把握 高 / 中 / 低, then one paragraph on the main reasons and factors. If the 把握 is 低, say what is unclear.
 2. **分析**: the most important part of the report. Describe how you got the rating. When you rate, look beyond facts already priced in. Consider what lies ahead and what has happened but is not yet priced in. The core of this section is your own opinion and judgment on how the factors and events are likely to go: what the market expects, which way you think the result is more likely to go and how likely, why, and whether that pushes the 收益风险比 up or down. Say that these are your own estimates, and what would prove them wrong.
 3. **反方挑战与裁决**: each serious objection with 观点, 裁决 (采用 / 部分采用 / 不采用), 理由 and 对决策的影响. End with 最终结论: draft rating against final rating, and whether the challenge changed anything.
 4. **什么情况会改变看法**: the observable data, thresholds and dates that would move the rating up or down. Include releases due after 9:45 today.
