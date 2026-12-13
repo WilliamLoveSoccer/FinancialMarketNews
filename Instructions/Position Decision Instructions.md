@@ -3,7 +3,7 @@
 Runs at 10:05 ET every day and follows this page. D is the day of the decision.
 
 - **Output**: `Reports/[D]/Position Decision.md`, in Chinese with professional terms in English.
-- **Writes only this one file.** Past decision files are never rewritten. The weekly report scores them.
+- **Writes only this one file.** Past decision files are never rewritten.
 - **Last line of the file**: `Status: complete` or `Status: incomplete - <reason>`.
 
 ## The decision
@@ -20,24 +20,22 @@ Context:
 
 ## What to do
 
-1. **Read the required items** below, in full.
-2. **Get today's prices.** All tracked tickers are saved in a google sheet: https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit. The 9:45 Google Sheet shows delayed intraday prices: give the time and call them 盘中. Data released after 9:45 is not in the decision;
+1. **Read the required items** below, in full. The two research analyst reports are one-sided on purpose: the 多头研究员 argues for buying and the 空头研究员 argues against. Do not count or average them. Weigh the evidence in each, check the figures the stronger arguments rest on, and say which side's case you find stronger and why.
+2. **Get today's prices.** All tracked tickers are saved in a google sheet: https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit. The Google Sheet shows delayed intraday prices at the 10:05 run: give the time and call them 盘中. Data released after 10:05 is not in the decision;
 3. **Rate the 收益风险比.**
 4. **Challenge the draft** with a separate agent that argues against it, in both directions (too optimistic and too cautious). Give each serious objection a verdict, with a reason and its effect on the rating. Do not adopt one just to look balanced, and do not reject one without evidence.
 5. **Write the page**, then check it against the list at the end.
 
 ## Required reading
 
-The reports are inputs, not conclusions. Say what each concluded and where you disagree. Follow any 更正 line. If an item is missing, unfinished or old, say which one and its date. Check an audit finding that matters before relying on it.
+The reports are inputs, not conclusions. Say what each concluded and where you disagree. Follow any 更正 line. If an item is missing, unfinished or old, say which one and its date. Check any figure a conclusion rests on before relying on it.
 
 | What | Where |
 | --- | --- |
 | US final report (today) | `Reports/[D]/US Market Report.md` |
-| US Market Outlook (today) | `Reports/[D]/US Market Outlook.md` |
+| Bullish Research Analyst Report (today) | `Drafts/[D]/Bullish Research Analyst Report.md` |
+| Bearish Research Analyst Report (today) | `Drafts/[D]/Bearish Research Analyst Report.md` |
 | Morning news summary (today) | `Drafts/[D]/News Summary - Morning.md` |
-| Newest 3 full reports + section 1 (结论) of the prior 7 reports | `Reports/*/Position Decision.md` (newest 10 before D) |
-
-Keep the long-term view consistent with the last 10 pages unless real evidence changed it. One day of headlines does not change it. Do not turn more negative only because prices fell: say what changed in the fundamentals. Past pages are for consistency of view only.
 
 ## The page
 
@@ -46,9 +44,9 @@ Every figure has an as-of time. Sections, in this order:
 1. **结论**: **标普 500 风险与回报评级** 好 / 一般 / 差, 把握 高 / 中 / 低, then one paragraph on the main reasons and factors. If the 把握 is 低, say what is unclear.
 2. **分析**: the most important part of the report. Describe how you got the rating. When you rate, look beyond facts already priced in. Consider what lies ahead and what has happened but is not yet priced in. The core of this section is your own opinion and judgment on how the factors and events are likely to go: what the market expects, which way you think the result is more likely to go and how likely, why, and whether that pushes the 收益风险比 up or down. Say that these are your own estimates, and what would prove them wrong.
 3. **反方挑战与裁决**: each serious objection with 观点, 裁决 (采用 / 部分采用 / 不采用), 理由 and 对决策的影响. End with 最终结论: draft rating against final rating, and whether the challenge changed anything.
-4. **什么情况会改变看法**: the observable data, thresholds and dates that would move the rating up or down. Include releases due after 9:45 today.
+4. **什么情况会改变看法**: the observable data, thresholds and dates that would move the rating up or down. Include releases due after 10:05 today.
 5. **附录**
-   - **读了什么**: each report's conclusion in one line, which are missing or old, doubtful data sources, and which audit findings matter (or none).
+   - **读了什么**: each report's conclusion in one line, which are missing or old, and doubtful data sources.
    - **决策价格（打分用）**: the S&P 500 price the rating was made at, with date and time.
    - **来源**: one compact line of English-language links (Jin10 links from Will's FinancialMarketNews GitHub repo are also allowed).
 
@@ -60,6 +58,6 @@ Readable on a phone: short sentences, plain words, no wide tables, no filler. If
 - [ ] 分析 gives a forecast for the coming events, not only what has already happened.
 - [ ] Every required item was read, or its absence is named with a date.
 - [ ] Every figure has an as-of time. Intraday prices are marked 盘中.
-- [ ] No data released after 9:45 was used.
+- [ ] No data released after 10:05 was used.
 - [ ] 决策价格 is filled in.
 - [ ] Sections 1–5 are present, in order, and the file ends with `Status`.

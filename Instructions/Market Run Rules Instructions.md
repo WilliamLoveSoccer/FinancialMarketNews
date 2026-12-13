@@ -1,25 +1,28 @@
 # Market Run Rules — Instructions
 
-Shared by S3 (Draft report), S4 (Audit) and S5 (Final report). Each of these steps is one scheduled run a day per market, three markets and nine runs in all. **Paused:** Canada and Gold are paused since 2026-12-07, so only the US runs (three runs a day); the Canada and Gold columns below are kept for re-enabling and nothing is scheduled for them. A run is one agent that handles one market for one step. There is no dispatcher, and the run does not start a subagent for the market itself. It may use a subagent for a narrow helper job, such as a `web-fetch` agent to read a page.
+Shared by the four analysis steps: S3 (US market recap report), S4 (US Market Outlook), S6 (Bullish Research Analyst Report) and S7 (Bearish Research Analyst Report). Each is one scheduled run a day. The system covers the US market only. A run is one agent that handles one step. There is no dispatcher, and the run does not start a subagent for the step itself. It may use a subagent for a narrow helper job, such as a `web-fetch` agent to read a page.
+
+There is no draft or audit step any more (removed 2026-12-13): S3 writes the final report directly. Nothing checks it after publishing while the weekly review is paused.
 
 ## The runs
 
-| Step | Model | Follows | Writes | US | Canada (paused) | Gold (paused) |
-| --- | --- | --- | --- | --- | --- | --- |
-| S3 Draft report | Sonnet | That market's report instructions, draft step | `Drafts/[D]/[Market]/[Market] Market Report - Draft.md` | 6:35pm | 6:39pm | 6:43pm |
-| S4 Audit | Opus | `Instructions/Audit Instructions.md` | `Drafts/[D]/[Market]/[Market] Market Report Audit.md` | 6:55pm | 6:59pm | 7:03pm |
-| S5 Final report | Opus | That market's report instructions, final report step | `Reports/[D]/[Market] Market Report.md` and `Drafts/[D]/[Market]/[Market] Source Notes.md` | 7:15pm | 7:19pm | 7:23pm |
+| Step | Model | Follows | Writes | Starts |
+| --- | --- | --- | --- | --- |
+| S3 US market recap report | Opus | `Instructions/US Market Recap Instructions.md` | `Reports/[D]/US Market Report.md` and `Drafts/[D]/US/US Source Notes.md` | 6:30pm |
+| S4 US Market Outlook | Opus | `Instructions/US Market Outlook Instructions.md` | `Reports/[D]/US Market Outlook.md` | 6:50pm |
+| S6 Bullish Research Analyst Report | Sonnet | `Instructions/Bullish Research Analyst Report Instructions.md` | `Drafts/[D]/Bullish Research Analyst Report.md` | 9:30am |
+| S7 Bearish Research Analyst Report | Sonnet | `Instructions/Bearish Research Analyst Report Instructions.md` | `Drafts/[D]/Bearish Research Analyst Report.md` | 9:30am |
 
-Times are ET start times. The three markets do not depend on each other, so their runs start a few minutes apart, only to spread the load. Runs have no time limit: take the time the work needs. Market report instructions: `Instructions/US Market Recap Instructions.md`, `Instructions/Canada Market Report Instructions.md`, `Instructions/Gold Market Report Instructions.md`.
+Times are ET start times. S3 and S4 run the evening before D, S4 after S3; S6 and S7 run on D. S6 and S7 start together and never read each other's file. Runs have no time limit except the one set in their instructions: take the time the work needs.
 
 ## Steps
 
-1. **Pull the repo.** The market is named in the start message. Work out the date you are running on (ET) yourself, unless the prompt gives a date. D is the date of the Position Decision your files are for, which is the day after you run: these steps run in the evening before D.
-2. **Check inputs.** For S4 and S5, if the draft is missing (see Status lines in `Design/agentDesign.md`), write the output file as the title and `Status: incomplete - draft missing`, push it, and stop. For S3, the news summary and watchlist rules are in the report instructions.
-3. **Do the step**, following its instruction file. Read only your own market's files. Never read another market's draft, audit or report. For S3, the watchlist is `Drafts/[D]/watchlist.md`; Canada and Gold lists will follow if those markets are re-enabled.
+1. **Pull the repo.** Work out the date you are running on (ET) yourself, unless the prompt gives a date. D is the date of the Position Decision your files are for: S3 and S4 run in the evening before D, so D is the day after you run; S6 and S7 run on D.
+2. **Check inputs.** For S3, the news summary rules are in the report instructions. For S4, S6 and S7, the input rules are in their instructions. If a required input is missing (see Status lines in `Design/agentDesign.md`), do what that page says.
+3. **Do the step**, following its instruction file. Read only the files that page lists.
 4. **Check the output.** Each output file exists and its last line is a status line.
 5. **Commit and push your own files only.** If the push is rejected, pull with rebase and push once more; if it still fails, say so in the status line.
-6. **End** with one line: the market, the step, and the status line of each output file.
+6. **End** with one line: the step and the status line of each output file.
 
 ## Rules
 

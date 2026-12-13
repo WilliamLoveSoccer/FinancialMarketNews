@@ -21,7 +21,7 @@ Output: `Drafts/[D]/Data Snapshot.md`
 1. **Pull the repo.** Work out the date you are running on (ET) yourself, unless the prompt gives a date. D is the day after you run.
 2. **Read the sheet.** Follow the Sheet-tracked data section. Read all of Sheet1 through the Google Sheets connector. Never edit the sheet.
 3. **Check the rows.** Compare what you read with the table in the Sheet-tracked data section. A missing expected row is written with every cell empty and the note 没查到. A new row in the sheet is copied and noted 新增行.
-4. **Check the anchor rows.** For each active market that traded on the day you run (US only while Canada and Gold are paused since 2026-12-07; the S&P/TSX and GLD rows are still copied but their anchor check is skipped), its anchor row (S&P 500 for the US, S&P/TSX for Canada, GLD for Gold) should carry a tradetime dated that day. If it does not, still write the file, mark the row 旧数据, and end with `Status: incomplete - <row> not dated the run date`.
+4. **Check the anchor row.** If the US market traded on the day you run, the S&P 500 row should carry a tradetime dated that day. Only this row is checked; every other row is copied as it is. If it does not, still write the file, mark the row 旧数据, and end with `Status: incomplete - <row> not dated the run date`.
 5. **Write the file** in the format below.
 
 ### Rules
@@ -56,15 +56,15 @@ Status: complete
 
 For every step except the data snapshot.
 
-- D is the date of the Position Decision. Use the data as of the last close before D, and for the later steps (the US Market Outlook and the decision) the latest data, labelled with its time. If something cannot be found, say so; never guess. Write 没查到; the last dated value may be shown, labelled with its date.
+- D is the date of the Position Decision. Use the data as of the last close before D, and for the later steps (the research analysts and the decision) the latest data, labelled with its time. If something cannot be found, say so; never guess. Write 没查到; the last dated value may be shown, labelled with its date.
 - Label every figure with the date of the data itself, not the date you fetched it.
-- **Sheet-tracked figures** come from the saved snapshot `Drafts/[D]/Data Snapshot.md`, not from reading the sheet again. Past closes also come from earlier snapshots. Steps that run on D (the US Market Outlook and the decision) read the sheet themselves.
+- **Sheet-tracked figures** come from the saved snapshot `Drafts/[D]/Data Snapshot.md`, not from reading the sheet again. Past closes also come from earlier snapshots. Steps that run on D (the research analysts and the decision) read the sheet themselves.
 - **Macro figures and releases** are found by searching, under Macro data rules.
 - An intraday price is labelled intraday (盘中) with its time. It is never reported as a close.
 - Use the same instrument at both ends of any calculation (day move, weekly window, decision price and scoring).
 - Get official releases (Fed, BoC, StatCan, BLS, SEC and so on) from the official websites.
 - English-language sources only for figures and releases. Jin10 flash items (collected in this repo under `code/data/jin10/`) are allowed only as the consensus and prior for a release, and as a same-day gold or oil price labelled preliminary.
-- Before writing, check the release calendars for the period you cover, so a scheduled release is not missed. The 12/4 reports missed ISM Services (US) and Q3 GDP (Canada).
+- Before writing, check the release calendars for the period you cover, so a scheduled release is not missed. The 12/4 reports missed ISM Services.
 
 ## Sheet-tracked data
 
@@ -93,8 +93,6 @@ Changing this table needs Will's approval, and the snapshot step's row check fol
 
 ## Macro data to find
 
-**Paused:** Canada and Gold are paused since 2026-12-07. Skip the Canada and Gold items (Canada yields, BoC, StatCan, TSX calendar and releases, gold spot, GVZ, gold ETF flows) while paused; they stay listed for re-enabling.
-
 Search for each item. What to find, and a note where the definition matters.
 
 | Item | What to find | Note |
@@ -102,16 +100,12 @@ Search for each item. What to find, and a note where the definition matters.
 | US 2Y yield | Percent, daily | |
 | US 10Y real yield (TIPS) | Percent, daily | |
 | US high-yield spread | Option-adjusted spread, percent, daily | |
-| Canada 2Y, 5Y and 10Y yields | Government of Canada benchmark yields, percent, daily | Check the observation date: a 12/2 value was once reported as 12/4 |
-| Fed and BoC rate-move odds | Market-implied odds for the next move | Write the page's update time; it can be older than that day's data |
+| Fed rate-move odds | Market-implied odds for the next move | Write the page's update time; it can be older than that day's data |
 | WTI and Brent oil | USD per barrel, daily spot | Same-day moves come from the news summary |
-| Gold spot | USD per ounce | Not GLD. Always label which one you use. Score a decision on the instrument it was priced on |
-| Gold implied volatility (GVZ) | Index level, daily | The Gold report uses it to size its ranges |
-| Gold ETF holdings and flows | Latest published holdings and flows | Label the date |
 | S&P 500 forward P/E | Forward 12 months, latest weekly figure | |
-| Exchange holiday calendar | NYSE and TSX holidays and early closes | The snapshot step and the news summary step use it |
-| Release calendars | US: FOMC, BEA, BLS, ISM. Canada: StatCan, BoC | |
-| Key releases | US jobs, CPI, GDP, ISM PMI; Canada jobs, CPI, GDP. The official release, with consensus and prior | ISM Manufacturing is on the 1st business day and Services on the 3rd, at 10:00 ET |
+| Exchange holiday calendar | NYSE holidays and early closes | The snapshot step and the news summary step use it |
+| Release calendars | FOMC, BEA, BLS, ISM | |
+| Key releases | US jobs, CPI, GDP, ISM PMI. The official release, with consensus and prior | ISM Manufacturing is on the 1st business day and Services on the 3rd, at 10:00 ET |
 | Earnings calendar | Large companies reporting in the window | |
 
 For an item that is not listed and that you need, find it and report it as an extra figure with its source.
@@ -123,6 +117,6 @@ For an item that is not listed and that you need, find it and report it as an ex
 - Keep the definition the same from day to day. If the latest report for the market (in `Reports/`) used a source you can still read, use it again. If you switch to a different source, say so and say why, and do not compare values across the switch.
 - A daily series is stale if its latest observation is more than 2 business days before D (oil: 5). For weekly and monthly series use the latest release. Show a stale value only with its date, or write 没查到.
 - A quote page opened directly can return an old cached value. Accept only a page that states the value and its date.
-- If a probability or an alert rests on a figure, check it against a second, independent source (a different publisher that does not republish the first). The audit does the same.
+- If a probability or an alert rests on a figure, check it against a second, independent source (a different publisher that does not republish the first). The US report's pre-publishing check does the same.
 - If no named, dated source gives the figure, write 没查到.
 - Only Will edits this file. To suggest a change, write it to `Weekly Reports/Improvement Log.md` as pending.
