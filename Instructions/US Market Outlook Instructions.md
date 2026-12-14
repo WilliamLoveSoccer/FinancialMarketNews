@@ -1,6 +1,6 @@
 # US Market Outlook — Instructions
 
-Claude Opus runs this at 6:50pm ET every day, the evening before D, the day of the Position Decision (S4 in `Design/agentDesign.md`). It looks ahead: where the S&P 500 is likely to go over the rest of D's week and next week. The evening US Market Report (S3, written at 6:30pm) explains the past day; do not repeat it. **This report is for Will's own reading only.** The Position Decision does not read it, and no step scores it while the weekly review is paused.
+Opus (Will) runs this at 6:50pm ET every day, the evening before D, the day of the Position Decision (S4 in `Design/agentDesign.md`). It looks ahead: where the S&P 500 is likely to go over the rest of D's week and next week. The evening US Market Report (S3, written at 6:30pm) explains the past day; do not repeat it. **This report is for Will's own reading only.** The Position Decision does not read it, and no step scores it while the weekly review is paused.
 
 Output: `Reports/[D]/US Market Outlook.md`
 

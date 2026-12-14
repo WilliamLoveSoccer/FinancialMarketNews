@@ -4,8 +4,8 @@ Two runs a day follow this page, on D, the day of the decision. The run rules (c
 
 | Run | Step | Model | Starts | Writes |
 | --- | --- | --- | --- | --- |
-| **GPT** | S8 | GPT-6.3 Astra | 10:05am ET | `Reports/[D]/Position Decision - GPT.md` |
-| **Claude** | S9 | Opus | 10:05am ET | `Reports/[D]/Position Decision - Claude.md` |
+| **YouJu** | S8 | Opus (YouJu) | 10:05am ET | `Reports/[D]/Position Decision - YouJu.md` |
+| **Will** | S9 | Opus (Will) | 10:05am ET | `Reports/[D]/Position Decision - Will.md` |
 
 The two runs are independent on purpose, so Will can read two separate views. They start together, use the same inputs and this same page, and **never read each other's file**, nor any earlier Position Decision file for the same D. Which run you are is in your prompt.
 
@@ -51,7 +51,7 @@ The reports are inputs, not conclusions. Say what each concluded and where you d
 
 ## The page
 
-Every figure has an as-of time. Both runs write the same four sections. Title the file `# Position Decision - Claude - [D]` (Claude run) or `# Position Decision - GPT - [D]` (GPT run). Sections, in this order:
+Every figure has an as-of time. Both runs write the same four sections. Title the file `# Position Decision - Will - [D]` (Will run) or `# Position Decision - YouJu - [D]` (YouJu run). Sections, in this order:
 
 1. **结论**: two lines, one per window:
    - **标普 500 风险与回报评级 - 短期（1 个月）**: 好 / 一般 / 差, 把握 高 / 中 / 低.

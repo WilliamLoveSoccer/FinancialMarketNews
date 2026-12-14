@@ -1,6 +1,6 @@
 # Market Run Rules — Instructions
 
-Shared by the analysis steps: S3 (US market recap report), S4 (US Market Outlook), S5 (Bullish Research Analyst Report), S6 (Bearish Research Analyst Report), S8 (Position Decision - GPT) and S9 (Position Decision - Claude). Each is one scheduled run a day. The system covers the US market only. A run is one agent that handles one step. There is no dispatcher, and the run does not start a subagent for the step itself (S8 and S9 are two separate runs of the same decision). It may use a subagent for a narrow helper job, such as a `web-fetch` agent to read a page.
+Shared by the analysis steps: S3 (US market recap report), S4 (US Market Outlook), S5 (Bullish Research Analyst Report), S6 (Bearish Research Analyst Report), S8 (Position Decision - YouJu) and S9 (Position Decision - Will). Each is one scheduled run a day. The system covers the US market only. A run is one agent that handles one step. There is no dispatcher, and the run does not start a subagent for the step itself (S8 and S9 are two separate runs of the same decision). It may use a subagent for a narrow helper job, such as a `web-fetch` agent to read a page.
 
 There is no draft or audit step any more (removed 2026-12-13): S3 writes the final report directly. Nothing checks it after publishing while the weekly review is paused.
 
@@ -8,12 +8,12 @@ There is no draft or audit step any more (removed 2026-12-13): S3 writes the fin
 
 | Step | Model | Follows | Writes | Starts |
 | --- | --- | --- | --- | --- |
-| S3 US market recap report | Opus | `Instructions/US Market Recap Instructions.md` | `Reports/[D]/US Market Report.md` and `Drafts/[D]/US/US Source Notes.md` | 6:30pm |
-| S4 US Market Outlook | Opus | `Instructions/US Market Outlook Instructions.md` | `Reports/[D]/US Market Outlook.md` | 6:50pm |
-| S5 Bullish Research Analyst Report | GPT-6.3 Astra | `Instructions/Bullish Research Analyst Report Instructions.md` | `Drafts/[D]/Bullish Research Analyst Report.md` | 7:05pm |
-| S6 Bearish Research Analyst Report | GPT-6.3 Astra | `Instructions/Bearish Research Analyst Report Instructions.md` | `Drafts/[D]/Bearish Research Analyst Report.md` | 7:05pm |
-| S8 Position Decision - GPT | GPT-6.3 Astra | `Instructions/Position Decision Instructions.md` (GPT run) | `Reports/[D]/Position Decision - GPT.md` | 10:05am |
-| S9 Position Decision - Claude | Opus | `Instructions/Position Decision Instructions.md` (Claude run) | `Reports/[D]/Position Decision - Claude.md` | 10:05am |
+| S3 US market recap report | Opus (Will) | `Instructions/US Market Recap Instructions.md` | `Reports/[D]/US Market Report.md` and `Drafts/[D]/US/US Source Notes.md` | 6:30pm |
+| S4 US Market Outlook | Opus (Will) | `Instructions/US Market Outlook Instructions.md` | `Reports/[D]/US Market Outlook.md` | 6:50pm |
+| S5 Bullish Research Analyst Report | Opus (YouJu) | `Instructions/Bullish Research Analyst Report Instructions.md` | `Drafts/[D]/Bullish Research Analyst Report.md` | 7:05pm |
+| S6 Bearish Research Analyst Report | Opus (YouJu) | `Instructions/Bearish Research Analyst Report Instructions.md` | `Drafts/[D]/Bearish Research Analyst Report.md` | 7:05pm |
+| S8 Position Decision - YouJu | Opus (YouJu) | `Instructions/Position Decision Instructions.md` (YouJu run) | `Reports/[D]/Position Decision - YouJu.md` | 10:05am |
+| S9 Position Decision - Will | Opus (Will) | `Instructions/Position Decision Instructions.md` (Will run) | `Reports/[D]/Position Decision - Will.md` | 10:05am |
 
 Times are ET start times. S3 to S6 run the evening before D, in order; S8 and S9 run on D. S5 and S6 start together, and so do S8 and S9; in each pair the runs never read each other's file. Runs have no time limit except the one set in their instructions: take the time the work needs.
 
