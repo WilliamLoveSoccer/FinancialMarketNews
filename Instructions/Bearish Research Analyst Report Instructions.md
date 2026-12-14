@@ -14,7 +14,6 @@ The Position Decision rates two windows counted from D: **短期** (the next 1 �
 - **Do not read the bullish analyst's report**, even if it is already there. Your case must stand on its own. The two reports are independent.
 - **No rating and no instruction.** Do not give 好 / 一般 / 差 and do not say buy or sell. Only the Position Decision does that. You give the case and how strong you think it is.
 - **S&P 500 only.** No Canadian equity, no gold, no living cash. No technical analysis (no chart patterns, moving averages, RSI, or support/resistance levels).
-- **Cover every driver.** Before you finish, check the six drivers of the US market: rates and the Fed; inflation and economic data; credit and funding; earnings and AI spending; valuation and sentiment; policy and geopolitics. Each needs at least one point in your case, or one line saying why it does not matter now. Also look on purpose outside the obvious places: for example jobs, consumers, housing, oil, politics, other credit markets.
 - **Look ahead.** Reward and risk lie in what comes next, not in what has already happened. Say what is already priced in and what is not.
 
 ## Inputs
@@ -34,7 +33,7 @@ If an input is missing, say which one and carry on with what exists. If the US f
 Every figure has an as-of time. Sections, in this order:
 
 1. **核心论点**: one paragraph. Why the risk of buying on D is large compared with the reward. State the odds you think favour the bears, and the size of the fall you think is possible, as your own estimate. Give it for 短期 (1 个月) and for 长期 (6 个月).
-2. **看空理由**: the 3–5 strongest arguments, strongest first. Each has a bold headline, the evidence (figures with as-of time and a source), 为什么还没被 price in (why the market has not already priced it), and 可能跌多深 (how far it can go, over which window).
+2. **看空理由**: This is the core section of the report. Check the six drivers of the US market: rates and the Fed; inflation and economic data; credit and funding; earnings and AI spending; valuation and sentiment; policy and geopolitics. Also look on purpose outside the obvious places. Each has a bold headline, the evidence (figures with as-of time and a source), what has been priced in, what the market has not already priced in, and how far it can go, over which window.
 3. **未来风险事件**: dated events ahead that could confirm the case, with what result would hurt the market, your view on how likely that result is, and which window it matters for. Mark what comes after 10:05 on D, because the Position Decision does not see it.
 4. **论点强度**: 高 / 中 / 低, with the reasons. Say which part of the case is weakest and what you could not check.
 5. **什么会证明我错了**: observable data, thresholds and dates that would break the case. Each item is one number or event, with a threshold and a dated next check. Say 已触发, or 未触发 and how close it is.
