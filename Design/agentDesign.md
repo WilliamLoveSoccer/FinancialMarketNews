@@ -34,7 +34,7 @@ An input counts as **missing** when its file is absent or its last line is not `
 | ID | When | Step | Model | Instructions | Reads | Writes | If an input is missing |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | S1 | D-1, 5:00pm | Data snapshot | Sonnet | [Getting Market Data](../Instructions/Getting%20Market%20Data%20Instructions.md) | Google Sheet | `Drafts/[D]/Data Snapshot.md` | Writes an incomplete file |
-| S2 | D-1, 6:05pm | News summary | GPT-6.2 Sol | [News Summary](../Instructions/News%20Summary%20Instructions.md) | Web | `Drafts/[D]/News Summary.md` | Writes an incomplete file |
+| S2 | D-1, 6:05pm | News summary | GPT-6.2 Sol | [News Summary](../Instructions/News%20Summary%20Instructions.md) | The Jin10 file for the day in the repo | `Drafts/[D]/News Summary.md` | Writes an incomplete file |
 | S3 | D-1, 6:30pm | US market recap report | Opus | [US Market Recap](../Instructions/US%20Market%20Recap%20Instructions.md) | Snapshot, news summary | `Reports/[D]/US Market Report.md` and `Drafts/[D]/US/US Source Notes.md` | See Handoffs |
 | S4 | D-1, 6:50pm | US Market Outlook | Opus | [US Market Outlook](../Instructions/US%20Market%20Outlook%20Instructions.md) | The US final report, the evening news summary, snapshot, latest prices, the previous outlook | `Reports/[D]/US Market Outlook.md` | Says which input is missing and writes from what exists |
 | S5 | D-1, 7:05pm | Bullish Research Analyst Report (多头研究员) | GPT-6.3 Astra | [Bullish Research Analyst Report](../Instructions/Bullish%20Research%20Analyst%20Report%20Instructions.md) | The US final report, the evening news summary, snapshot, current prices, the latest outlook from before D, its own previous report | `Drafts/[D]/Bullish Research Analyst Report.md` | Says which input is missing and writes from what exists |
@@ -58,8 +58,8 @@ These steps collect the inputs for the Daily Market Report.
 
 - **S2 News summary**
     - One file covers the US market.
-    - The agent sets one time window, finds news by its own search (English-language sources only), writes the file, and commits and pushes it.
-    - Every claim carries a source link and a time.
+    - The agent reads the day's Jin10 file in the repo (`code/data/jin10/`), with no web search and no other news source, and writes a Chinese summary of what matters for the US market. The Window line records the earliest and latest item used.
+    - It commits and pushes the file. Items carry no individual source links; one Source line (Jin10) covers them all.
 
 ## US Market Recap Report (S3)
 The US evening report is a recap: what happened today, why, and the state of the market, with no direction call. Looking ahead is the job of the US Market Outlook (S4), the research analysts (S5, S6) and the Position Decision (S8, S9).
@@ -149,6 +149,5 @@ Not ready, so it is out of the system for now: no scheduled run, and no step rea
     - US Market Outlook Instructions.md
     - Position Decision Instructions.md
     - Market Run Rules Instructions.md (shared run rules for S3 to S6, S8 and S9)
-    - US Market Report Instructions.md (pointer to the recap instructions, for the S3 task prompt)
 - code
     - News collector: Jin10 news, saved to code/data/jin10 every 30 minutes
