@@ -1,13 +1,13 @@
 # Position Decision — Instructions
 
-Two runs a day follow this page, on D, the day of the decision. The run rules (commit) are in `Instructions/Market Run Rules Instructions.md`.
+Two runs a day follow this page, on D, the day of the decision. The run rules (commit for the Claude run, saving to Drive for the Gemini run) are in `Instructions/Market Run Rules Instructions.md`.
 
 | Run | Step | Model | Starts | Writes |
 | --- | --- | --- | --- | --- |
-| **GPT** | S8 | GPT-6.3 Astra | 10:05am ET | `Reports/[D]/Position Decision - GPT.md` |
+| **Gemini** | S8 | Gemini | 10:05am ET | `[D] Position Decision - Gemini.md` in the Google Drive folder https://drive.google.com/drive/folders/1oPIrk2ge-KVQy8dsLdb2VnVlCxW4M0SP (flat folder, `[D]` is `YYYY-MM-DD`; Gemini can write only to Drive) |
 | **Claude** | S9 | Opus | 10:05am ET | `Reports/[D]/Position Decision - Claude.md` |
 
-The two runs are independent on purpose, so Will can read two separate views. They start together, use the same inputs and this same page, and **never read each other's file**, nor any earlier Position Decision file for the same D. Which run you are is in your prompt.
+The two runs are independent on purpose, so Will can read two separate views. They start together, use the same inputs and this same page, and **never read each other's file**, nor any earlier Position Decision file for the same D. Which run you are is in your prompt. The Claude run commits its file to the repo and reads the Gemini-written inputs below from Drive through the Google Drive connector; the Gemini run saves its file to Drive, does not commit, and reads the repo files from GitHub.
 
 - **Output**: in Chinese with professional terms in English.
 - **Each run writes only its own file.** Past decision files are never rewritten. Do not mention the other run or guess what it will say.
@@ -45,13 +45,13 @@ The reports are inputs, not conclusions. Say what each concluded and where you d
 | What | Where |
 | --- | --- |
 | US final report (today) | `Reports/[D]/US Market Report.md` |
-| Bullish Research Analyst Report (today) | `Drafts/[D]/Bullish Research Analyst Report.md` |
-| Bearish Research Analyst Report (today) | `Drafts/[D]/Bearish Research Analyst Report.md` |
-| Morning news summary (today) | `Drafts/[D]/News Summary - Morning.md` |
+| Bullish Research Analyst Report (today) | `[D] Bullish Research Analyst Report.md` in the Drive folder |
+| Bearish Research Analyst Report (today) | `[D] Bearish Research Analyst Report.md` in the Drive folder |
+| Morning news summary (today) | `[D] News Summary - Morning.md` in the Drive folder |
 
 ## The page
 
-Every figure has an as-of time. Both runs write the same four sections. Title the file `# Position Decision - Claude - [D]` (Claude run) or `# Position Decision - GPT - [D]` (GPT run). Sections, in this order:
+Every figure has an as-of time. Both runs write the same four sections. Title the file `# Position Decision - Claude - [D]` (Claude run) or `# Position Decision - Gemini - [D]` (Gemini run). Sections, in this order:
 
 1. **结论**: two lines, one per window:
    - **标普 500 风险与回报评级 - 短期（1 个月）**: 好 / 一般 / 差, 把握 高 / 中 / 低.

@@ -12,7 +12,7 @@ Output: `Reports/[D]/US Market Outlook.md`
 ## Inputs
 
 - The US final report for D (`Reports/[D]/US Market Report.md`, written at 6:30pm): your starting point for the state of each driver.
-- The evening news summary (`Drafts/[D]/News Summary.md`). There is no morning summary yet: the 8:30 releases of D have not come out.
+- The evening news summary (`[D] News Summary.md` in the Google Drive folder https://drive.google.com/drive/folders/1oPIrk2ge-KVQy8dsLdb2VnVlCxW4M0SP, read through the Google Drive connector; Gemini wrote it and cannot write to the repo). There is no morning summary yet: the 8:30 releases of D have not come out.
 - The data snapshot (`Drafts/[D]/Data Snapshot.md`) for past closes.
 - Current prices from the Google Sheet through its connector, following `Instructions/Getting Market Data Instructions.md` (Sheet-tracked data section). Label every figure with its tradetime, and never call a price a close unless it is one (after-hours or futures levels are not closes). A row whose tradetime date is not the day you run is stale: show its date. Never edit the sheet.
 - The previous outlook (`Reports/[D-1]/US Market Outlook.md`, or the latest earlier one).
