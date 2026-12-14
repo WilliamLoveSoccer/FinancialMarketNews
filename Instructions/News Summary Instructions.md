@@ -1,6 +1,6 @@
 # News Summary — Instructions
 
-Claude Sonnet runs this twice a day for D (the date of the Position Decision the summary is for): the **evening run** at 6:05pm ET the day before D, and the **morning run** at 9:05am ET on D (see Morning run). The summary covers the US market only.
+An agent runs this twice a day for D (the date of the Position Decision the summary is for): the **evening run** at 6:05pm ET the day before D, and the **morning run** at 9:05am ET on D (see Morning run). The summary covers the US market only.
 
 Output: `Drafts/[D]/News Summary.md` (evening run), `Drafts/[D]/News Summary - Morning.md` (morning run)
 
@@ -12,7 +12,7 @@ When done, commit the file and push. If the push is rejected, pull with rebase a
 
 ## Morning run
 
-Cover the news the evening summary did not. The bullish and bearish research analysts and the Position Decision read this file. Everything above and in Format applies (Jin10 only, no web search), with these differences:
+Cover the news the evening summary did not. The Position Decision steps (draft and final) read this file; the research analysts run the evening before and do not. Everything above and in Format applies (Jin10 only, no web search), with these differences:
 
 - **Window.** It starts where `Drafts/[D]/News Summary.md` ended (its Window line) and ends now. Read the D-1 Jin10 file from that time on and the whole D file; D is the day you run. If the evening summary is missing or incomplete, say so and start at 6pm ET the day before D.
 - **Never call the Jin10 connector tools.** Pull the repo first; the 9:00 collection carries the 8:30 releases. Say the time of the latest item used.
