@@ -14,6 +14,7 @@ The Position Decision rates two windows counted from D: **短期** (the next 1 �
 - **Do not read the bearish analyst's report**, even if it is already there. Your case must stand on its own. The two reports are independent.
 - **No rating and no instruction.** Do not give 好 / 一般 / 差 and do not say buy or sell. Only the Position Decision does that. You give the case and how strong you think it is.
 - **S&P 500 only.** No Canadian equity, no gold, no living cash. No technical analysis (no chart patterns, moving averages, RSI, or support/resistance levels).
+- **Cover every driver.** Before you finish, check the six drivers of the US market: rates and the Fed; inflation and economic data; credit and funding; earnings and AI spending; valuation and sentiment; policy and geopolitics. Each needs at least one point in your case, or one line saying why it does not matter now. Also look on purpose outside the obvious places: for example jobs, consumers, housing, oil, politics, other credit markets.
 - **Look ahead.** Reward and risk lie in what comes next, not in what has already happened. Say what is already priced in and what is not.
 
 ## Inputs
@@ -36,7 +37,7 @@ Every figure has an as-of time. Sections, in this order:
 2. **看多理由**: the 3–5 strongest arguments, strongest first. Each has a bold headline, the evidence (figures with as-of time and a source), 为什么还没被 price in (why the market has not already priced it), and 可能走多远 (how far it can go, over which window).
 3. **未来催化剂**: dated events ahead that could confirm the case, with what result would help the bulls, your view on how likely that result is, and which window it matters for. Mark what comes after 10:05 on D, because the Position Decision does not see it.
 4. **论点强度**: 高 / 中 / 低, with the reasons. Say which part of the case is weakest and what you could not check.
-5. **什么会证明我错了**: observable data, thresholds and dates that would break the case.
+5. **什么会证明我错了**: observable data, thresholds and dates that would break the case. Each item is one number or event, with a threshold and a dated next check. Say 已触发, or 未触发 and how close it is.
 6. **来源**: one compact line of English-language links (Jin10 links from Will's FinancialMarketNews GitHub repo are also allowed).
 
 ## Rules
@@ -46,4 +47,5 @@ Every figure has an as-of time. Sections, in this order:
 - **Sources**: English-language sources only, except Jin10 items from Will's FinancialMarketNews GitHub repo. Label every figure with the date of the data itself. If something cannot be found, say 没查到; never guess.
 - **Length**: no limit, but every paragraph carries substance: numbers, reasoning, a view. Do not repeat the US final report; use it.
 - **Time**: the Position Decision runs (S8, S9) start at 10:05am on D and read this file. Write 核心论点 and 看多理由 first. If the rest will not be done by 9:50am on D, push what you have, marked `Status: incomplete - still writing`, then finish and push again.
+- **Thresholds**: when a threshold from your previous report changes, write the old value, the new value and the reason. Never change one only to keep the case alive.
 - **Files**: write only your own file, and commit and push only it. A rerun replaces the file only with a complete result or a newer reading.
