@@ -1,6 +1,6 @@
 # US Market Outlook — Instructions
 
-Claude Opus runs this at 6:50pm ET every day, the evening before D, the day of the Position Decision (S4 in `Design/agentDesign.md`). It looks ahead: where the S&P 500 is likely to go over the rest of D's week, next week and in the long term. The evening US Market Report (S3, written at 6:30pm) explains the past day; do not repeat it. **This report is for Will's own reading only.** The Position Decision does not read it, and no step scores it while the weekly review is paused.
+Claude Opus runs this at 6:50pm ET every day, the evening before D, the day of the Position Decision (S4 in `Design/agentDesign.md`). It looks ahead: where the S&P 500 is likely to go over the rest of D's week and next week. The evening US Market Report (S3, written at 6:30pm) explains the past day; do not repeat it. **This report is for Will's own reading only.** The Position Decision does not read it, and no step scores it while the weekly review is paused.
 
 Output: `Reports/[D]/US Market Outlook.md`
 
@@ -38,7 +38,7 @@ For each window give the odds that the S&P 500 closes it higher (涨) or lower (
 本周剩下 and 下周 each get these three parts, in this order and under these names, every day:
 
 1. **判断**: a bold verdict line with which way the risk leans in plain words (风险偏下, 略偏上, or 方向不明), the 涨 / 跌 odds, and whether a fall or a rise would likely be bigger. For 本周剩下, add the week-to-date move. Then a short paragraph to describe your view.
-2. **主导因素**: this answers why the odds are what they are. Pick the two to four forces most likely to move the S&P 500 in this window (for example the Fed path and Treasury yields, oil, AI and big-tech news, credit, positioning). They can differ between windows; include a long-term factor only if something in the window could change it. For each, in a short block rather than a table:
+2. **主导因素**: this answers why the odds are what they are. Pick the two to four forces most likely to move the S&P 500 in this window (for example the Fed path and Treasury yields, oil, AI and big-tech news, credit, positioning). They can differ between windows. For each, in a short block rather than a table:
    - **现状**: where it stands, with a figure and its date.
    - **下一步**: your call on how this factor develops and heads in this window. Justify your call. Mention how confident you are when you make your call.
    - **对 SPY 的影响**: what the call means for SPY in this window: direction (涨 / 跌 / 影响不大) and rough size (小 / 中 / 大, or a % range only if you have a basis, and say it is your own). A factor that gets better usually helps stocks, but not always, so say which way it pushes SPY. If the market already expects it, say so: it should move little. If the call is wrong, say what SPY does then.
@@ -48,23 +48,14 @@ For each window give the odds that the S&P 500 closes it higher (涨) or lower (
 
 In 本周剩下's 事件与信号, list D's releases first, with consensus and prior. In 下周, do not repeat what 本周剩下 already said about a factor; give only what is different.
 
-## Long-term view
-
-- No fixed window. Pick the few factors that will drive the market over the long run (for example the Fed turning to cuts, or AI investment starting to earn money). The time horizon follows from when they are likely to happen.
-- For each factor: how likely it is to happen, roughly when, whether it helps or hurts the market, and how it stands now.
-- Then the verdict: 偏涨, 偏跌 or 没有明确看法; the horizon; and, if you have a view, the odds that the S&P 500 is higher than today by then. Compare with the normal odds for that length of time (over one year it has risen in roughly 7 years out of 10).
-- Say why, and what would reverse the view.
-- Keep it stable: carry the factors, odds and horizon over from the previous outlook and change them only when something material changes, saying what. The first outlook builds them from scratch.
-
 ## Report
 
 In Chinese, with market terms, tickers and company names in English. Short sentences and everyday words; explain a term the first time. Readable on a phone: narrow tables. No length limit, but cut filler. Sections in this order:
 
-1. **概率总览**: one narrow table (时间, 涨 / 跌, 要知道什么) with 本周剩下, 下周 and the long-term view, then one short paragraph.
+1. **概率总览**: one narrow table (时间, 涨 / 跌, 要知道什么) with 本周剩下 and 下周, then one short paragraph.
 2. **本周剩下**: first the last close and what the evening news changed since the US Market Report, then the three parts.
 3. **下周**: the three parts.
-4. **长期**: the factors and the verdict.
-5. **和上次比**: which odds or factors changed, and why. On the first run, say there is nothing to compare.
+4. **和上次比**: which odds or factors changed, and why. On the first run, say there is nothing to compare.
 
 Then Sources (collapsed).
 
