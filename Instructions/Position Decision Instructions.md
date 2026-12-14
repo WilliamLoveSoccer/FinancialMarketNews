@@ -4,8 +4,8 @@ Two runs a day follow this page, on D, the day of the decision. The run rules (c
 
 | Run | Step | Model | Starts | Writes |
 | --- | --- | --- | --- | --- |
-| **Claude** | S8 | Opus | 10:05am ET | `Reports/[D]/Position Decision - Claude.md` |
-| **GPT** | S9 | GPT-6.3 Astra | 10:05am ET | `Reports/[D]/Position Decision - GPT.md` |
+| **GPT** | S8 | GPT-6.3 Astra | 10:05am ET | `Reports/[D]/Position Decision - GPT.md` |
+| **Claude** | S9 | Opus | 10:05am ET | `Reports/[D]/Position Decision - Claude.md` |
 
 The two runs are independent on purpose, so Will can read two separate views. They start together, use the same inputs and this same page, and **never read each other's file**, nor any earlier Position Decision file for the same D. Which run you are is in your prompt.
 
