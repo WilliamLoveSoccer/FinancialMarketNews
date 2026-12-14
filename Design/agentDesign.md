@@ -74,7 +74,7 @@ S3 is one run with no time limit.
 - **S4 US Market Outlook:** the prospective report. It runs at 6:50pm, after the US market recap (S3) and before the morning news exists. It gives the odds of the S&P 500 closing higher or lower over the rest of D's week and next week, with no 震荡 or size cut-offs. The Position Decision does not read it, so it never delays the decision. It has no audit, and nothing scores it while the weekly review is paused.
 
 ## Morning News (S5)
-- **S5 Morning news summary:** covers what came out after the evening summary, including the 8:30 releases, from the Jin10 files only. It runs at 8:50am. The Jin10 files are collected every 30 minutes, so the latest collection it can read is the 8:30 one, and an 8:30 release may not be in it yet; the summary says so. The analysts and the Position Decision steps (S6, S7, S8, S9) read it.
+- **S5 Morning news summary:** covers what came out after the evening summary, including the 8:30 releases, from the Jin10 files only. It runs at 8:50am. The Jin10 files are collected at :15 and :45 past each hour, so the latest collection it can read is the 8:45 one, which should carry the 8:30 releases; if one is still missing, the summary says so. The analysts and the Position Decision steps (S6, S7, S8, S9) read it.
 
 ## Research Analysts (S6, S7)
 - **S6 Bullish Research Analyst Report (多头研究员) and S7 Bearish Research Analyst Report (空头研究员):** two agents that start together at 9:02am on D, after the morning news summary (S5), and never read each other's report. Each builds the strongest honest case for its side on one question: is the 收益风险比 of buying the S&P 500 on D 好 (bull) or 差 (bear)? Each gives evidence, what is not yet priced in, the dated events ahead, its answer to the other side's best argument, how strong its own case is, and what would prove it wrong. They give no rating and no buy or sell instruction. They have no audit. They read the morning news summary, so they see the 8:30 releases, but not what comes out after S5's last item or after 9:30. They must be done by 9:30, when S8 and S9 start; the instructions tell them to write the core sections first and save a partial file by 9:15.
@@ -150,4 +150,4 @@ Not ready, so it is out of the system for now: no scheduled run, and no step rea
     - Position Decision Instructions.md
     - Market Run Rules Instructions.md (shared run rules for S3, S4, S6, S7, S8 and S9)
 - code
-    - News collector: Jin10 news, saved to code/data/jin10 every 30 minutes
+    - News collector: Jin10 news, saved to code/data/jin10 at :15 and :45 past each hour
