@@ -4,8 +4,8 @@ Two runs a day follow this page, on D, the day of the decision. The run rules (c
 
 | Run | Step | Model | Starts | Writes |
 | --- | --- | --- | --- | --- |
-| **YouJu** | S8 | Opus (YouJu) | 10:05am ET | `Reports/[D]/Position Decision - YouJu.md` |
-| **Will** | S9 | Opus (Will) | 10:05am ET | `Reports/[D]/Position Decision - Will.md` |
+| **YouJu** | S8 | Opus (YouJu) | 9:30am ET | `Reports/[D]/Position Decision - YouJu.md` |
+| **Will** | S9 | Opus (Will) | 9:30am ET | `Reports/[D]/Position Decision - Will.md` |
 
 The two runs are independent on purpose, so Will can read two separate views. They start together, use the same inputs and this same page, and **never read each other's file**, nor any earlier Position Decision file for the same D. Which run you are is in your prompt.
 
@@ -61,7 +61,7 @@ Every figure has an as-of time. Both runs write the same four sections. Title th
 2. **分析**: the most important part of the report. Describe how you got each rating. When you rate, look beyond facts already priced in. Consider what lies ahead and what has happened but is not yet priced in. The core of this section is your own opinion and judgment on how the factors and events are likely to go: what the market expects, which way you think the result is more likely to go and how likely, why, and whether that pushes the 收益风险比 up or down. Say that these are your own estimates, and what would prove them wrong.
 
    Do it for each window. State the rough reward and the rough risk over that window, with odds, and compare the odds with the normal odds for that length of time. Near-term events (data releases, FOMC) mostly drive 短期; earnings and the macro path mostly drive 长期. Do not repeat shared reasoning twice.
-3. **什么情况会改变看法**: the observable data, thresholds and dates that would move either rating up or down. Say which window each one moves. Include releases due after 10:05 today.
+3. **什么情况会改变看法**: the observable data, thresholds and dates that would move either rating up or down. Say which window each one moves. Include releases due after 9:30 today (for example 10:00 releases).
 4. **附录**
    - **读了什么**: each report's conclusion in one line, which are missing or old, and doubtful data sources.
    - **来源**: one compact line of English-language links (Jin10 links from Will's FinancialMarketNews GitHub repo are also allowed).
@@ -75,6 +75,6 @@ Readable on a phone: short sentences, plain words, no wide tables, no filler. If
 - [ ] 分析 gives a forecast for the coming events, not only what has already happened.
 - [ ] Every required item was read, or its absence is named with a date.
 - [ ] Every figure has an as-of time. Intraday prices are marked 盘中.
-- [ ] No data released after your start time (10:05) was used.
+- [ ] No data released after your start time (9:30) was used.
 - [ ] Sections 1–4 are present, in order, and the file ends with `Status`.
 - [ ] The page does not mention the other run's report, and you did not read it.
