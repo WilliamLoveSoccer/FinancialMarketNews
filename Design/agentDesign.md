@@ -70,7 +70,7 @@ S3 is one run with no time limit.
 - It writes the report and the source notes: failed, doubtful, matched and new sources, with evidence.
 
 ## US Market Outlook (S4)
-- **S4 US Market Outlook:** the prospective report, for Will's own reading only. It runs at 6:50pm, after the US market recap (S3) and before the morning news exists. It gives the odds of the S&P 500 closing higher or lower on D, over the rest of D's week and next week, with no 震荡 or size cut-offs, and a long-term view built from the factors that drive the market, with no fixed window. The Position Decision does not read it, so it never delays the decision. It has no audit, and nothing scores it while the weekly review is paused.
+- **S4 US Market Outlook:** the prospective report. It runs at 6:50pm, after the US market recap (S3) and before the morning news exists. It gives the odds of the S&P 500 closing higher or lower over the rest of D's week and next week, with no 震荡 or size cut-offs, and a long-term view built from the factors that drive the market, with no fixed window. The Position Decision does not read it, so it never delays the decision. It has no audit, and nothing scores it while the weekly review is paused.
 
 ## Morning News and Research Analysts (S5 to S7)
 - **S5 Morning news summary:** covers what came out after the evening summary, including the 8:30 releases, from the Jin10 files only. It runs at 9:05, after the 9:00 collection.

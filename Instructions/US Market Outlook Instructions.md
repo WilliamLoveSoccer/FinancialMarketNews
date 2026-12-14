@@ -1,6 +1,6 @@
 # US Market Outlook — Instructions
 
-Claude Opus runs this at 6:50pm ET every day, the evening before D, the day of the Position Decision (S4 in `Design/agentDesign.md`). It looks ahead: where the S&P 500 is likely to go on D, over the rest of D's week, next week and in the long term. The evening US Market Report (S3, written at 6:30pm) explains the past day; do not repeat it. **This report is for Will's own reading only.** The Position Decision does not read it, and no step scores it while the weekly review is paused.
+Claude Opus runs this at 6:50pm ET every day, the evening before D, the day of the Position Decision (S4 in `Design/agentDesign.md`). It looks ahead: where the S&P 500 is likely to go over the rest of D's week, next week and in the long term. The evening US Market Report (S3, written at 6:30pm) explains the past day; do not repeat it. **This report is for Will's own reading only.** The Position Decision does not read it, and no step scores it while the weekly review is paused.
 
 Output: `Reports/[D]/US Market Outlook.md`
 
@@ -25,19 +25,17 @@ For each window give the odds that the S&P 500 closes it higher (涨) or lower (
 
 | Window | From | To |
 | --- | --- | --- |
-| 次日 | the last close | D's close |
 | 本周剩下 | the last close | D's week's final close |
 | 下周 | D's week's final close | the following week's final close |
 
-- When D is the last trading day of its week, 次日 and 本周剩下 are the same: show them as one row.
-- 次日 is the next trading session, D. When the market is closed on D, leave out 次日. If no trading day is left in D's week, leave out 本周剩下 too; 下周 then starts from the last close.
+- If no trading day is left in D's week, leave out 本周剩下; 下周 then starts from the last close.
 - Each row of the overview table has one short note: the main reason.
 - Under the table, give the last close the odds are measured from, and what after-hours trading or futures show if you have it.
 - Start from 50/50 and move away only for reasons you can name. Most days are close to even; say so rather than invent an edge.
 
 ### What each window needs
 
-次日, 本周剩下 and 下周 each get these three parts, in this order and under these names, every day (次日 may shorten 主导因素, see below):
+本周剩下 and 下周 each get these three parts, in this order and under these names, every day:
 
 1. **判断**: a bold verdict line with which way the risk leans in plain words (风险偏下, 略偏上, or 方向不明), the 涨 / 跌 odds, and whether a fall or a rise would likely be bigger. For 本周剩下, add the week-to-date move. Then a short paragraph to describe your view.
 2. **主导因素**: this answers why the odds are what they are. Pick the two to four forces most likely to move the S&P 500 in this window (for example the Fed path and Treasury yields, oil, AI and big-tech news, credit, positioning). They can differ between windows; include a long-term factor only if something in the window could change it. For each, in a short block rather than a table:
@@ -48,7 +46,7 @@ For each window give the odds that the S&P 500 closes it higher (涨) or lower (
    End with one or two sentences on how the factors net out to your odds. No points or odds arithmetic here.
 3. **事件与信号**: a table of the dated events in the window, in ET, and any other trigger that would change your view: 事件, 涨的信号, 跌的信号. Give numeric thresholds where possible, and say they are your own.
 
-For 次日, always give 判断 and 事件与信号 (Will needs the day's data schedule). Give 主导因素 only when something specific is likely to move the market on D: a scheduled data release or event, or an after-hours or futures move of about 0.5% or more (a rough guide). On a quiet day, replace it with one line saying there is no clear driver and the odds are near even. In a later window, do not repeat what an earlier one already said about a factor; give only what is different.
+In 本周剩下's 事件与信号, list D's releases first, with consensus and prior. In 下周, do not repeat what 本周剩下 already said about a factor; give only what is different.
 
 ## Long-term view
 
@@ -62,9 +60,9 @@ For 次日, always give 判断 and 事件与信号 (Will needs the day's data sc
 
 In Chinese, with market terms, tickers and company names in English. Short sentences and everyday words; explain a term the first time. Readable on a phone: narrow tables. No length limit, but cut filler. Sections in this order:
 
-1. **概率总览**: one narrow table (时间, 涨 / 跌, 要知道什么) with the short-term windows and the long-term view, then one short paragraph.
-2. **次日**: first the last close and what the evening news changed since the US Market Report, then D's scheduled releases and events in ET with consensus and prior; then 判断, 主导因素 (or its one-line version on a quiet day) and 事件与信号. If the market is closed, say so and cover only what matters for the next trading day.
-3. **本周剩下**, then **下周**: the three parts for each.
+1. **概率总览**: one narrow table (时间, 涨 / 跌, 要知道什么) with 本周剩下, 下周 and the long-term view, then one short paragraph.
+2. **本周剩下**: first the last close and what the evening news changed since the US Market Report, then the three parts.
+3. **下周**: the three parts.
 4. **长期**: the factors and the verdict.
 5. **和上次比**: which odds or factors changed, and why. On the first run, say there is nothing to compare.
 
