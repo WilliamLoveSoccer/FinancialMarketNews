@@ -1,4 +1,4 @@
-# Position Decision - 2026-12-14
+# Position Decision - Claude - 2026-12-14
 
 > 说明：本次 12:47 ET 启动（计划 10:05），所有数据截至 12:47 ET。四份必读材料都在，都是 `Status: complete`。
 
