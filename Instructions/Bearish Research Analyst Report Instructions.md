@@ -45,5 +45,5 @@ Every figure has an as-of time. Sections, in this order:
 - **Plain language**: short sentences, everyday words; explain each market term the first time. Readable on a phone: no wide tables, no filler.
 - **Sources**: English-language sources only, except Jin10 items from Will's FinancialMarketNews GitHub repo. Label every figure with the date of the data itself. If something cannot be found, say 没查到; never guess.
 - **Length**: no limit, but every paragraph carries substance: numbers, reasoning, a view. Do not repeat the US final report; use it.
-- **Time**: the Position Decision draft (S8) starts at 9:15am on D and reads this file. Write 核心论点 and 看空理由 first. If the rest will not be done by 9:00am on D, push what you have, marked `Status: incomplete - still writing`, then finish and push again.
+- **Time**: the Position Decision runs (S8, S9) start at 10:05am on D and read this file. Write 核心论点 and 看空理由 first. If the rest will not be done by 9:50am on D, push what you have, marked `Status: incomplete - still writing`, then finish and push again.
 - **Files**: write only your own file, and commit and push only it. A rerun replaces the file only with a complete result or a newer reading.
