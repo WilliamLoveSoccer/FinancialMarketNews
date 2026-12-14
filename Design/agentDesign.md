@@ -33,7 +33,7 @@ An input counts as **missing** when its file is absent or its last line is not `
 
 | ID | When | Step | Model | Instructions | Reads | Writes | If an input is missing |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| S1 | D-1, 5:00pm | Data snapshot | GPT-6.2 Sol | [Getting Market Data](../Instructions/Getting%20Market%20Data%20Instructions.md) | Google Sheet | `Drafts/[D]/Data Snapshot.md` | Writes an incomplete file |
+| S1 | D-1, 5:00pm | Data snapshot | Sonnet | [Getting Market Data](../Instructions/Getting%20Market%20Data%20Instructions.md) | Google Sheet | `Drafts/[D]/Data Snapshot.md` | Writes an incomplete file |
 | S2 | D-1, 6:05pm | News summary | GPT-6.2 Sol | [News Summary](../Instructions/News%20Summary%20Instructions.md) | Web | `Drafts/[D]/News Summary.md` | Writes an incomplete file |
 | S3 | D-1, 6:30pm | US market recap report | Opus | [US Market Recap](../Instructions/US%20Market%20Recap%20Instructions.md) | Snapshot, news summary | `Reports/[D]/US Market Report.md` and `Drafts/[D]/US/US Source Notes.md` | See Handoffs |
 | S4 | D-1, 6:50pm | US Market Outlook | Opus | [US Market Outlook](../Instructions/US%20Market%20Outlook%20Instructions.md) | The US final report, the evening news summary, snapshot, latest prices, the previous outlook | `Reports/[D]/US Market Outlook.md` | Says which input is missing and writes from what exists |
