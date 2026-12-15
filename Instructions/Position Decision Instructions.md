@@ -22,24 +22,9 @@ Two judgments about the S&P 500, one for each time window counted from D:
 
 For each window: is the **收益风险比** (potential reward against potential risk, both measured over that same window) of buying today 好, 一般 or 差? Give each with its own 把握 (高 / 中 / 低). The two ratings may differ, for example when a rough month sits inside a good half-year. The 6 个月 window contains the 1 个月 one.
 
-### What 好, 一般 and 差 mean
-
-For each window, estimate the S&P 500 over that window with up and down scenarios, each with a probability and an average size:
-
-- **收益** = probability of up × average gain.
-- **风险** = probability of down × average loss (as a positive number).
-- **比值** = 收益 ÷ 风险. **期望收益** = 收益 − 风险.
-
-| Window | 好 | 差 | 一般 |
-| --- | --- | --- | --- |
-| 短期（1 个月） | 比值 ≥ 2.0 **且** 期望收益 ≥ +1.5% | 比值 < 1.0 **或** 期望收益 ≤ 0 | everything else |
-| 长期（6 个月） | 比值 ≥ 4.0 **且** 期望收益 ≥ +6% | 比值 < 2.0 **或** 期望收益 ≤ 0 | everything else |
-
-For scale, a normal 1 个月 is roughly 比值 1.4 and 期望收益 +0.5% to +1%, and a normal 6 个月 roughly 比值 3 and 期望收益 +4% to +5% (long-run rough figures, not a forecast). So 好 means clearly better than normal and 差 means clearly worse. 好 needs both conditions; 差 needs only one. 把握 is separate: it says how sure you are of the estimates, not how good the ratio is. The rating must follow the table from your own numbers. If the rating feels wrong, revisit the numbers and say why they changed; do not overrule the table.
-
 When the rating is 一般, say whether it is closer to 好 (偏好) or closer to 差 (偏差). This is a label on 一般, not a fourth rating.
 
-How to get the numbers is up to you. Use your own judgment from everything you read. When you rate, look beyond facts already priced in. Consider what lies ahead and what has happened but is not yet priced in. Price direction is not the test: high risk is fine if the reward is larger, and low reward is not fine at any price. Judge every day fresh on the newest information.
+How to get the rating is up to you. Use your own judgment from everything you read. When you rate, look beyond facts already priced in. Consider what lies ahead and what has happened but is not yet priced in. Price direction is not the test: high risk is fine if the reward is larger, and low reward is not fine at any price. Judge every day fresh on the newest information.
 
 Context:
 
@@ -75,9 +60,17 @@ Every figure has an as-of time. Both runs write the same four sections; the 反�
    - **标普 500 风险与回报评级 - 长期（6 个月）**: 好 / 一般（偏好 或 偏差）/ 差, 把握 高 / 中 / 低.
 
    Then one paragraph on the main reasons and factors. If the two ratings differ, say why. If a 把握 is 低, say what is unclear.
-2. **分析**: the most important part of the report. Describe how you got each rating. When you rate, look beyond facts already priced in. Consider what lies ahead and what has happened but is not yet priced in. The core of this section is your own opinion and judgment on how the factors and events are likely to go: what the market expects, which way you think the result is more likely to go and how likely, why, and whether that pushes the 收益风险比 up or down. Say that these are your own estimates, and what would prove them wrong.
+2. **分析**: the most important part of the report. It shows how you got each rating, and it is your own opinion and judgment, not a summary of the reports. Look beyond facts already priced in: consider what lies ahead and what has happened but is not yet priced in. Say that the odds and sizes are your own estimates. Write it for 短期（1 个月）and then 长期（6 个月）, each with the two parts below, in this order and under these names. Do not repeat shared reasoning twice: in 长期, give only what differs from 短期.
+   1. **总的判断**: a bold line with the rating (as in 结论) and which way the 收益风险比 leans in plain words. Then a short paragraph: the rough reward and the rough risk over this window, each with odds, compared with the normal odds for that length of time, and which side of the two analysts' cases you find stronger for this window and why.
+   2. **主导因素**: pick the two to four forces most likely to move the S&P 500 in this window (for example the Fed path and yields, a dated data release or FOMC, earnings, AI and big-tech news, oil, credit, positioning). Near-term events mostly drive 短期; earnings and the macro path mostly drive 长期. For each factor, a short block rather than a table:
+      - **已定价**: where it stands and what the market already expects, with a figure and its as-of time.
+      - **未定价**: what is not yet in the price: what is ahead, or what has happened but is not yet reflected. Say how likely each way is, and why.
+      - **潜在风险**: how this factor could hurt the S&P 500 in this window, with rough size and odds.
+      - **潜在收益**: how it could help, with rough size and odds.
+      - **小结**: whether this factor pushes the 收益风险比 up or down, and what it means for the S&P 500 (direction and rough size). If you are wrong, say what happens then and what would show it.
 
-   Do it for each window. State the rough reward and the rough risk over that window, with odds, then the 比值 and 期望收益 they give and the rating the table gives. Compare the odds with the normal odds for that length of time. Near-term events (data releases, FOMC) mostly drive 短期; earnings and the macro path mostly drive 长期. Do not repeat shared reasoning twice.
+      End each window with one or two sentences on how the factors net out to the rating.
+
 3. **什么情况会改变看法**: the observable data, thresholds and dates that would move either rating up or down. Say which window each one moves. Include releases due after 9:30 today (for example 10:00 releases).
 4. **附录**
    - **读了什么**: each report's conclusion in one line, which are missing or old, and doubtful data sources.
@@ -89,7 +82,7 @@ Readable on a phone: short sentences, plain words, no wide tables, no filler. If
 ## Final check
 
 - [ ] Both ratings (短期 1 个月, 长期 6 个月) are exactly 好, 一般 or 差 (一般 with 偏好 or 偏差), each with a 把握, and there is no buy or sell instruction.
-- [ ] Reward and risk are both stated over the same window for each rating, with 比值 and 期望收益, and each rating follows the table.
+- [ ] Reward and risk are both stated over the same window for each rating.
 - [ ] 分析 gives a forecast for the coming events, not only what has already happened.
 - [ ] Every required item was read, or its absence is named with a date.
 - [ ] Every figure has an as-of time. Intraday prices are marked 盘中.
