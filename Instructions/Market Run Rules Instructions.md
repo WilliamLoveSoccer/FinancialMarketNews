@@ -1,6 +1,6 @@
 # Market Run Rules — Instructions
 
-Shared by the analysis steps: S3 (US market recap report), S4 (US Market Outlook), S6 (Bullish Research Analyst Report), S7 (Bearish Research Analyst Report), S8 (Position Decision - YouJu) and S9 (Position Decision - Will). Each is one scheduled run a day. The system covers the US market only. A run is one agent that handles one step. There is no dispatcher, and the run does not start a subagent for the step itself (S8 and S9 are two separate runs of the same decision). It may use a subagent for a narrow helper job, such as a `web-fetch` agent to read a page.
+Shared by the analysis steps: S3 (US market recap report), S4 (US Market Outlook), S6 (Bullish Research Analyst Report), S7 (Bearish Research Analyst Report), S8 (Position Decision - YouJu) and S9 (Position Decision - Will). Each is one scheduled run a day. The system covers the US market only. A run is one main agent that handles one step. There is no dispatcher。
 
 There is no draft or audit step any more (removed 2026-12-13): S3 writes the final report directly. Nothing checks it after publishing while the weekly review is paused.
 
