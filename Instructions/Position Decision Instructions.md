@@ -53,22 +53,22 @@ The reports are inputs, not conclusions. Say what each concluded and where you d
 
 ## The page
 
-Every figure has an as-of time. Both runs write the same four sections; the 反方挑战与裁决 goes in the appendix. Title the file `# Position Decision - Will - [D]` (Will run) or `# Position Decision - YouJu - [D]` (YouJu run). Sections, in this order:
+Every figure has an as-of time, written short (for example 8:30 or 12/15 8:30). **No source names or links in sections 1–3**: they go in 来源 in the appendix. Only a doubtful source is named in the text, where the doubt matters. Both runs write the same four sections; the 反方挑战与裁决 goes in the appendix. Title the file `# Position Decision - Will - [D]` (Will run) or `# Position Decision - YouJu - [D]` (YouJu run). Sections, in this order:
 
 1. **结论**: two lines, one per window:
    - **标普 500 风险与回报评级 - 短期（1 个月）**: 好 / 一般（偏好 或 偏差）/ 差, 把握 高 / 中 / 低.
    - **标普 500 风险与回报评级 - 长期（6 个月）**: 好 / 一般（偏好 或 偏差）/ 差, 把握 高 / 中 / 低.
 
    Nothing else: the reasons are in 分析.
-2. **分析**: the most important part of the report. It shows how you got each rating, and it is your own opinion and judgment, not a summary of the reports. Look beyond facts already priced in: consider what lies ahead and what has happened but is not yet priced in. Say that the odds and sizes are your own estimates. Write it for 短期（1 个月）and then 长期（6 个月）, each with the two parts below, in this order and under these names. Numbers are evidence for a point, never the point: do not list data without saying what it means. Do not repeat shared reasoning twice: in 长期, give only what differs from 短期, and if the two ratings differ, say why in 总的判断.
-   1. **总的判断**: a bold line with the rating and 把握 (as in 结论). Then three short paragraphs, each starting with its label and answering one question in plain words, with figures and as-of times:
-      - **为什么是 [好 / 一般 / 差]**: the rough reward and the rough risk over this window, each with odds, compared with the normal odds for that length of time. Say what makes the reward larger or smaller than the risk, and which side of the two analysts' cases you find stronger for this window and why.
+2. **分析**: the most important part of the report. Write it for 短期（1 个月）and then 长期（6 个月）, each with the two parts below, in this order and under these names. Numbers are evidence for a point, never the point: do not list data without saying what it means. Do not repeat shared reasoning twice: in 长期, give only what differs from 短期, and if the two ratings differ, say why in 总的判断.
+   1. **总的判断**: a bold line with the rating and 把握 (as in 结论). Then two short paragraphs, each starting with its label and answering one question in plain words, with figures and as-of times:
+      - **为什么是 [好 / 一般（偏好 或 偏差）/ 差]**: what the reward and the risk over this window look like and which is larger, compared with a normal period of that length. Say what makes the reward larger or smaller than the risk, and which side of the two analysts' cases you find stronger for this window and why. Then say why the rating sits where it does: for 一般, why it leans 偏好 or 偏差 and not the other way; for 好 or 差, why it is not 一般. End with what would move it across the line.
       - **为什么把握是 [高 / 中 / 低]**: what you know and what you do not. Name the key facts, data or events that are solid, which are unclear, doubtful or still to come, and how far the answer would move if the unclear ones went the other way. A 高 needs the key figures checked and few open events; a 低 needs the open points named.
-      - **为什么偏 [好 / 差]** (only when the rating is 一般): why it leans that way and not the other, and what would tip it over the line. For 好 or 差, write **为什么不是一般** instead: how far it is from the middle and what would pull it back.
    2. **主导因素**: pick the two to four forces most likely to move the S&P 500 in this window (for example the Fed path and yields, a dated data release or FOMC, earnings, AI and big-tech news, oil, credit, positioning). Near-term events mostly drive 短期; earnings and the macro path mostly drive 长期. For each factor, a short block rather than a table:
-      - **已定价**: what the market already believes about this factor and what it is betting on, in your own words, and whether that belief looks too high, too low or about right and why. This is the insight, not a list of data. 
-      - **未定价**: the things not yet in the price, whether ahead or already happened but not reflected. Keep risk and reward together, one item at a time: for each item say what it is and why the market has not priced it, then what it would do to the S&P 500 if it goes against the market (潜在风险) and if it goes for the market (潜在收益), each with rough size and odds. Say how sure you are of those odds (高 / 中 / 低) and why: what you can check and what is only your guess. Skip items that move the S&P 500 little.
-      - **小结**: whether this factor pushes the 收益风险比 up or down, and what it means for the S&P 500 (direction and rough size). If you are wrong, say what happens then and what would show it.
+      Write each factor as a specific claim, not as an event name or a topic, with these parts in order:
+        - **我的看法**: Focus on what is not yet in the price. It is your own opinion and judgment, not a summary of the facts. Look beyond facts already priced in: consider what lies ahead and what has happened but is not yet priced in. Say that the views are your own judgment.
+        - **对标普**: Give direction (偏多 or 偏空 for the S&P 500), not made-up sizes or percentages: only give a figure or a rough odds when you have a basis for it.
+        - **把握** (高 / 中 / 低): what you can check and what is only your guess.
 
       End each window with one or two sentences on how the factors net out to the rating.
 
@@ -76,7 +76,7 @@ Every figure has an as-of time. Both runs write the same four sections; the 反�
 4. **附录**
    - **读了什么**: each report's conclusion in one line, which are missing or old, and doubtful data sources.
    - **反方挑战与裁决**: one short line per serious objection the 反方 agent raised: 观点, 裁决 (采用 / 部分采用 / 不采用), 理由, and the effect on the 短期 and 长期 ratings (none, or what changed). Then one line: the draft ratings against the final ratings, and whether the challenge changed anything. No long arguments here: the reasoning you adopted belongs in 分析.
-   - **来源**: one compact line of English-language links (Jin10 links from Will's FinancialMarketNews GitHub repo are also allowed).
+   - **来源**: every link used in the page, as a compact list with a few words on what each one backs, not repeated per sentence. English-language links (Jin10 links from Will's FinancialMarketNews GitHub repo are also allowed).
 
 Readable on a phone: short sentences, plain words, no wide tables, no filler. If a required item is missing or a key source failed, put one warning line at the very top.
 
@@ -86,7 +86,7 @@ Readable on a phone: short sentences, plain words, no wide tables, no filler. If
 - [ ] Reward and risk are both stated over the same window for each rating.
 - [ ] 分析 gives a forecast for the coming events, not only what has already happened.
 - [ ] Every required item was read, or its absence is named with a date.
-- [ ] Every figure has an as-of time. Intraday prices are marked 盘中.
+- [ ] Every figure has an as-of time. Intraday prices are marked 盘中. Sections 1–3 have no source names or links.
 - [ ] No data released after your start time (9:30) was used.
 - [ ] Sections 1–4 are present, in order, and the file ends with `Status`.
 - [ ] The 反方 agent was run on the draft ratings, and the appendix lists each serious objection with 裁决, 理由 and its effect (or says the subagent could not be started).
