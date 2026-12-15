@@ -31,14 +31,14 @@ Context:
 - The rating depends on the market only.
 - S&P 500 only. Do not cover Canadian equity or gold. Do not discuss living cash.
 - No technical analysis (no chart patterns, moving averages, RSI, or support/resistance levels). Use any non-technical drivers you deem relevant from what you read.
+- **No history mapped onto today.** Do not use what happened after past episodes to judge what happens now: no base rates from old corrections or bear markets (for example "12 of 26 corrections since 1928 became bear markets"), no "last time this happened, the S&P 500 did Y", no analogy to a past year or crisis. Judge from today's conditions: what is driving prices, what is priced in and what lies ahead. This also applies when a report you read argues from history: do not carry that argument into the page.
 
 ## What to do
 
 1. **Read the required items** below, in full. The two research analyst reports are one-sided on purpose: the 多头研究员 argues for buying and the 空头研究员 argues against. Do not count or average them. Weigh the evidence in each, check the figures the stronger arguments rest on, and say which side's case you find stronger and why.
 2. **Get today's prices.** All tracked tickers are saved in a google sheet: https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit. The Google Sheet shows delayed prices: give the time of each, and call a price 盘中 only if the market was open at that time and read the sheet yourself at the start of your run. Data released after your start time is not in the decision.
 3. **Rate the 收益风险比** for each window.
-4. **Challenge your rating with a separate agent (反方).** Once you have a draft rating for each window, start one separate subagent whose only job is to argue against it. Give it the draft ratings, the key reasons, and the numbers they rest on (with as-of times), and the inputs' file paths if it needs them. It does not write the page and does not see the other run's file. Ask it to argue in both directions (too optimistic and too cautious) and to name the figure or fact each objection rests on. Then you check each serious objection against the sources yourself and give it a verdict: 采用, 部分采用 or 不采用, with the reason and what it does to each rating. Do not adopt one just to look balanced, and do not reject one without evidence. Reflect what you adopt in 分析 and in the final ratings.
-5. **Write the page**, then check it against the list at the end.
+4. **Write the page**, then check it against the list at the end.
 
 ## Required reading
 
@@ -53,7 +53,7 @@ The reports are inputs, not conclusions. Say what each concluded and where you d
 
 ## The page
 
-Every figure has an as-of time, written short (for example 8:30 or 12/15 8:30). **No source names or links in sections 1–3**: they go in 来源 in the appendix. Only a doubtful source is named in the text, where the doubt matters. Both runs write the same four sections; the 反方挑战与裁决 goes in the appendix. Title the file `# Position Decision - Will - [D]` (Will run) or `# Position Decision - YouJu - [D]` (YouJu run). Sections, in this order:
+Every figure has an as-of time, written short (for example 8:30 or 12/15 8:30). **No source names or links in sections 1–3**: they go in 来源 in the appendix. Only a doubtful source is named in the text, where the doubt matters. Both runs write the same four sections. Title the file `# Position Decision - Will - [D]` (Will run) or `# Position Decision - YouJu - [D]` (YouJu run). Sections, in this order:
 
 1. **结论**: two lines, one per window:
    - **标普 500 风险与回报评级 - 短期（1 个月）**: 好 / 一般（偏好 或 偏差）/ 差, 把握 高 / 中 / 低.
@@ -75,7 +75,6 @@ Every figure has an as-of time, written short (for example 8:30 or 12/15 8:30). 
 3. **什么情况会改变看法**: the observable data, thresholds and dates that would move either rating up or down. Say which window each one moves. Include releases due after 9:30 today (for example 10:00 releases).
 4. **附录**
    - **读了什么**: each report's conclusion in one line, which are missing or old, and doubtful data sources.
-   - **反方挑战与裁决**: one short line per serious objection the 反方 agent raised: 观点, 裁决 (采用 / 部分采用 / 不采用), 理由, and the effect on the 短期 and 长期 ratings (none, or what changed). Then one line: the draft ratings against the final ratings, and whether the challenge changed anything. No long arguments here: the reasoning you adopted belongs in 分析.
    - **来源**: every link used in the page, as a compact list with a few words on what each one backs, not repeated per sentence. English-language links (Jin10 links from Will's FinancialMarketNews GitHub repo are also allowed).
 
 Readable on a phone: short sentences, plain words, no wide tables, no filler. If a required item is missing or a key source failed, put one warning line at the very top.
@@ -85,9 +84,9 @@ Readable on a phone: short sentences, plain words, no wide tables, no filler. If
 - [ ] Both ratings (短期 1 个月, 长期 6 个月) are exactly 好, 一般 or 差 (一般 with 偏好 or 偏差), each with a 把握, and there is no buy or sell instruction.
 - [ ] Reward and risk are both stated over the same window for each rating.
 - [ ] 分析 gives a forecast for the coming events, not only what has already happened.
+- [ ] No judgment rests on what happened after past episodes (historical base rates or analogies).
 - [ ] Every required item was read, or its absence is named with a date.
 - [ ] Every figure has an as-of time. Intraday prices are marked 盘中. Sections 1–3 have no source names or links.
 - [ ] No data released after your start time (9:30) was used.
 - [ ] Sections 1–4 are present, in order, and the file ends with `Status`.
-- [ ] The 反方 agent was run on the draft ratings, and the appendix lists each serious objection with 裁决, 理由 and its effect (or says the subagent could not be started).
 - [ ] The page does not mention the other run's report, and you did not read it.
