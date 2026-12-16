@@ -60,4 +60,71 @@ forward P/E 约 16.2 倍（FactSet 12/11 版 16.6，按 12/15 收盘换算，US 
 
 昨天我把“消费在变弱”列为第 7 条。今早 control group +0.7%，比预期高 0.3 个百分点；总额 0% 主要受汽油价格拖累。我把它从看空理由里拿掉：现在没有数据支持“消费收缩”。剩下的只是间接信号（信用卡股下跌、ADP 周度招聘少、MBA 30 年房贷利率 7.32%，Jin10 07:00），不够成一条理由。
 
-Status: incomplete - still writing
+## 未来风险事件
+
+时间均为 ET。概率是我截至 12/16 09:03 ET 的主观估计。短期窗口约到 2027/1/15（21 个交易日，扣掉 12/25 和 1/1），长期窗口约到 2027/6/16。**标 ⏱ 的在 12/16 09:30 之后，Position Decision 看不到结果。**
+
+- **12/16 09:00 Fed 理事 Bowman 讲话；09:15 11 月工业产出。** 伤市场的结果：Bowman 也说 1 月后还要继续加。概率约 **三成**。短期。（在 09:30 前，但本报告写作时还没有结果。）
+- ⏱ **12/16 09:45 S&P Global PMI 初值（12 月）；10:00 NAHB 房屋市场指数；10:30 EIA 原油库存；盘后 Lennar 财报。** 伤市场的结果：PMI 的价格分项再升，同时 Brent 收在 $86 以上。概率约 **三成**。短期。
+- ⏱ **12/16 FRED 发布 12/15 的 high yield 利差。** 伤市场的结果：≥ 3.90%。概率约 **四成**（12/15 银行、信用卡股继续跌，但长端收益率下降）。长期。
+- ⏱ **12/17 ECB、BoE 决议；08:30 初请、Philly Fed；Lutnick 参议院听证（芯片出口）。** 伤市场的结果：听证会宣布收紧对华芯片许可，或说 Trump–习近平的“芯片合作”不包括先进芯片。概率约 **两成**。短期。
+- ⏱ **12/17 盘后 Micron 财报和电话会。** 伤市场的结果：下季收入指引中值比共识低 5% 以上，或说客户推迟提货。概率约 **两成五**：卖方已大砍目标价、Jabil 今早说 AI 需求加速，门槛不高；但 Morgan Stanley 点名库存积压。短期，也会改变长期盈利预期。
+- ⏱ **12/18 BoJ 决议；季度期权期货到期；Nasdaq 100 等指数调仓；FactSet 新一版盈利数据。** 伤市场的结果：BoJ 偏鹰、美元兑日元一周内跌超 3%（约一成五）；或 FactSet CY2027 增长 ≤ 15.8%（约三成）。短期。
+- ⏱ **12/23 08:30 11 月核心 PCE（[BEA]）。** 伤市场的结果：环比 ≥ +0.3%。共识约 0.24%（Timiraos 经 Jin10）。概率约 **三成五**。短期和长期。
+- ⏱ **2027/1/8 12 月非农；1/10 中美关税休战到期；1/13 12 月 CPI（[BLS 一月日历]）。** 伤市场的结果：核心 CPI 环比 ≥ +0.3% 且非农为正（Fed 有理由 3 月再加，约 **两成五**）；休战没延长（约 **一成**，比昨天低，因为会面后中方说同意芯片合作）。短期窗口末尾。
+- ⏱ **1 月中旬起 Q4 财报季（大银行打头，具体日期没查到）；1 月底前后债务上限（BofA 估计）；1/26–27 FOMC。** 伤市场的结果：大银行上调信贷损失准备、或给出更低的 2027 年 net interest income；FOMC 加息并不排除 3 月再加。前者约 **三成**，后者约 **四成**。长期。
+- ⏱ **3/17、4/28、6/9 FOMC。** 伤市场的结果：到 6/9 累计再加 ≥ 50bp，同时 CY2027 盈利增长共识 < 12%。组合约 **两成**。长期。
+
+## 论点强度
+
+**短期：中（比昨天弱一点）。长期：低。**
+
+- **短期为什么还是“中”：** 信用仍在变差（利差每周创新高，银行连跌 12 天），Fed 有投票权的核心人物也说要继续加，核心通胀的几个前瞻指标（核心 PCE 预估、CFO 提价计划、Empire 售价）都往上。本周 Micron、BoJ、季度到期挤在一起，慢钱满仓。按区间中点粗算，1 个月加权回报约 **−0.8%**（0.53×−5.5% + 0.47×+4.5%，我方算术），偏空但不多。
+- **为什么比昨天弱：** 今早两件事对空头不利：control group +0.7%，消费没有变弱；Jabil 大幅上调指引，AI 需求在加速。另外 Goldman 把最后一次加息提前到 1 月，Trump–习近平会面的中方说法偏正面。我把短期收低概率从 56% 降到 53%，下跌区间从 −5%~−8% 收窄到 −4%~−7%（起点也从 6,984.58 换成 6,893.46，低 1.3%，一部分下跌已经发生）。
+- **长期为什么是“低”：** 6 个月的下跌情景要走好几步：Fed 继续加 → 信用断在某处 → 盈利下修 → 估值再压。每一步都有迹象，没有一步被硬数据证实：没有违约，CY2027 共识仍是 16.3%，盈利收益率比 10 年期高约 1.3 个百分点。加权回报约 **−0.1%**（0.46×−12% + 0.54×+10%），接近零，分歧在尾部。长期下跌区间从 −10%~−16% 改为 −9%~−15%，原因是起点更低，不是风险变小。
+- **上一份哪里错了：**
+  - 第 7 条“消费在变弱”：今早 control group +0.7%，数据不支持，已经拿掉。
+  - 上一份几处用了过去的事件来推今天（2018 年 12 月 Fed 加息、2024 年 8 月日元平仓、2022 年利差高点）。这违反“不拿历史套今天”的规则，今天全部去掉，只用当下的数据和定价。
+  - 上一份说 Nvidia 364 天账期“只来自 Jin10 转述”；Nvidia 10-Q 自己写明给过“90 天到一年”的付款期，收款天数从约 51 天升到约 64 天（US 日报摘录）。这一点比我昨天以为的更扎实。
+- **最弱的部分：** 第 5 条（油价、美元、全球收紧）是尾部风险，油价连日“袭击照发、价格照跌”；第 4 条（持仓）可以被空头回补反着用。第 2 条有个内部张力：它需要“经济够强让 Fed 继续加”，第 1 条又需要“信用先断”，两者要同时成立。
+- **没能核对的：** 今天盘前 S&P 500 期货点位（没查到）；12/15 的 high yield 利差（今天发布，本次 FRED 页面打不开，没查到）；Goldman 的加息预测、核心 PCE 预估、CFO 调查、Nvidia 治理报道、Trump–习近平会面内容、今早油价，都只来自 Jin10，没有找到英文原文；Nvidia 10-Q 的担保和付款条件来自 US 日报的摘录，我没有重开原文。
+
+## 什么会证明我错了
+
+上一份的十二项，逐项更新。门槛数值没有改；结束的项是因为事件已经发生。
+
+- **短期消费｜11 月零售总额环比 ≥ +0.3%。未触发，但实质上对我不利，结束。** 总额 0%（Jin10 08:30）；control group +0.7%，超预期 0.3 个百分点。我已据此拿掉消费那条。**替换为（新）短期通胀｜11 月核心 PCE 环比 ≤ +0.2%。** 未触发（待公布），共识约 0.24%。下次查 12/23 08:30。
+- **短期芯片｜Micron 下季收入指引中值 ≥ 共识。未触发。** 下次查 12/17 盘后电话会。
+- **短期芯片收入质量｜Nvidia 或大客户否认长账期，或 Nvidia 下次披露的收款天数不升。未触发，反向加强。** 10-Q 已承认“90 天到一年”的付款期，收款天数约 64 天，1 月约 51 天。下次查 Nvidia 下一份季报（约 2027 年 2 月下旬，日期没查到）。
+- **短期 Fed｜CME FedWatch 到 3 月累计加息 50bp 的概率 < 40%。未触发。** 12/15 17:10 ET 为 49.9%（Jin10），差约 10 个百分点；12/14 为 53.0%，在往门槛走。下次查 12/16 收盘后和 12/23 PCE 之后。
+- **短期持仓｜BofA 1 月基金经理调查现金 ≥ 4.5%。未触发。** 12 月 3.5%，差 1.0 个百分点。下次查 1 月中旬（日期没查到）。
+- **短期信用｜到 2027/1/15，high yield 利差连续五个交易日 < 3.6%。未触发。** 12/14 为 3.85%（[FRED]），要降 0.25 个百分点以上，连续 0/5 日。下次查 12/17（FRED 发布 12/16 值）。
+- **（新）短期信用，银行｜KRE 连续三天收涨、同时利差回到 3.7% 以下。未触发。** KRE 12/15 是连跌第 12 天；利差 3.85%（12/14）。下次查 12/18 收盘。
+- **半年盈利｜CY2027 盈利增长共识 ≥ 15%。已触发（仍成立）。** FactSet 12/11 为 16.3%，高出 1.3 个百分点，这是对我长期论点最直接的反证。下次查 12/18 FactSet 新版；2027/6/14 复核。
+- **半年盈利，策略师口径｜J.P. Morgan 或 Jefferies 在 2027/3/31 前把 2027 年增速上调回 ≥ 15%。未触发。** 现约 13%，差约 2 个百分点。下次查 1 月中旬财报季开始后。
+- **半年信用｜high yield 利差连续四周的周末读数 < 3.6%。未触发。** 12/11 周末读数 3.80%，连续 0/4 周。下次查 12/21（FRED 发布 12/18 值），跟踪到 2027/6/14。
+- **半年利率｜12/9 决议后到 2027/6/14 累计加息 ≤ 25bp。未触发，要到期末才能确认，但离触发更近了。** 截至 12/16 累计 0bp；Goldman 今早预计 1 月加 25bp 后结束（Jin10 23:02，12/15）。若 Goldman 对，这一项会在期末触发，我的长期论点的“Fed 一直加”这一腿就错了。下次查 2027/1/27 FOMC，之后 3/17。
+- **已结束（上一份）：** Oracle 全年收入指引、Oracle 资金安排两项，12/14 已触发，不再跟踪。
+
+## 来源
+
+[Sheet] · [Snapshot] · [BLS PPI] · [NY Fed] · [FRED] · [FRED DFII10] · [Lead-Lag] · [Tilt] · [Investing.com] · [NVDA 10-Q] · [ORCL 10-Q] · [FactSet] · [BEA] · [BLS 一月日历] · [Jin10 12/16] · [Jin10 12/15]；其余经 `Reports/2026-12-16/US Market Report.md`、`Drafts/2026-12-16/News Summary.md`、`Drafts/2026-12-16/News Summary - Morning.md` 引用。
+
+[Sheet]: https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit
+[Snapshot]: Data%20Snapshot.md
+[BLS PPI]: https://www.bls.gov/news.release/ppi.nr0.htm
+[NY Fed]: https://www.newyorkfed.org/newsevents/speeches/2026/wil261215
+[FRED]: https://fred.stlouisfed.org/series/BAMLH0A0HYM2
+[FRED DFII10]: https://fred.stlouisfed.org/series/DFII10
+[Lead-Lag]: https://www.leadlagreport.com/investment-grade-credit-sits-at-99-basis-points-ccc-spreads-just-reached-1-380/
+[Tilt]: https://tilt.now/news/story/2026-12-15-all-10-largest-us-banks-fall-into-bear-market-as-kbw-index-1fn8cirmy4hrsf9mxl3uqkjqh
+[Investing.com]: https://www.investing.com/news/stock-market-news/investor-sentiment-not-at-bear-levels-that-usually-end-a-selloff-bofa-5087165
+[NVDA 10-Q]: https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm
+[ORCL 10-Q]: https://www.sec.gov/Archives/edgar/data/0001341439/000119312526497485/orcl-20261130.htm
+[FactSet]: https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf
+[BEA]: https://www.bea.gov/news/schedule/
+[BLS 一月日历]: https://www.bls.gov/schedule/2027/01_sched_list.htm
+[Jin10 12/16]: https://github.com/WilliamLoveSoccer/FinancialMarketNews/blob/main/code/data/jin10/2026-12-16.md
+[Jin10 12/15]: https://github.com/WilliamLoveSoccer/FinancialMarketNews/blob/main/code/data/jin10/2026-12-15.md
+
+Status: complete
