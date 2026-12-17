@@ -2,7 +2,7 @@
 
 ## 核心论点
 
-**多头的理由是：过去 12 小时，压着指数的三块石头里有两块被搬动了。第一，中美贸易休战（1/10 到期）有了延期的官方说法：中国商务部今早称双方将落实吉隆坡经贸磋商联合安排的“进一步延期”；同时，带芯片出口管制条款的国防授权法案（NDAA）昨晚在众议院 205 比 216 被否决。第二，“经济在塌”的担心又被一项硬数据反驳：截至 12/12 当周初请失业金 18.1 万，预期 19.5 万。再加上 Jabil 证实的 AI 订单、约 16.4 倍的 forward P/E（股价除以未来 12 个月预期盈利）和 JPMorgan 估计的约 $1,400 亿季末股票再平衡买盘，收益风险比偏向多头，6 个月比 1 个月更明显。代价也要写清楚：10 年期收益率盘前升到约 4.95%，油价又涨约 2%–3%，Cleveland Fed 的 Hammack 说 2027 年还要加息几次，Micron 今晚财报前已有大行下调评级。** 起点是 S&P 500 12/16 收盘 **6,974.08**（[Sheet]，tradetime 12/16 16:36；12/17 约 09:05 ET 读表时仍是这个值，还没开盘，所以是收盘价）。盘前：S&P 500 期货 **+1.2%**、Nasdaq 期货 +2%（[Jin10 早报]，记录时间 04:40 ET，8:30 数据之后的期货点位没查到）；按 +1.2% 算，开盘附近约 7,058（我方算术，仅为参考，不是成交价）。我估计 **短期 1 个月**（从 12/16 收盘算）收高的概率约 **55%**，上涨时约 **+4%–7%**（约 7,250–7,460），下跌时约 **−4%–7%**（约 6,485–6,695）；按中点加权约 **+0.6%**。**长期 6 个月**收高的概率约 **64%**，上涨时约 **+10%–15%**，下跌时约 **−9%–13%**；按中点加权约 **+4.0%**（均为我方估计和算术）。注意：如果 Position Decision 的成交价接近盘前 +1.2% 的水平，1 个月的期望回报会被吃掉大半，短期的赢面就只剩一半左右；6 个月的判断受开盘跳空影响小得多。
+**多头的理由是：过去 12 小时，压着指数的三块石头里有两块被搬动了。第一，中美贸易休战（1/10 到期）有了延期的官方说法：中国商务部今早称双方将落实吉隆坡经贸磋商联合安排的“进一步延期”；同时，带芯片出口管制条款的国防授权法案（NDAA）昨晚在众议院 205 比 216 被否决。第二，“经济在塌”的担心又被一项硬数据反驳：截至 12/12 当周初请失业金 18.1 万，预期 19.5 万。再加上 Jabil 证实的 AI 订单、约 16.4 倍的 forward P/E（股价除以未来 12 个月预期盈利）和 JPMorgan 估计的约 $1,400 亿季末股票再平衡买盘，收益风险比偏向多头，6 个月比 1 个月更明显。代价也要写清楚：10 年期收益率盘前升到约 4.95%，油价又涨约 2%–3%，Cleveland Fed 的 Hammack 说 2027 年还要加息几次，Micron 今晚财报前已有大行下调评级。** 起点是 S&P 500 12/16 收盘 **6,974.08**（[Sheet]，tradetime 12/16 16:36；12/17 约 09:05 ET 读表时仍是这个值，还没开盘，所以是收盘价）。盘前：S&P 500 期货 **+1.2%**、Nasdaq-100 期货近 +2%（[Stocktwits]，截至 05:00 ET；[Jin10 早报] 04:40 同数）；Quartz 07:52 ET 发稿时写 S&P 500 期货 +1.3%（[Quartz]）。8:30 数据之后的期货点位没查到。按 +1.2% 算，开盘附近约 7,058（我方算术，仅为参考，不是成交价）。我估计 **短期 1 个月**（从 12/16 收盘算）收高的概率约 **55%**，上涨时约 **+4%–7%**（约 7,250–7,460），下跌时约 **−4%–7%**（约 6,485–6,695）；按中点加权约 **+0.6%**。**长期 6 个月**收高的概率约 **64%**，上涨时约 **+10%–15%**，下跌时约 **−9%–13%**；按中点加权约 **+4.0%**（均为我方估计和算术）。注意：如果 Position Decision 的成交价接近盘前 +1.2% 的水平，1 个月的期望回报会被吃掉大半，短期的赢面就只剩一半左右；6 个月的判断受开盘跳空影响小得多。
 
 ## 看多理由
 
@@ -52,7 +52,7 @@
 
 ### **7. 信用与资金｜分化而非全面抛售，银行止跌**（1 个月，偏弱）
 
-- **证据：** 美国 high yield OAS（高收益债比国债多付的利差）12/14 为 **3.85%**，今年最宽（[FRED]，经 [US 日报]）；之后的值本次待查。银行 ETF KRE、KBE 12/16 结束 12 连跌。AI 借款人 CDS 在分化：Oracle 一周窄 25bp 到约 376bp，CoreWeave 宽 123bp 到约 1,300bp（12/15，二手转述，[US 日报]）。Fitch 说 11 月美国私人信贷违约率降到 5.8%（[Jin10 晚报] 13:20）。
+- **证据：** 美国 high yield OAS（高收益债比国债多付的利差）12/14 为 **3.85%**，今年最宽（[FRED]，经 [US 日报]）；12/15、12/16 的值本次没查到（FRED 页面本次打不开）。银行 ETF KRE、KBE 12/16 结束 12 连跌。AI 借款人 CDS 在分化：Oracle 一周窄 25bp 到约 376bp，CoreWeave 宽 123bp 到约 1,300bp（12/15，二手转述，[US 日报]）。Fitch 说 11 月美国私人信贷违约率降到 5.8%（[Jin10 晚报] 13:20）。
 - **还没计入的：** 债市在挑人，没有一起抛，强借款人的融资成本在降。若利差回到 3.7% 以下、银行继续止跌，银行和周期股可给指数 1 个月约 **+1%**（我方估计）。
 - **弱点：** 方向仍对多头不利；这条是“风险比价格反映的小”，不是新利好。
 
@@ -64,4 +64,63 @@
 - **新增：** 中方商务部的休战延期说法；NDAA 被否；初请 18.1 万；Philly Fed 物价分项大降；JPMorgan 再平衡估计上调到 $1,400 亿。
 - **概率：** 短期从 53% 升到 55%，长期从 63% 升到 64%。上升来自休战延期和初请；没升更多，是因为 10 年期盘前接近 4.95%、油价续涨、Hammack 偏鹰，以及开盘跳空会吃掉一部分短期空间。
 
-Status: incomplete - still writing
+## 未来催化剂
+
+时间均为 ET，概率是我 12/17 约 09:15 的主观估计。**下列结果 Position Decision（9:30 开始）都看不到；只有 09:00 的 Lutnick 听证在 9:30 前开始，但我写稿时没有结果。**
+
+- **12/17 09:00 起 Lutnick 参议院银行委员会听证（9:30 前开始，结果未知）。** 有利结果：不否认对华多卖芯片的说法，不宣布新的出口限制；实体清单新增推迟一事没有变成立即收紧。约 **五成**。影响 1 个月，主要是半导体。
+- **12/17 10:00 11 月成屋签约销售（9:30 之后）。** 预期、前值金十文件未给出。房市数据本周都弱，我不期待帮忙；影响小。
+- **12/17 盘后 Micron 财报（9:30 之后）。** 公司指引收入 $61.5B（±$1.5B）、毛利率约 86.25%、EPS $38.15（±$1.00）；市场预期收入约 $62.0–62.3B、EPS $38.3–38.5（[US 日报]）。有利结果：下季收入指引中值高于本季预期，毛利率指引不低于 86.25%，没有客户推迟提货。约 **五成**（Wells Fargo 降级、现货价回落让我比上一份略谨慎，但 HBM 续约提价的报道又抵消一部分）。**1 个月和 6 个月都最重要的一项。**
+- **12/17 晚（日本时间周五）BoJ 决议（9:30 之后）。** 市场几乎确定加 25bp 到 1.5%（[Jin10 早报]）。有利结果：按预期加息、不暗示快速连续加息，日元不出现急升引发的平仓。约 **七成**。影响 1 个月。
+- **12/18 季度期权期货到期、指数调仓；FactSet 新版盈利数据（9:30 之后）。** 有利结果：FactSet CY2027 盈利增长不低于 15%（12/11 版 16.3%）。约 **六成**。主要影响 6 个月。到期后对冲盘松绑，有利 1 个月。
+- **12/18 前后至 12/26：季末再平衡买盘（JPMorgan 估计约 $1,400 亿，多数在下周末前完成）。** 有利结果：买盘按估计落地，而 10 年期不因卖债站上 5%。约 **五成五**。影响 1 个月。
+- **12/23 08:30 11 月核心 PCE（日期据 [US 日报]）。** 有利结果：环比 ≤ +0.24%；Philly Fed 物价分项回落对此方向有利。约 **五成**。影响 1 个月。
+- **2027/1/8 12 月非农；1/10 中美休战到期；1/13 12 月 CPI。** 有利结果：非农不弱、休战正式延长、核心 CPI 环比 ≤ +0.2%。休战延长单项约 **八成五**（上一份七成，因中方商务部今早的说法上调）；三项都成约 **三成**。影响两个窗口。
+- **2027 年 1 月中旬 Q4 财报季（大银行打头，具体日期没查到）。** 有利结果：银行不提 AI 贷款损失，信用卡坏账率没有跳升，大型云公司维持 2027 年 capex。约 **五成五**。影响 6 个月。
+- **2027/1/26–27 FOMC。** 有利结果：加息 25bp，同时声明不再暗示继续加息。约 **三成**（上一份三成五；Hammack 今早说 2027 年还要加几次，下调）。主要影响 6 个月。
+
+## 论点强度
+
+**短期：低。长期：中。** 和上一份一样。
+
+- **为什么短期仍是低：** 今天最硬的两条新证据（休战延期说法、初请 18.1 万）大概率在开盘跳空里被吃掉一部分：期货已涨约 1.2%–1.3%。剩下的 1 个月空间要靠 Micron 今晚交卷和季末买盘，而 Micron 是五五开。同时 10 年期逼近 4.95%、油价连涨两天、Fed 官员继续偏鹰，这些几乎确定在窗口里持续。赢面略高于一半，期望值只比零高一点。
+- **为什么长期是中：** forward P/E 约 16.4 倍，9/30 以来预期利润还上调了 5.1%；订单端（Jabil、Broadcom capex、Meta 容量）仍在上修；贸易休战大概率延长；加息周期大概率在 6 个月内结束。这些不需要奇迹，只需要盈利不大幅下修、信用不出事。
+- **最弱的部分：** 利率和信用。10 年期若站上 5%，第 3 条估值理由和第 5 条再平衡理由会一起变弱；high yield 利差离 4% 只差约 0.15 个百分点，而且我今天拿不到 12/14 之后的值。第二弱的是“谁付钱”：AI 融资正在从银行转向更贵、更不透明的外部资金（TeraWulf 近 11% 的收益率）。第三，休战延期只有中方说法。
+- **没能核实的：** 12/15、12/16 的 high yield 利差（FRED 打不开）；8:30 数据之后的期货点位；美方对休战延期的说法；Morgan Stanley HBM 提价 100% 的原始报告（只有韩媒经 Jin10）；JPMorgan $1,400 亿再平衡估计的英文原文（只有 Jin10）；Hammack 讲话原文；今早初请、Philly Fed、新屋开工只来自 Jin10，没有对到 DOL、Philly Fed、Census 原文。
+
+## 什么会证明我错了
+
+沿用上一份的门槛，数值都没改。上一份的“11 月零售总额环比 < −0.5%”已经结算（实际 0%，未触发），同一门槛顺延到 12 月数据。新增三项（休战、10 年期、初请），因为今天的论点新加了这三个依赖。
+
+- **短期芯片｜Micron 下调销售指引，或毛利率指引低于 86.25%。未触发。** 下次查 12/17 盘后。
+- **短期政策｜1/10 到期前美方没有确认延期，或 1/10 后关税恢复加码。未触发**（新增）。中方 12/17 已称延期，美方还没确认。下次查 1/10，期间每天看白宫和 USTR。
+- **短期利率｜10 年期连续 3 个交易日收在 5.0% 以上。未触发**（新增）。12/16 收 4.895%，今早盘前 4.945%（[Sheet] 07:46），差约 5.5bp。下次查 12/17 收盘。
+- **短期就业｜初请失业金连续两周 ≥ 23 万。未触发**（新增）。最新 18.1 万（12/12 当周，[Jin10 早报]），差约 4.9 万。下次查 12/19 当周数据（下周公布，因圣诞假期具体日期没查到）。
+- **短期通胀｜11 月核心 PCE 环比 ≥ +0.4%。未触发。** 多数预测约 +0.24%，差约 0.16 个百分点。下次查 12/23 08:30。
+- **短期通胀｜11 月 core PPI 环比 ≥ +0.4%。已触发**（12/15），之前已记录。下次 PPI 是 12 月数据，2027 年 1 月中旬（日期没查到）。
+- **短期消费｜12 月零售总额环比 < −0.5%。未触发。** 11 月为 0%。下次查 2027 年 1 月中旬（日期没查到）。
+- **短期信用｜截至 12/23，high yield 利差连续三个观察日 ≥ 4.2 个百分点。未触发。** 12/14 为 3.85，差 0.35，连续 0/3 日（之后的值没查到）。下次查 FRED 最新值。
+- **短期云需求｜Oracle 下调云收入增长指引。未触发。** 下次查 2027 年 3 月 Oracle 第三财季财报。
+- **短期融资｜Oracle 上调全年 capex 指引。未触发。** FY2027 $90–95B 没变。下次查 2027 年 3 月。
+- **半年盈利｜2027 年指数盈利增长共识 < 8%。未触发。** FactSet 12/11 为 16.3%，差 8.3 个百分点。下次查 12/18 新版。
+- **半年信用｜利差连续四周的周末读数 > 4.5 个百分点。未触发。** 12/14 为 3.85，差 0.65，连续 0/4 周。下次查 12/18 的值。
+
+## 来源
+
+[Sheet](https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit) · [Stocktwits](https://stocktwits.com/news-articles/markets/equity/wall-street-extends-tech-rally-as-all-three-index-futures-advance-mu-bb-rklb-wulf-stocks-in-focus/cNdcQNGRa22) · [Quartz](https://qz.com/nasdaq-futures-jump-second-day-tech-comeback-121726) · [SSBCrack](https://news.ssbcrack.com/us-stock-futures-rise-as-tech-rebounds-ahead-of-micron-earnings-and-lutnick-hearing/) · [Jabil 8-K](https://www.sec.gov/Archives/edgar/data/0000898293/000162828026079456/jbl-20261216ex991.htm) · [Micron PR](https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx) · [Broadcom 10-K](https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000094/avgo-20261101.htm) · [FactSet](https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf) · [Census](https://www.census.gov/retail/sales.html) · [Bowman 讲稿](https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm) · [FRED](https://fred.stlouisfed.org/series/bamlh0a0hym2) · [US 日报](../../Reports/2026-12-17/US%20Market%20Report.md) · [Jin10 早报](News%20Summary%20-%20Morning.md) · [Jin10 晚报](News%20Summary.md)
+
+[Sheet]: https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit
+[Stocktwits]: https://stocktwits.com/news-articles/markets/equity/wall-street-extends-tech-rally-as-all-three-index-futures-advance-mu-bb-rklb-wulf-stocks-in-focus/cNdcQNGRa22
+[Quartz]: https://qz.com/nasdaq-futures-jump-second-day-tech-comeback-121726
+[Jabil 8-K]: https://www.sec.gov/Archives/edgar/data/0000898293/000162828026079456/jbl-20261216ex991.htm
+[Micron PR]: https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx
+[Broadcom 10-K]: https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000094/avgo-20261101.htm
+[FactSet]: https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf
+[Census]: https://www.census.gov/retail/sales.html
+[Bowman 讲稿]: https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm
+[FRED]: https://fred.stlouisfed.org/series/bamlh0a0hym2
+[US 日报]: ../../Reports/2026-12-17/US%20Market%20Report.md
+[Jin10 早报]: News%20Summary%20-%20Morning.md
+[Jin10 晚报]: News%20Summary.md
+
+Status: complete
