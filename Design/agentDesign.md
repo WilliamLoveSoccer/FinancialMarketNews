@@ -37,7 +37,7 @@ Every step is one agent run with a fresh context and no dispatcher. The shared r
 | S7 | D, 9:02am | Bearish Research Analyst (空头研究员) | Opus (YouJu) | [Bearish](../Instructions/Bearish%20Research%20Analyst%20Report%20Instructions.md) | Same as S6, never the bullish report | `Drafts/[D]/Bearish Research Analyst Report.md` |
 | S8 | D, 9:30am | Position Decision - YouJu | Opus (YouJu) | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) | US final report, both analyst reports, morning news summary, current prices | `Reports/[D]/Position Decision - YouJu.md` |
 | S9 | D, 9:30am | Position Decision - Will | Opus (Will) | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) | Same as S8 | `Reports/[D]/Position Decision - Will.md` |
-| S10 | D, 10:00am | Claude Ledger | Opus (Will) | [Claude Ledger](../Instructions/Claude%20Ledger%20Instructions.md) | Ledger (Google Sheet), US final report, outlook, morning news summary, both analyst reports, Jin10 file for D, current prices, its own newest complete page | `Reports/[D]/Claude Ledger Decision.md`, a row in the ledger's `Log` tab |
+| S10 | D, 10:00am | Claude Ledger | Opus (Will) | [Claude Ledger](../Instructions/Claude%20Ledger%20Instructions.md) | Ledger (Google Sheet), US final report, outlook, morning news summary, both analyst reports, current prices, its own last 10 pages | `Reports/[D]/Claude Ledger Decision.md`, a row in the ledger's `Log` tab |
 
 Design notes that the instruction files do not cover:
 
