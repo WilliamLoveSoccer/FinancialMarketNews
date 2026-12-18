@@ -77,8 +77,7 @@ Sections, in this order:
 3. 投资逻辑（Investment Thesis）: your view of the S&P 500 and the evidence for it, with numbers.
 4. 决策过程（Decision Process）: what each report concluded and where you disagree; how you got from the evidence to the view; why this amount, and why not more or less. Every step shows the data (with as-of time) and what you concluded from it.
 5. 接下来的计划: what you expect to do with the remaining cash and bonds, and the observable data, levels and dates that would change that. This is your current thinking, not a commitment.
-6. 决策价格（打分用）: the S&P 500 price the decision was made at, with date and time.
-7. 来源: one compact line of English-language links (Jin10 links from Will's FinancialMarketNews GitHub repo are also allowed), and say which figures are own estimates.
+6. 来源: one compact line of English-language links (Jin10 links from Will's FinancialMarketNews GitHub repo are also allowed), and say which figures are own estimates.
 
 Keep it readable on a phone: short sentences, plain words, no wide tables, no filler. No technical analysis (no chart patterns, support lines or moving-average signals). Never guess a figure.
 
