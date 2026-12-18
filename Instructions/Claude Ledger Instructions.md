@@ -52,11 +52,12 @@ The ledger is the Google Sheet "Agent Account For Claude", the only record of th
 | `Log` | One row per buy: Date (yyyy-mm-dd), Bought with cash, Bought with bonds (numbers, 0 if none), a short Note. The only tab you write |
 | `Dashboard` | Balances, totals and an overspending check |
 | `Daily` | The same, day by day, with units, deposits, bond interest and each buy at its close |
-| `Prices`, `ChartData` | Feed the formulas and charts |
+| `Prices` | Feeds the formulas |
+| `Benchmark`, `ChartData` | Will's own comparison and its charts. Never read them, and do not mention or report what they show |
 
-The formulas add the opening holding, deposits, interest and closing prices themselves. A buy is priced once that day's close reaches the sheet. The sheet also shows a benchmark: ignore it and do not report it.
+The formulas add the opening holding, deposits, interest and closing prices themselves. A buy is priced once that day's close reaches the sheet.
 
-Before deciding, read `Log`, `Dashboard` and `Daily`. A buy not yet priced is still counted in Dashboard's Cash left and Bonds left: subtract it to get what you can really spend.
+Before deciding, read `Log`, `Dashboard` and `Daily`, and no other tab. A buy not yet priced is still counted in Dashboard's Cash left and Bonds left: subtract it to get what you can really spend.
 
 After deciding, add today's buy to `Log`. A 不动 day gets no row. A rerun replaces or removes today's row instead of adding one. Never change a row dated before D, and never edit another tab.
 
