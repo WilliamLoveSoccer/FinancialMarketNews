@@ -31,7 +31,6 @@ Context:
 - The rating depends on the market only.
 - S&P 500 only. Do not cover Canadian equity or gold. Do not discuss living cash.
 - No technical analysis (no chart patterns, moving averages, RSI, or support/resistance levels). Use any non-technical drivers you deem relevant from what you read.
-- **No history mapped onto today.** Do not use what happened after past episodes to judge what happens now: no base rates from old corrections or bear markets (for example "12 of 26 corrections since 1928 became bear markets"), no "last time this happened, the S&P 500 did Y", no analogy to a past year or crisis. Judge from today's conditions: what is driving prices, what is priced in and what lies ahead. This also applies when a report you read argues from history: do not carry that argument into the page.
 
 ## What to do
 
@@ -84,7 +83,6 @@ Readable on a phone: short sentences, plain words, no wide tables, no filler. If
 - [ ] Both ratings (短期 1 个月, 长期 6 个月) are exactly 好, 一般 or 差 (一般 with 偏好 or 偏差), each with a 把握, and there is no buy or sell instruction.
 - [ ] Reward and risk are both stated over the same window for each rating.
 - [ ] 分析 gives a forecast for the coming events, not only what has already happened.
-- [ ] No judgment rests on what happened after past episodes (historical base rates or analogies).
 - [ ] Every required item was read, or its absence is named with a date.
 - [ ] Every figure has an as-of time. Intraday prices are marked 盘中. Sections 1–3 have no source names or links.
 - [ ] No data released after your start time (9:30) was used.

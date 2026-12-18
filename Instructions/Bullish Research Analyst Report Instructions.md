@@ -15,7 +15,6 @@ The Position Decision rates two windows counted from D: **短期** (the next 1 �
 - **No rating and no instruction.** Do not give 好 / 一般 / 差 and do not say buy or sell. Only the Position Decision does that. You give the case and how strong you think it is.
 - **S&P 500 only.** No Canadian equity, no gold, no living cash. No technical analysis (no chart patterns, moving averages, RSI, or support/resistance levels).
 - **Look ahead.** Reward and risk lie in what comes next, not in what has already happened. Say what is already priced in and what is not.
-- **No history mapped onto today.** Do not use what happened after past episodes to judge what happens now: no base rates from old corrections or bear markets (for example "12 of 26 corrections since 1928 became bear markets"), no "last time this happened, the S&P 500 did Y", no analogy to a past year or crisis. Judge from today's conditions: what is driving prices, what is priced in and what lies ahead.
 
 ## Inputs
 

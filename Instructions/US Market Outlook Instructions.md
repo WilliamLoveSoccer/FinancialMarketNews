@@ -32,7 +32,6 @@ For each window give the odds that the S&P 500 closes it higher (涨) or lower (
 - Each row of the overview table has one short note: the main reason.
 - Under the table, give the last close the odds are measured from, and what after-hours trading or futures show if you have it.
 - Start from 50/50 and move away only for reasons you can name. Most days are close to even; say so rather than invent an edge.
-- **No history mapped onto today.** Do not use what happened after past episodes to judge what happens now: no base rates from old corrections or bear markets (for example "12 of 26 corrections since 1928 became bear markets"), no "last time this happened, the S&P 500 did Y", no analogy to a past year or crisis. Judge from today's conditions: what is driving prices, what is priced in and what lies ahead.
 
 ### What each window needs
 
