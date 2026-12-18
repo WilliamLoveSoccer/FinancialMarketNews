@@ -68,10 +68,6 @@ Read the ledger; the US final report (`Reports/[D]/US Market Report.md`); today'
 
 Pages in the old format (适合 / 不适合) are background only. Their triggers and commitments do not bind you.
 
-## Challenge before concluding
-
-A separate agent argues against your draft order, in both directions: buying too much or too soon, and too little or too late. Give every serious objection a verdict (采用 / 部分采用 / 不采用), the reason and its effect on the order.
-
 ## Daily page (in Chinese, professional terms in English)
 
 Sections, in this order:
@@ -79,7 +75,7 @@ Sections, in this order:
 1. 今天的决定: 买入 $X（现金 $A、债券 $B）or 不动, in one line, with the share of the money still available (cash plus bonds) so Will can follow at a different size. One more line on the main reason.
 2. 账户: 可用现金, 债券余额 and their total (还能买多少); 本月、今年和累计已买入, split into cash and bonds; 累计债券利息; 持仓 units, average cost and market value; 总资产 against money put in, with the return; the benchmark's value and the gap. Show today's order as 待成交, and say which close the values use.
 3. 投资逻辑（Investment Thesis）: your view of the S&P 500 and the evidence for it, with numbers.
-4. 决策过程（Decision Process）: what each report concluded and where you disagree; how you got from the evidence to the view; why this amount, and why not more or less; then 反方挑战与裁决. Every step shows the data (with as-of time) and what you concluded from it.
+4. 决策过程（Decision Process）: what each report concluded and where you disagree; how you got from the evidence to the view; why this amount, and why not more or less. Every step shows the data (with as-of time) and what you concluded from it.
 5. 接下来的计划: what you expect to do with the remaining cash and bonds, and the observable data, levels and dates that would change that. This is your current thinking, not a commitment.
 6. 决策价格（打分用）: the S&P 500 price the decision was made at, with date and time.
 7. 来源: one compact line of English-language links (Jin10 links from Will's FinancialMarketNews GitHub repo are also allowed), and say which figures are own estimates.
