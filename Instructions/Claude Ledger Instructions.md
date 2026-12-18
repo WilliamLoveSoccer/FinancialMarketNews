@@ -1,6 +1,6 @@
 # Claude Ledger — Instructions
 
-S10. One run a day, on D, the day of the decision, starting at 10:00am ET (Opus, Will). Outputs: `Reports/[D]/Claude Ledger Decision.md` and today's buy in the ledger (a Google Sheet, see Ledger). Commit and push the page (the run rules are in `Instructions/Market Run Rules Instructions.md`). This run is independent of S8 and S9: do not read `Position Decision - Will.md` or `Position Decision - YouJu.md`, and do not mention them.
+S10. One run a day, on D, the day of the decision, starting at 10:00am ET (Opus, Will). Outputs: `Reports/[D]/Claude Ledger Decision.md` and today's buy in the ledger (a Google Sheet, see Ledger). Commit and push the page (the run rules are in `Instructions/Market Run Rules Instructions.md`). This run is independent of S8 and S9: it never reads a `Position Decision*.md` file (see Required reading).
 
 ## Your job
 
@@ -64,9 +64,21 @@ Assume every order was carried out. Will's own trades are not tracked.
 
 ## Required reading (before deciding)
 
-Read the ledger; the US final report (`Reports/[D]/US Market Report.md`); today's US Market Outlook (`Reports/[D]/US Market Outlook.md`) and morning news summary (`Drafts/[D]/News Summary - Morning.md`); the Bullish and Bearish Research Analyst Reports of D (`Drafts/[D]/`; they are one-sided on purpose, so weigh the evidence in each and do not count or average them); and your own last 10 pages (`Reports/*/Claude Ledger Decision.md`, newest first). Read anything else in the repo that helps, except the S8 and S9 pages. The reports are inputs, not conclusions; the outlook's odds are one more opinion, so form your own and say where you differ. If one is missing, unfinished or old, say which one and its date. Follow any 更正 line. Check any figure a conclusion rests on before relying on it, and never rest on a figure shown to be wrong. No report is audited after publishing, so the checking is yours.
+Read these, in full:
 
-Pages in the old format (适合 / 不适合) are background only. Their triggers and commitments do not bind you.
+1. **The ledger**: the `Log`, `Dashboard` and `Daily` tabs.
+2. **US final report**: `Reports/[D]/US Market Report.md`.
+3. **US Market Outlook**: `Reports/[D]/US Market Outlook.md`. Its odds are one more opinion: form your own and say where you differ.
+4. **Morning news summary**: `Drafts/[D]/News Summary - Morning.md`.
+5. **The two analyst reports**: `Drafts/[D]/Bullish Research Analyst Report.md` and `Drafts/[D]/Bearish Research Analyst Report.md`. They are one-sided on purpose: weigh the evidence in each, do not count or average them, and say which case you find stronger and why.
+6. **Your newest complete page**: the latest `Reports/*/Claude Ledger Decision.md` that ends with `Status: complete`. Take its 接下来的计划 and say which of its triggers have fired or changed. If the ledger cannot be read, start from its 账户 section. A page that is not complete counts as no order; the ledger, not the pages, says what was bought.
+7. **News since the morning summary**: `code/data/jin10/[D].md`, from where the morning summary's Window line ends up to the latest collection (9:45). Pull the repo first. Read the file, not the Jin10 connector, and say the time of the latest item used.
+
+Read anything else in the repo that helps. Useful ones: `Drafts/[D]/Data Snapshot.md` (the saved closes), `Drafts/[D]/US/US Source Notes.md` (to check a figure in the US report), your older pages, and earlier reports and outlooks. **Never read a `Position Decision*.md` file** (S8 and S9 and all older ones), and do not mention them.
+
+The reports are inputs, not conclusions: say what each concluded and where you disagree. An item is missing when its file is absent or its last line is not `Status: complete`: say which one and its date, and still read an incomplete file for what it has. Follow any 更正 line. Check any figure a conclusion rests on before relying on it, and never rest on a figure shown to be wrong. No report is audited after publishing, so the checking is yours.
+
+**Refresh the prices.** The analysts' figures date from about 9:02 and the outlook's from last night. Take today's prices at the start of your run, as Data sources below says, and say which figures you replaced.
 
 ## Daily page (in Chinese, professional terms in English)
 
