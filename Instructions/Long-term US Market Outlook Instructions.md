@@ -4,9 +4,9 @@ One run a day follows this page (S8), on D, the day of the outlook. The run rule
 
 | Step | Model | Starts | Writes |
 | --- | --- | --- | --- |
-| S8 | Opus (Will) | 9:30am ET | `Reports/[D]/Long-term US Market Outlook - Will.md` |
+| S8 | Opus (YouJu) | 9:30am ET | `Reports/[D]/Long-term US Market Outlook - YouJu.md` |
 
-Do not read any other `Long-term US Market Outlook*.md` file for the same D (for example the old `- YouJu` file), so the run judges the day fresh.
+Do not read any other `Long-term US Market Outlook*.md` file for the same D (for example the older `- Will` file), so the run judges the day fresh.
 
 - **Output**: in Chinese with professional terms in English.
 - **The run writes only its own file.** Past outlook files are never rewritten.
@@ -51,7 +51,7 @@ The reports are inputs, not conclusions. Say what each concluded and where you d
 
 ## The page
 
-Every figure has an as-of time, written short (for example 8:30 or 12/15 8:30). **No source names or links in sections 1–3**: they go in 来源 in the appendix. Only a doubtful source is named in the text, where the doubt matters. Title the file `# Long-term US Market Outlook - Will - [D]`. Sections, in this order:
+Every figure has an as-of time, written short (for example 8:30 or 12/15 8:30). **No source names or links in sections 1–3**: they go in 来源 in the appendix. Only a doubtful source is named in the text, where the doubt matters. Title the file `# Long-term US Market Outlook - YouJu - [D]`. Sections, in this order:
 
 1. **结论**: two lines, one per window:
    - **标普 500 风险与回报评级 - 短期（1 个月）**: 好 / 一般（偏好 或 偏差）/ 差, 把握 高 / 中 / 低.

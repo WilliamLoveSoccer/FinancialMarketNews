@@ -12,7 +12,7 @@ There is no draft or audit step any more (removed 2026-12-13): S3 writes the fin
 | S4 US Market Outlook | Opus (Will) | `Instructions/US Market Outlook Instructions.md` | `Reports/[D]/US Market Outlook.md` | 6:50pm |
 | S6 Bullish Research Analyst Report | Opus (YouJu) | `Instructions/Bullish Research Analyst Report Instructions.md` | `Drafts/[D]/Bullish Research Analyst Report.md` | 9:02am |
 | S7 Bearish Research Analyst Report | Opus (YouJu) | `Instructions/Bearish Research Analyst Report Instructions.md` | `Drafts/[D]/Bearish Research Analyst Report.md` | 9:02am |
-| S8 Long-term US Market Outlook | Opus (Will) | `Instructions/Long-term US Market Outlook Instructions.md` | `Reports/[D]/Long-term US Market Outlook - Will.md` | 9:30am |
+| S8 Long-term US Market Outlook | Opus (YouJu) | `Instructions/Long-term US Market Outlook Instructions.md` | `Reports/[D]/Long-term US Market Outlook - YouJu.md` | 9:30am |
 | S9 Daily Buy Decision - YouJu | Opus (YouJu) | `Instructions/Daily Buy Decision Instructions.md` (YouJu run) | `Reports/[D]/Daily Buy Decision - YouJu.md` | 9:30am |
 | S10 Daily Buy Decision - Will | Opus (Will) | `Instructions/Daily Buy Decision Instructions.md` (Will run) | `Reports/[D]/Daily Buy Decision - Will.md` | 9:30am |
 
