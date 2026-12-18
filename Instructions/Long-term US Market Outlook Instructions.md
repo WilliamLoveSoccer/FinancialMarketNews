@@ -1,16 +1,15 @@
-# Position Decision — Instructions
+# Long-term US Market Outlook — Instructions
 
-Two runs a day follow this page, on D, the day of the decision. The run rules (commit) are in `Instructions/Market Run Rules Instructions.md`.
+One run a day follows this page (S8), on D, the day of the outlook. The run rules (commit) are in `Instructions/Market Run Rules Instructions.md`.
 
-| Run | Step | Model | Starts | Writes |
-| --- | --- | --- | --- | --- |
-| **YouJu** | S8 | Opus (YouJu) | 9:30am ET | `Reports/[D]/Position Decision - YouJu.md` |
-| **Will** | S9 | Opus (Will) | 9:30am ET | `Reports/[D]/Position Decision - Will.md` |
+| Step | Model | Starts | Writes |
+| --- | --- | --- | --- |
+| S8 | Opus (Will) | 9:30am ET | `Reports/[D]/Long-term US Market Outlook - Will.md` |
 
-The two runs are independent on purpose, so Will can read two separate views. They start together, use the same inputs and this same page, and **never read each other's file**, nor any earlier Position Decision file for the same D. Which run you are is in your prompt.
+Do not read any other `Long-term US Market Outlook*.md` file for the same D (for example the old `- YouJu` file), so the run judges the day fresh.
 
 - **Output**: in Chinese with professional terms in English.
-- **Each run writes only its own file.** Past decision files are never rewritten. Do not mention the other run or guess what it will say.
+- **The run writes only its own file.** Past outlook files are never rewritten.
 - **Last line of the file**: `Status: complete` or `Status: incomplete - <reason>`.
 
 ## The decision
@@ -52,7 +51,7 @@ The reports are inputs, not conclusions. Say what each concluded and where you d
 
 ## The page
 
-Every figure has an as-of time, written short (for example 8:30 or 12/15 8:30). **No source names or links in sections 1–3**: they go in 来源 in the appendix. Only a doubtful source is named in the text, where the doubt matters. Both runs write the same four sections. Title the file `# Position Decision - Will - [D]` (Will run) or `# Position Decision - YouJu - [D]` (YouJu run). Sections, in this order:
+Every figure has an as-of time, written short (for example 8:30 or 12/15 8:30). **No source names or links in sections 1–3**: they go in 来源 in the appendix. Only a doubtful source is named in the text, where the doubt matters. Title the file `# Long-term US Market Outlook - Will - [D]`. Sections, in this order:
 
 1. **结论**: two lines, one per window:
    - **标普 500 风险与回报评级 - 短期（1 个月）**: 好 / 一般（偏好 或 偏差）/ 差, 把握 高 / 中 / 低.
@@ -87,4 +86,3 @@ Readable on a phone: short sentences, plain words, no wide tables, no filler. If
 - [ ] Every figure has an as-of time. Intraday prices are marked 盘中. Sections 1–3 have no source names or links.
 - [ ] No data released after your start time (9:30) was used.
 - [ ] Sections 1–4 are present, in order, and the file ends with `Status`.
-- [ ] The page does not mention the other run's report, and you did not read it.

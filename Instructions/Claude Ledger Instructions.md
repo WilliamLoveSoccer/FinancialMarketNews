@@ -1,6 +1,6 @@
 # Claude Ledger — Instructions
 
-S10. One run a day, on D, the day of the decision, starting at 9:30am ET (Opus, Will). Outputs: `Reports/[D]/Claude Ledger Decision.md` and today's buy in the ledger (a Google Sheet, see Ledger). Commit and push the page (the run rules are in `Instructions/Market Run Rules Instructions.md`). This run is independent of S8 and S9: it never reads a `Position Decision*.md` file (see Required reading).
+S9. One run a day, on D, the day of the decision, starting at 9:30am ET (Opus, Will). Outputs: `Reports/[D]/Claude Ledger Decision.md` and today's buy in the ledger (a Google Sheet, see Ledger). Commit and push the page (the run rules are in `Instructions/Market Run Rules Instructions.md`). This run is independent of S8: it never reads a `Long-term US Market Outlook*.md` file (see Required reading).
 
 ## Your job
 
@@ -75,7 +75,7 @@ Assume every order was carried out. Will's own trades are not tracked.
 
 ## Required reading (before deciding)
 
-Read these, in full. They are the inputs S8 and S9 read, plus the ledger and your own last page:
+Read these, in full. They are the inputs S8 reads, plus the ledger and your own last page:
 
 1. **The ledger**: the `Log`, `Dashboard` and `Daily` tabs.
 2. **US final report**: `Reports/[D]/US Market Report.md`.

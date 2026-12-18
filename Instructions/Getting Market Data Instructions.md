@@ -12,7 +12,7 @@ Who reads what:
 
 ## Data snapshot step
 
-An agent runs this at 5:00pm ET every day, the evening before D (the date of the Position Decision the snapshot is for): read the Google Sheet and save what it shows. No news and no analysis. For this step the sheet is the only source: never use another source, and never look up a missing or doubtful value elsewhere.
+An agent runs this at 5:00pm ET every day, the evening before D (the date of the Long-term US Market Outlook the snapshot is for): read the Google Sheet and save what it shows. No news and no analysis. For this step the sheet is the only source: never use another source, and never look up a missing or doubtful value elsewhere.
 
 Output: `Drafts/[D]/Data Snapshot.md`
 
@@ -56,7 +56,7 @@ Status: complete
 
 For every step except the data snapshot.
 
-- D is the date of the Position Decision. Use the data as of the last close before D, and for the later steps (the research analysts and the decision steps) the latest data, labelled with its time. If something cannot be found, say so; never guess. Write 没查到; the last dated value may be shown, labelled with its date.
+- D is the date of the Long-term US Market Outlook. Use the data as of the last close before D, and for the later steps (the research analysts and the Long-term US Market Outlook step) the latest data, labelled with its time. If something cannot be found, say so; never guess. Write 没查到; the last dated value may be shown, labelled with its date.
 - Label every figure with the date of the data itself, not the date you fetched it.
 - **Sheet-tracked figures** come from the saved snapshot `Drafts/[D]/Data Snapshot.md`, not from reading the sheet again. Past closes also come from earlier snapshots. The research analysts and the decision steps read the sheet themselves.
 - **Macro figures and releases** are found by searching, under Macro data rules.
@@ -87,7 +87,7 @@ The sheet is "Daily Market Tracker For Claude" (Sheet1; columns: name, ticker, p
 | ORCL | NYSE:ORCL |  |
 | NVDA | NASDAQ:NVDA |  |
 | dxy | NYICDX | Formula supplied by Will. Do not open a quote page directly for the close: it can return an old cached value (12/4: Yahoo showed the 10/9 level, and the Investing.com history stopped at 10/26) |
-| Gold (GLD ETF, USD/share) | NYSEARCA:GLD | An ETF share price, not spot $/oz. Always label which you use. Score a decision on the instrument it was priced on (the 2026-12-04 Position Decision was priced on spot and is scored on spot) |
+| Gold (GLD ETF, USD/share) | NYSEARCA:GLD | An ETF share price, not spot $/oz. Always label which you use. Score a decision on the instrument it was priced on (the 2026-12-04 Long-term US Market Outlook, then called the Position Decision, was priced on spot and is scored on spot) |
 
 Changing this table needs Will's approval, and the snapshot step's row check follows it.
 

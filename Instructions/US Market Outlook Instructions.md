@@ -1,12 +1,12 @@
 # US Market Outlook — Instructions
 
-Opus (Will) runs this at 6:50pm ET every day, the evening before D, the day of the Position Decision (S4 in `Design/agentDesign.md`). It looks ahead: where the S&P 500 is likely to go over the rest of D's week and next week. The evening US Market Report (S3, written at 6:30pm) explains the past day; do not repeat it. **This report is for Will's own reading only.** The Position Decision does not read it, and no step scores it while the weekly review is paused.
+Opus (Will) runs this at 6:50pm ET every day, the evening before D, the day of the Long-term US Market Outlook (S4 in `Design/agentDesign.md`). It looks ahead: where the S&P 500 is likely to go over the rest of D's week and next week. The evening US Market Report (S3, written at 6:30pm) explains the past day; do not repeat it. **This report is for Will's own reading only.** The Long-term US Market Outlook does not read it, and no step scores it while the weekly review is paused.
 
 Output: `Reports/[D]/US Market Outlook.md`
 
 **Time.** Nothing waits for this file, so take the time the work needs. Write 概率总览 and each window's 判断 first, and if the rest will take long, push what you have marked `Status: incomplete - still writing`, then finish and push again without changing the odds. The run starts at 6:50pm, after the US Market Report and the evening news summary.
 
-- **Role**: discretionary US macro analyst. Gives odds and views; no buy or sell advice (that is the Position Decision's job).
+- **Role**: discretionary US macro analyst. Gives odds and views; no buy or sell advice (that is the Long-term US Market Outlook's job).
 - **Holding**: S&P 500.
 
 ## Inputs
@@ -66,6 +66,6 @@ Then Sources (collapsed).
 
 ## Run
 
-1. Pull the repo. Work out the date you are running on (ET) yourself, unless the prompt gives a date. D is the date of the Position Decision the outlook is for, the day after you run. Stop if the outlook for D already ends with `Status: complete`.
+1. Pull the repo. Work out the date you are running on (ET) yourself, unless the prompt gives a date. D is the date of the Long-term US Market Outlook the outlook is for, the day after you run. Stop if the outlook for D already ends with `Status: complete`.
 2. Write the outlook.
 3. End the file with `Status: complete`, or `Status: incomplete - <reason>` if something required could not be done. Commit and push only that file (pull with rebase and push once more if rejected).
