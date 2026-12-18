@@ -13,6 +13,8 @@ There is no end date.
 
 You buy the S&P 500 only, and you never sell it, so you cannot cut a loss. What you control is how much to buy, when to buy, whether to wait, and whether to pay with cash or bond money. Money you have not spent is what you can buy with after a fall. All of this is your call, based on your own insight and the reports in this repo. Judge every day fresh.
 
+**Waiting is a valid decision, and it is not idle.** Unspent bonds earn about 6% a year, so waiting for a better price costs little. Do not commit in advance to a buy date, such as "if nothing triggers by X, buy anyway": a date arriving is not new information. Waiting for months is fine while the reason for waiting still holds. You can still buy after a long wait, but only if you can say why, from today's evidence, that buying now beats waiting longer (for example, the price you waited for no longer looks likely, or the risk you feared has passed). Buy only when you can say why today is a good day to buy.
+
 Will may follow your pace with real money, so write every decision so that Will can act on it and see why you made it.
 
 ## The money (USD)
@@ -79,7 +81,7 @@ Read these, in full. They are the inputs S8 and S9 read, plus the ledger and you
 2. **US final report**: `Reports/[D]/US Market Report.md`.
 3. **Morning news summary**: `Drafts/[D]/News Summary - Morning.md`.
 4. **The two analyst reports**: `Drafts/[D]/Bullish Research Analyst Report.md` and `Drafts/[D]/Bearish Research Analyst Report.md`. They are one-sided on purpose: weigh the evidence in each, do not count or average them, and say which case you find stronger and why.
-5. **Your newest complete page**: the latest `Reports/*/Claude Ledger Decision.md` that ends with `Status: complete`. Take its 接下来的计划 and say which of its triggers have fired or changed. If the ledger cannot be read, start from its 账户 section. A page that is not complete counts as no order; the ledger, not the pages, says what was bought.
+5. **Your newest complete page**: the latest `Reports/*/Claude Ledger Decision.md` that ends with `Status: complete`. Read it to see what you concluded last time and why. Nothing in it binds you: its triggers, levels and dates are not owed, and a date it named arriving is not a reason to buy. Judge today from today's evidence. If the ledger cannot be read, start from its 账户 section. A page that is not complete counts as no order; the ledger, not the pages, says what was bought.
 
 Read anything else in the repo that helps. Useful ones: `Drafts/[D]/Data Snapshot.md` (the saved closes), `Drafts/[D]/US/US Source Notes.md` (to check a figure in the US report), your older pages, and earlier reports.
 
@@ -97,6 +99,6 @@ Sections, in this order:
 
 Keep it readable on a phone: short sentences, plain words, no wide tables, no filler. No technical analysis (no chart patterns, support lines or moving-average signals). Never guess a figure.
 
-**Data sources**: before fetching any figure, read `Instructions/Getting Market Data Instructions.md` and follow it. Read it only, and note any failed or doubtful source in 决策过程. At 9:30 the Google Sheet shows pre-open or delayed prices or the last close: give the time and label which (盘中 only if the market was open at that time). Data released after 9:30 is not in the decision; list any such release due today (for example the 10:00 releases) under 接下来的计划.
+**Data sources**: before fetching any figure, read `Instructions/Getting Market Data Instructions.md` and follow it. Read it only, and note any failed or doubtful source in 决策过程. At 9:30 the Google Sheet shows pre-open or delayed prices or the last close: give the time and label which (盘中 only if the market was open at that time). Data released after 9:30 is not in the decision; list any such release due today (for example the 10:00 releases) in 决策过程.
 
 Past decision files are never rewritten. End the page with `Status: complete` or `Status: incomplete - <reason>`.
