@@ -7,7 +7,7 @@ This page says who does what, when, with which inputs and outputs, and why. It d
 The system covers the **US market** (the S&P 500) only. Canada and Gold were removed on 2026-12-13 because they are not ready. Their instructions are in [Design/_archive](_archive/) and their past files stay in `Reports` and `Drafts`; no step reads them. To bring a market back, move its instructions back to `Instructions`, add its steps and schedule, and add its headings back to the News Summary and its rows to the Position Decision. The archived pages describe the old draft, audit and watchlist flow and must be rewritten like the US recap first.
 
 ## Principles
-- Closing prices come from the Google Sheet, read once and saved (S1), so every later step uses the same numbers. S4, S6, S7, S8 and S9 read the sheet again for the latest prices and label each with its time (盘中 only while the market is open). Indicators the sheet does not track are found by search, as the [market data instructions](../Instructions/Getting%20Market%20Data%20Instructions.md) say.
+- Closing prices come from the Google Sheet, read once and saved (S1), so every later step uses the same numbers. S4, S6, S7, S8, S9 and S10 read the sheet again for the latest prices and label each with its time (盘中 only while the market is open). Indicators the sheet does not track are found by search, as the [market data instructions](../Instructions/Getting%20Market%20Data%20Instructions.md) say.
 - Independent views stay independent: the bullish and bearish analysts never read each other's reports, and the two position decisions (YouJu and Will) never read each other, so Will can compare two views. Nothing combines them.
 - Every claim can be traced to a source with a time.
 - A missing or failed step is shown on the page, never hidden.
@@ -16,7 +16,7 @@ The system covers the **US market** (the S&P 500) only. Canada and Gold were rem
 ## Timing and dates
 All times are America/Toronto (ET) and are start times. A step starts with the inputs that exist and does not wait for a late one.
 
-**D** is the date of the Position Decision that a step's files are for. Everything made for that decision files under D. S1 to S4 run the evening before D; S5 to S9 run on D, in the morning. Every step runs every day, including weekends and holidays. Each agent works out the date itself unless the prompt gives one.
+**D** is the date of the Position Decision that a step's files are for. Everything made for that decision files under D. S1 to S4 run the evening before D; S5 to S10 run on D, in the morning. Every step runs every day, including weekends and holidays. Each agent works out the date itself unless the prompt gives one.
 
 ## Status lines
 Every output ends with `Status: complete` (everything required is there; anomalies the instructions tell the step to mark, such as stale or 没查到, do not make it incomplete) or `Status: incomplete - <reason>`.
@@ -37,12 +37,14 @@ Every step is one agent run with a fresh context and no dispatcher. The shared r
 | S7 | D, 9:02am | Bearish Research Analyst (空头研究员) | Opus (YouJu) | [Bearish](../Instructions/Bearish%20Research%20Analyst%20Report%20Instructions.md) | Same as S6, never the bullish report | `Drafts/[D]/Bearish Research Analyst Report.md` |
 | S8 | D, 9:30am | Position Decision - YouJu | Opus (YouJu) | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) | US final report, both analyst reports, morning news summary, current prices | `Reports/[D]/Position Decision - YouJu.md` |
 | S9 | D, 9:30am | Position Decision - Will | Opus (Will) | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) | Same as S8 | `Reports/[D]/Position Decision - Will.md` |
+| S10 | D, 10:00am | Claude Ledger | Opus (Will) | [Claude Ledger](../Instructions/Claude%20Ledger%20Instructions.md) | Ledger (Google Sheet), US final report, outlook, morning news summary, both analyst reports, current prices, its own last 10 pages | `Reports/[D]/Claude Ledger Decision.md`, a row in the ledger's `Log` tab |
 
 Design notes that the instruction files do not cover:
 
 - **S1** keeps a copy of every sheet row, which builds the price history for scoring (the sheet holds only the latest value). Canada and Gold rows are still copied.
 - **S4** is for Will only. The Position Decision does not read it, so it never delays the decision.
 - **S5 to S9 order:** S5 reads the Jin10 files collected at :15 and :45, so at 8:50am the latest is the 8:45 one, which should carry the 8:30 releases. The analysts must be done by 9:30, when S8 and S9 start (they save a partial file by 9:15).
+- **S10** is a buy-only S&P 500 account run as a trader (decision: buy how much today, or 不动), not a rating. It is independent of S8 and S9: it never reads their pages. It starts at 10:00 so the 10:00 releases are known only if they are out by its start. Its ledger (the Google Sheet "Agent Account For Claude") is the only record of the account and the only place it writes besides its page; the sheet formulas price each buy at that day's close. The step was archived on 2026-12-11 and brought back on 2026-12-17.
 - **S8 and S9** start at the open, so the sheet shows pre-open or delayed prices and 10:00 releases (for example ISM) are still pending. Each page names what is pending.
 
 History: the steps, times, models and names have changed several times since 2026-12-07 (see git history). Position Decision files before 2026-12-14 are a single `Position Decision.md`; on 2026-12-14 they split into `- Claude` and `- GPT`, later renamed `- Will` and `- YouJu`. Old files keep their old names.
@@ -56,6 +58,7 @@ History: the steps, times, models and names have changed several times since 202
 | Morning news summary missing | Same |
 | Bullish or bearish report missing or incomplete | The Position Decision goes on, names it, and says the case was one-sided |
 | One Position Decision (S8 or S9) missing or incomplete | The other still publishes. Neither waits for the other |
+| Ledger sheet unreadable (S10) | S10 starts from the 账户 section of its last page and says so; if it cannot write today's row, it says so on the page and in the status line |
 | Other steps missing an input | The step says which input is missing and writes from what exists |
 
 ## Weekly Review Report (paused since 2026-12-13)
@@ -64,9 +67,9 @@ Out of the system for now: no scheduled run, and no step reads or waits for a we
 When it returns it will score the daily outlook and the 收益风险比 ratings against actual prices, count errors found after publishing, check coverage of missed events, and suggest improvements. Suggestions need the user's approval, and each applied change is logged and reviewed four weeks later.
 
 ## Folder structure
-- Reports/[Date]: `Position Decision - Will.md`, `Position Decision - YouJu.md`, `US Market Outlook.md`, `US Market Report.md`
+- Reports/[Date]: `Claude Ledger Decision.md`, `Position Decision - Will.md`, `Position Decision - YouJu.md`, `US Market Outlook.md`, `US Market Report.md`
 - Weekly Reports: paused; past files stay
 - Drafts/[Date]: `US/US Source Notes.md`, `Bullish Research Analyst Report.md`, `Bearish Research Analyst Report.md`, `Data Snapshot.md`, `News Summary.md`, `News Summary - Morning.md`. Older dates also hold retired files (`Position Decision Draft.md`, `watchlist.md`, US Market Report Draft and Audit). `Drafts/_archive` holds backtest and test files that no step reads.
 - Design: `agentDesign.md`, `_archive` (retired instructions)
-- Instructions: one file per step, plus `Market Run Rules Instructions.md`
+- Instructions: one file per step, plus `Market Run Rules Instructions.md`. The Claude Ledger instructions are the S10 file.
 - code: the news collector, which saves Jin10 news to `code/data/jin10` at :15 and :45 past each hour

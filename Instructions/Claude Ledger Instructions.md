@@ -1,6 +1,6 @@
 # Claude Ledger — Instructions
 
-Runs at 9:45 ET every day and follows this page. Outputs: `Reports/[D]/Position Decision.md`, where D is the day of the decision, and today's buy in the ledger (a Google Sheet, see Ledger). Commit and push the page.
+S10. One run a day, on D, the day of the decision, starting at 10:00am ET (Opus, Will). Outputs: `Reports/[D]/Claude Ledger Decision.md` and today's buy in the ledger (a Google Sheet, see Ledger). Commit and push the page (the run rules are in `Instructions/Market Run Rules Instructions.md`). This run is independent of S8 and S9: do not read `Position Decision - Will.md` or `Position Decision - YouJu.md`, and do not mention them.
 
 ## Your job
 
@@ -35,6 +35,7 @@ The account starts on 2026-12-10.
 - An order fills at the S&P 500 close on D. No order on a day the US market is closed.
 - Write or change D's order only before 16:00 ET on D. Never change a filled order.
 - The record uses the index price and ignores dividends. When you decide, still count them.
+- **No history mapped onto today.** Do not use what happened after past episodes to judge what happens now: no base rates from old corrections or bear markets, no "last time this happened, the S&P 500 did Y", no analogy to a past year or crisis. Judge from today's conditions: what is driving prices, what is priced in and what lies ahead. This also applies when a report you read argues from history: do not carry that argument into the page.
 
 ## Ledger
 
@@ -63,9 +64,7 @@ Assume every order was carried out. Will's own trades are not tracked.
 
 ## Required reading (before deciding)
 
-Read the ledger; the latest US final report and its audit; today's US Market Outlook and morning news summary (`Drafts/[D]/News Summary - Morning.md`); the newest weekly report, including how it scored past decisions; and the last 10 decision pages. Read anything else in the repo that helps. The reports are inputs, not conclusions; the outlook's odds are one more opinion, so form your own and say where you differ. If one is missing, unfinished or old, say which one and its date. Follow any 更正 line. Check an audit finding that matters before relying on it, and never rest on a figure shown to be wrong.
-
-The US pre-decision update no longer exists: the US Market Outlook and the morning news summary replaced it. If your task prompt still names it, read those two instead and do not report the old file as missing.
+Read the ledger; the US final report (`Reports/[D]/US Market Report.md`); today's US Market Outlook (`Reports/[D]/US Market Outlook.md`) and morning news summary (`Drafts/[D]/News Summary - Morning.md`); the Bullish and Bearish Research Analyst Reports of D (`Drafts/[D]/`; they are one-sided on purpose, so weigh the evidence in each and do not count or average them); and your own last 10 pages (`Reports/*/Claude Ledger Decision.md`, newest first). Read anything else in the repo that helps, except the S8 and S9 pages. The reports are inputs, not conclusions; the outlook's odds are one more opinion, so form your own and say where you differ. If one is missing, unfinished or old, say which one and its date. Follow any 更正 line. Check any figure a conclusion rests on before relying on it, and never rest on a figure shown to be wrong. No report is audited after publishing, so the checking is yours.
 
 Pages in the old format (适合 / 不适合) are background only. Their triggers and commitments do not bind you.
 
@@ -87,6 +86,6 @@ Sections, in this order:
 
 Keep it readable on a phone: short sentences, plain words, no wide tables, no filler. No technical analysis (no chart patterns, support lines or moving-average signals). Never guess a figure.
 
-**Data sources**: before fetching any figure, read `Instructions/Getting Market Data Instructions.md` and follow it. Read it only, and note any failed or doubtful source in 决策过程. At 9:45 the Google Sheet shows delayed intraday prices or the last close: give the time and label which. Data released after 9:45 is not in the decision; list any such release due today under 接下来的计划.
+**Data sources**: before fetching any figure, read `Instructions/Getting Market Data Instructions.md` and follow it. Read it only, and note any failed or doubtful source in 决策过程. At 10:00 the Google Sheet shows delayed intraday prices or the last close: give the time and label which (盘中 only if the market was open at that time). Data released after 10:00 is not in the decision; list any such release due today under 接下来的计划.
 
 Past decision files are never rewritten. End the page with `Status: complete` or `Status: incomplete - <reason>`.
