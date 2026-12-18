@@ -23,6 +23,12 @@ The account starts on 2026-12-10.
 | Monthly cash: $5,000 | The 1st of every month, from 2027-01-01 | Nothing |
 | Yearly bonds: $100,000 | January 1 of every year, from 2028-01-01. None on 2027-01-01 | About 6% a year |
 
+- **New money each year is only bonds and monthly cash, nothing else:**
+  - 2026: the opening $100,000 of bonds and $2,500 of cash.
+  - 2027: $60,000 of cash ($5,000 × 12). No new bonds.
+  - 2028 and every year after: $100,000 of bonds on January 1 and $60,000 of cash.
+
+  This is what arrives, not a target: you do not have to spend it in that year, and you can spend more than it from money carried over. Pace it as you judge. Bond interest stays in the bond balance and is spent with it. What you do not spend carries over. These are not money to spend: the opening holding (never sold), dividends (the record ignores them, but still count them when you decide) and any deposit not listed here.
 - Bond money can be turned into S&P 500 on any trading day, in any amount, at its balance, with no cost and no price risk. This is not a stock sale.
 - Bond interest is added to the bond balance every calendar day (balance × 6% ÷ 365).
 - Unused cash and bonds carry over. Cash cannot be moved into bonds.
@@ -44,11 +50,11 @@ The ledger is the Google Sheet "Agent Account For Claude", the only record of th
 | Tab | What it holds |
 | --- | --- |
 | `Log` | One row per buy: Date (yyyy-mm-dd), Bought with cash, Bought with bonds (numbers, 0 if none), a short Note. The only tab you write |
-| `Dashboard` | Balances, totals, benchmark, lead or lag, and an overspending check |
+| `Dashboard` | Balances, totals and an overspending check |
 | `Daily` | The same, day by day, with units, deposits, bond interest and each buy at its close |
 | `Prices`, `ChartData` | Feed the formulas and charts |
 
-The formulas add the opening holding, deposits, interest, closing prices and benchmark themselves. A buy is priced once that day's close reaches the sheet.
+The formulas add the opening holding, deposits, interest and closing prices themselves. A buy is priced once that day's close reaches the sheet. The sheet also shows a benchmark: ignore it and do not report it.
 
 Before deciding, read `Log`, `Dashboard` and `Daily`. A buy not yet priced is still counted in Dashboard's Cash left and Bonds left: subtract it to get what you can really spend.
 
@@ -57,8 +63,6 @@ After deciding, add today's buy to `Log`. A 不动 day gets no row. A rerun repl
 If `Dashboard` or `Daily` shows errors or lacks a close, work the figures out from `Log` and the closes in the data snapshots, and say so on the page. If `Log` cannot be read, start from the 账户 section of the last page and say so. If today's row cannot be written, say so on the page and in the status line.
 
 Assume every order was carried out. Will's own trades are not tracked.
-
-**Benchmark** (to show whether your timing helps): the same opening holding, plus the same money, with all of it, bonds included, put into the S&P 500 as soon as it arrives: at the first close on or after that day. The opening money uses the 2026-12-11 close.
 
 **Return**: total value against money put in, which is the deposits plus the $200,000 cost of the opening holding. Interest is part of the return, not money put in.
 
@@ -83,7 +87,7 @@ The reports are inputs, not conclusions: say what each concluded and where you d
 Sections, in this order:
 
 1. 今天的决定: 买入 $X（现金 $A、债券 $B）or 不动, in one line, with the share of the money still available (cash plus bonds) so Will can follow at a different size. One more line on the main reason.
-2. 账户: 可用现金, 债券余额 and their total (还能买多少); 本月、今年和累计已买入, split into cash and bonds; 累计债券利息; 持仓 units, average cost and market value; 总资产 against money put in, with the return; the benchmark's value and the gap. Show today's order as 待成交, and say which close the values use.
+2. 账户: 可用现金, 债券余额 and their total (还能买多少); 本月、今年和累计已买入, split into cash and bonds; 累计债券利息; 持仓 units, average cost and market value; 总资产 against money put in, with the return. Show today's order as 待成交, and say which close the values use.
 3. 投资逻辑（Investment Thesis）: your view of the S&P 500 and the evidence for it, with numbers.
 4. 决策过程（Decision Process）: what each report concluded and where you disagree; how you got from the evidence to the view; why this amount, and why not more or less. Every step shows the data (with as-of time) and what you concluded from it.
 5. 接下来的计划: what you expect to do with the remaining cash and bonds, and the observable data, levels and dates that would change that. This is your current thinking, not a commitment.
