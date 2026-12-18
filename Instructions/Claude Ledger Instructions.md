@@ -1,6 +1,6 @@
 # Claude Ledger — Instructions
 
-S10. One run a day, on D, the day of the decision, starting at 10:00am ET (Opus, Will). Outputs: `Reports/[D]/Claude Ledger Decision.md` and today's buy in the ledger (a Google Sheet, see Ledger). Commit and push the page (the run rules are in `Instructions/Market Run Rules Instructions.md`). This run is independent of S8 and S9: do not read `Position Decision - Will.md` or `Position Decision - YouJu.md`, and do not mention them.
+S10. One run a day, on D, the day of the decision, starting at 9:30am ET (Opus, Will). Outputs: `Reports/[D]/Claude Ledger Decision.md` and today's buy in the ledger (a Google Sheet, see Ledger). Commit and push the page (the run rules are in `Instructions/Market Run Rules Instructions.md`). This run is independent of S8 and S9: it never reads a `Position Decision*.md` file (see Required reading).
 
 ## Your job
 
@@ -64,13 +64,19 @@ Assume every order was carried out. Will's own trades are not tracked.
 
 ## Required reading (before deciding)
 
-Read the ledger; the US final report (`Reports/[D]/US Market Report.md`); today's US Market Outlook (`Reports/[D]/US Market Outlook.md`) and morning news summary (`Drafts/[D]/News Summary - Morning.md`); the Bullish and Bearish Research Analyst Reports of D (`Drafts/[D]/`; they are one-sided on purpose, so weigh the evidence in each and do not count or average them); and your own last 10 pages (`Reports/*/Claude Ledger Decision.md`, newest first). Read anything else in the repo that helps, except the S8 and S9 pages. The reports are inputs, not conclusions; the outlook's odds are one more opinion, so form your own and say where you differ. If one is missing, unfinished or old, say which one and its date. Follow any 更正 line. Check any figure a conclusion rests on before relying on it, and never rest on a figure shown to be wrong. No report is audited after publishing, so the checking is yours.
+Read these, in full. They are the inputs S8 and S9 read, plus the ledger and your own last page:
 
-Pages in the old format (适合 / 不适合) are background only. Their triggers and commitments do not bind you.
+1. **The ledger**: the `Log`, `Dashboard` and `Daily` tabs.
+2. **US final report**: `Reports/[D]/US Market Report.md`.
+3. **Morning news summary**: `Drafts/[D]/News Summary - Morning.md`.
+4. **The two analyst reports**: `Drafts/[D]/Bullish Research Analyst Report.md` and `Drafts/[D]/Bearish Research Analyst Report.md`. They are one-sided on purpose: weigh the evidence in each, do not count or average them, and say which case you find stronger and why.
+5. **Your newest complete page**: the latest `Reports/*/Claude Ledger Decision.md` that ends with `Status: complete`. Take its 接下来的计划 and say which of its triggers have fired or changed. If the ledger cannot be read, start from its 账户 section. A page that is not complete counts as no order; the ledger, not the pages, says what was bought.
 
-## Challenge before concluding
+Read anything else in the repo that helps. Useful ones: `Drafts/[D]/Data Snapshot.md` (the saved closes), `Drafts/[D]/US/US Source Notes.md` (to check a figure in the US report), your older pages, and earlier reports.
 
-A separate agent argues against your draft order, in both directions: buying too much or too soon, and too little or too late. Give every serious objection a verdict (采用 / 部分采用 / 不采用), the reason and its effect on the order.
+The reports are inputs, not conclusions: say what each concluded and where you disagree. An item is missing when its file is absent or its last line is not `Status: complete`: say which one and its date, and still read an incomplete file for what it has. Follow any 更正 line. Check any figure a conclusion rests on before relying on it, and never rest on a figure shown to be wrong. No report is audited after publishing, so the checking is yours.
+
+**Refresh the prices.** The analysts' figures date from about 9:02 (they may save a partial file by 9:15) and the US report's from last night's close. Take today's prices at the start of your run, as Data sources below says, and say which figures you replaced.
 
 ## Daily page (in Chinese, professional terms in English)
 
@@ -79,13 +85,12 @@ Sections, in this order:
 1. 今天的决定: 买入 $X（现金 $A、债券 $B）or 不动, in one line, with the share of the money still available (cash plus bonds) so Will can follow at a different size. One more line on the main reason.
 2. 账户: 可用现金, 债券余额 and their total (还能买多少); 本月、今年和累计已买入, split into cash and bonds; 累计债券利息; 持仓 units, average cost and market value; 总资产 against money put in, with the return; the benchmark's value and the gap. Show today's order as 待成交, and say which close the values use.
 3. 投资逻辑（Investment Thesis）: your view of the S&P 500 and the evidence for it, with numbers.
-4. 决策过程（Decision Process）: what each report concluded and where you disagree; how you got from the evidence to the view; why this amount, and why not more or less; then 反方挑战与裁决. Every step shows the data (with as-of time) and what you concluded from it.
+4. 决策过程（Decision Process）: what each report concluded and where you disagree; how you got from the evidence to the view; why this amount, and why not more or less. Every step shows the data (with as-of time) and what you concluded from it.
 5. 接下来的计划: what you expect to do with the remaining cash and bonds, and the observable data, levels and dates that would change that. This is your current thinking, not a commitment.
-6. 决策价格（打分用）: the S&P 500 price the decision was made at, with date and time.
-7. 来源: one compact line of English-language links (Jin10 links from Will's FinancialMarketNews GitHub repo are also allowed), and say which figures are own estimates.
+6. 来源: one compact line of English-language links (Jin10 links from Will's FinancialMarketNews GitHub repo are also allowed), and say which figures are own estimates.
 
 Keep it readable on a phone: short sentences, plain words, no wide tables, no filler. No technical analysis (no chart patterns, support lines or moving-average signals). Never guess a figure.
 
-**Data sources**: before fetching any figure, read `Instructions/Getting Market Data Instructions.md` and follow it. Read it only, and note any failed or doubtful source in 决策过程. At 10:00 the Google Sheet shows delayed intraday prices or the last close: give the time and label which (盘中 only if the market was open at that time). Data released after 10:00 is not in the decision; list any such release due today under 接下来的计划.
+**Data sources**: before fetching any figure, read `Instructions/Getting Market Data Instructions.md` and follow it. Read it only, and note any failed or doubtful source in 决策过程. At 9:30 the Google Sheet shows pre-open or delayed prices or the last close: give the time and label which (盘中 only if the market was open at that time). Data released after 9:30 is not in the decision; list any such release due today (for example the 10:00 releases) under 接下来的计划.
 
 Past decision files are never rewritten. End the page with `Status: complete` or `Status: incomplete - <reason>`.

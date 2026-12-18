@@ -37,15 +37,15 @@ Every step is one agent run with a fresh context and no dispatcher. The shared r
 | S7 | D, 9:02am | Bearish Research Analyst (空头研究员) | Opus (YouJu) | [Bearish](../Instructions/Bearish%20Research%20Analyst%20Report%20Instructions.md) | Same as S6, never the bullish report | `Drafts/[D]/Bearish Research Analyst Report.md` |
 | S8 | D, 9:30am | Position Decision - YouJu | Opus (YouJu) | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) | US final report, both analyst reports, morning news summary, current prices | `Reports/[D]/Position Decision - YouJu.md` |
 | S9 | D, 9:30am | Position Decision - Will | Opus (Will) | [Position Decision](../Instructions/Position%20Decision%20Instructions.md) | Same as S8 | `Reports/[D]/Position Decision - Will.md` |
-| S10 | D, 10:00am | Claude Ledger | Opus (Will) | [Claude Ledger](../Instructions/Claude%20Ledger%20Instructions.md) | Ledger (Google Sheet), US final report, outlook, morning news summary, both analyst reports, current prices, its own last 10 pages | `Reports/[D]/Claude Ledger Decision.md`, a row in the ledger's `Log` tab |
+| S10 | D, 9:30am | Claude Ledger | Opus (Will) | [Claude Ledger](../Instructions/Claude%20Ledger%20Instructions.md) | Same as S8, plus the ledger (Google Sheet) and its own newest complete page | `Reports/[D]/Claude Ledger Decision.md`, a row in the ledger's `Log` tab |
 
 Design notes that the instruction files do not cover:
 
 - **S1** keeps a copy of every sheet row, which builds the price history for scoring (the sheet holds only the latest value). Canada and Gold rows are still copied.
 - **S4** is for Will only. The Position Decision does not read it, so it never delays the decision.
-- **S5 to S9 order:** S5 reads the Jin10 files collected at :15 and :45, so at 8:50am the latest is the 8:45 one, which should carry the 8:30 releases. The analysts must be done by 9:30, when S8 and S9 start (they save a partial file by 9:15).
-- **S10** is a buy-only S&P 500 account run as a trader (decision: buy how much today, or 不动), not a rating. It is independent of S8 and S9: it never reads their pages. It starts at 10:00 so the 10:00 releases are known only if they are out by its start. Its ledger (the Google Sheet "Agent Account For Claude") is the only record of the account and the only place it writes besides its page; the sheet formulas price each buy at that day's close. The step was archived on 2026-12-11 and brought back on 2026-12-17.
-- **S8 and S9** start at the open, so the sheet shows pre-open or delayed prices and 10:00 releases (for example ISM) are still pending. Each page names what is pending.
+- **S5 to S9 order:** S5 reads the Jin10 files collected at :15 and :45, so at 8:50am the latest is the 8:45 one, which should carry the 8:30 releases. The analysts must be done by 9:30, when S8, S9 and S10 start (they save a partial file by 9:15).
+- **S10** is a buy-only S&P 500 account run as a trader (decision: buy how much today, or 不动), not a rating. It is independent of S8 and S9: it never reads their pages. It starts with S8 and S9 and reads the same inputs, so the 10:00 releases are still pending and its page names what is pending. Its ledger (the Google Sheet "Agent Account For Claude") is the only record of the account and the only place it writes besides its page; the sheet formulas price each buy at that day's close. The step was archived on 2026-12-11 and brought back on 2026-12-17.
+- **S8, S9 and S10** start at the open, so the sheet shows pre-open or delayed prices and 10:00 releases (for example ISM) are still pending. Each page names what is pending.
 
 History: the steps, times, models and names have changed several times since 2026-12-07 (see git history). Position Decision files before 2026-12-14 are a single `Position Decision.md`; on 2026-12-14 they split into `- Claude` and `- GPT`, later renamed `- Will` and `- YouJu`. Old files keep their old names.
 
