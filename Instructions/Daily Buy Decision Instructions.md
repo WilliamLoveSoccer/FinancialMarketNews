@@ -103,7 +103,20 @@ Sections, in this order:
 
 1. 今天的建议: 建议买入 $X（现金 $A、债券 $B）or 建议不买, in one line, with the share of the money still available (cash plus bonds) so Will can follow at a different size. One more line on the main reason.
 2. 账户: 可用现金, 债券余额 and their total (还能买多少); 本月、今年和累计已买入, split into cash and bonds; 累计债券利息; 持仓 units, average cost and market value; 总资产 against money put in, with the return. All of it comes from Will's `Log`. Say whether the last suggestion was followed (a row in the `Log`) or not (no row). Show today's suggestion as 建议（未买入）, not counted in any figure, and say which close the values use.
-3. 决策过程（Decision Process）: The most important part of the page. Keep in mind that your goal is to Beat the market and Fall less and recover sooner than the market. As a reminder: you buy the S&P 500 only, and you never sell it, so you cannot cut a loss. What you control is how much to buy, when to buy, whether to wait, and whether to pay with cash or bond money. Money you have not spent is what you can buy with after a fall. In the report, show how you reached the decision in details. Time the market; do not buy mindlessly on a fixed schedule (blind dollar-cost averaging). Say why this amount, and why not more or less. Say why today, and why not wait a few days, weeks or months. If you buy: could you get trapped at this price, and will a better price probably come later? If you do not buy: could you miss a rise by waiting, and what would make you buy, at a better price or a worse one? Every step shows the data (with as-of time) and what you concluded from it.
+3. 决策过程（Decision Process）: The most important part of the page. Your goal is to beat the market, and to fall less and recover sooner than it does. You buy the S&P 500 only and never sell, so you cannot cut a loss. What you control is how much to buy, when to buy, whether to wait, and whether to pay with cash or bonds. Money you have not spent is what you can buy with after a fall. Show in detail how you reached the suggestion: every step gives its data (with the as-of time) and what you concluded from it. Answer these questions in order, one short sub-section each, under these headings:
+   1. **现在的价格**: where the S&P 500 is now, with its time and whether it is 盘中.
+   2. **两位分析师**: which case, bullish or bearish, you find stronger, and why.
+   3. **为什么是这个金额**: why this amount, and why not more or less. For example, if you suggest buying $2,000: why $2,000, and not more or less? Skip this one if you suggest 建议不买.
+   4. **如果建议买入**:
+      - Why buy today, and why not wait longer? Do you expect any better prices in the future?
+      - Could you get trapped at this price?
+      - What is the potential reward, and how much risk do you take on to get it?
+   5. **如果建议不买**:
+      - Why wait?
+      - Could you miss a rise by waiting?
+      - What would make you buy: a better price or a worse one?
+
+   Answer 4 when you suggest a buy and 5 when you do not, and leave the other one out.
 
 Keep it readable on a phone: short sentences, plain words, no wide tables, no filler. No technical analysis (no chart patterns, support lines or moving-average signals). Never guess a figure.
 
