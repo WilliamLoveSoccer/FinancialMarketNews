@@ -1,6 +1,6 @@
 # Claude Ledger — Instructions
 
-S10. One run a day, on D, the day of the decision, starting at 9:55am ET (Opus, Will). Outputs: `Reports/[D]/Claude Ledger Decision.md` and today's buy in the ledger (a Google Sheet, see Ledger). Commit and push the page (the run rules are in `Instructions/Market Run Rules Instructions.md`). It starts after S8 and S9 (9:30am) so it can read their two Position Decision pages (see Required reading).
+S10. One run a day, on D, the day of the decision, starting at 9:30am ET (Opus, Will). Outputs: `Reports/[D]/Claude Ledger Decision.md` and today's buy in the ledger (a Google Sheet, see Ledger). Commit and push the page (the run rules are in `Instructions/Market Run Rules Instructions.md`). This run is independent of S8 and S9: it never reads a `Position Decision*.md` file (see Required reading).
 
 ## Your job
 
@@ -75,20 +75,19 @@ Assume every order was carried out. Will's own trades are not tracked.
 
 ## Required reading (before deciding)
 
-Read these, in full. They are the inputs S8 and S9 read, plus their two pages, the ledger and your own last page:
+Read these, in full. They are the inputs S8 and S9 read, plus the ledger and your own last page:
 
 1. **The ledger**: the `Log`, `Dashboard` and `Daily` tabs.
 2. **US final report**: `Reports/[D]/US Market Report.md`.
 3. **Morning news summary**: `Drafts/[D]/News Summary - Morning.md`.
 4. **The two analyst reports**: `Drafts/[D]/Bullish Research Analyst Report.md` and `Drafts/[D]/Bearish Research Analyst Report.md`. They are one-sided on purpose: weigh the evidence in each, do not count or average them, and say which case you find stronger and why.
-5. **The two Position Decisions**: `Reports/[D]/Position Decision - Will.md` and `Reports/[D]/Position Decision - YouJu.md`. They are two other views of the same day: say what each concluded and where you disagree, and do not count or average them.
-6. **Your newest complete page**: the latest `Reports/*/Claude Ledger Decision.md` that ends with `Status: complete`. Read it to see what you concluded last time and why. Nothing in it binds you: its triggers, levels and dates are not owed, and a date it named arriving is not a reason to buy. Judge today from today's evidence. If the ledger cannot be read, start from its 账户 section. A page that is not complete counts as no order; the ledger, not the pages, says what was bought.
+5. **Your newest complete page**: the latest `Reports/*/Claude Ledger Decision.md` that ends with `Status: complete`. Read it to see what you concluded last time and why. Nothing in it binds you: its triggers, levels and dates are not owed, and a date it named arriving is not a reason to buy. Judge today from today's evidence. If the ledger cannot be read, start from its 账户 section. A page that is not complete counts as no order; the ledger, not the pages, says what was bought.
 
 Read anything else in the repo that helps. Useful ones: `Drafts/[D]/Data Snapshot.md` (the saved closes), `Drafts/[D]/US/US Source Notes.md` (to check a figure in the US report), your older pages, and earlier reports.
 
 The reports are inputs, not conclusions: say what each concluded and where you disagree. An item is missing when its file is absent or its last line is not `Status: complete`: say which one and its date, and still read an incomplete file for what it has. Follow any 更正 line. Check any figure a conclusion rests on before relying on it, and never rest on a figure shown to be wrong. No report is audited after publishing, so the checking is yours.
 
-**Refresh the prices.** The analysts' figures date from about 9:02 (they may save a partial file by 9:15), the Position Decisions' from about 9:30, and the US report's from last night's close. Take today's prices at the start of your run, as Data sources below says, and say which figures you replaced.
+**Refresh the prices.** The analysts' figures date from about 9:02 (they may save a partial file by 9:15) and the US report's from last night's close. Take today's prices at the start of your run, as Data sources below says, and say which figures you replaced.
 
 ## Daily page (in Chinese, professional terms in English)
 
@@ -100,6 +99,6 @@ Sections, in this order:
 
 Keep it readable on a phone: short sentences, plain words, no wide tables, no filler. No technical analysis (no chart patterns, support lines or moving-average signals). Never guess a figure.
 
-**Data sources**: before fetching any figure, read `Instructions/Getting Market Data Instructions.md` and follow it. Read it only, and note any failed or doubtful source in 决策过程. At 9:55 the Google Sheet shows delayed prices, or the last close if it has not updated: give the time and label which (盘中 only if the market was open at that time). Data released after 9:55 is not in the decision; list any such release due today (for example the 10:00 releases) in 决策过程.
+**Data sources**: before fetching any figure, read `Instructions/Getting Market Data Instructions.md` and follow it. Read it only, and note any failed or doubtful source in 决策过程. At 9:30 the Google Sheet shows pre-open or delayed prices or the last close: give the time and label which (盘中 only if the market was open at that time). Data released after 9:30 is not in the decision; list any such release due today (for example the 10:00 releases) in 决策过程.
 
 Past decision files are never rewritten. End the page with `Status: complete` or `Status: incomplete - <reason>`.

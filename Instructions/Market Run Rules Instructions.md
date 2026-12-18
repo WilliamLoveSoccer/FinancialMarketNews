@@ -14,9 +14,9 @@ There is no draft or audit step any more (removed 2026-12-13): S3 writes the fin
 | S7 Bearish Research Analyst Report | Opus (YouJu) | `Instructions/Bearish Research Analyst Report Instructions.md` | `Drafts/[D]/Bearish Research Analyst Report.md` | 9:02am |
 | S8 Position Decision - YouJu | Opus (YouJu) | `Instructions/Position Decision Instructions.md` (YouJu run) | `Reports/[D]/Position Decision - YouJu.md` | 9:30am |
 | S9 Position Decision - Will | Opus (Will) | `Instructions/Position Decision Instructions.md` (Will run) | `Reports/[D]/Position Decision - Will.md` | 9:30am |
-| S10 Claude Ledger | Opus (Will) | `Instructions/Claude Ledger Instructions.md` | `Reports/[D]/Claude Ledger Decision.md` and today's row in the ledger (Google Sheet) | 9:55am |
+| S10 Claude Ledger | Opus (Will) | `Instructions/Claude Ledger Instructions.md` | `Reports/[D]/Claude Ledger Decision.md` and today's row in the ledger (Google Sheet) | 9:30am |
 
-Times are ET start times. S3 and S4 run the evening before D, in order; S6 to S10 run on D, in the morning, after the morning news summary (S5, 8:50am). S6 and S7 start together, and so do S8 and S9; S6 and S7 never read each other's file, and S8 and S9 never read each other's. S10 starts at 9:55am, after S8 and S9, and reads both of their pages. Runs have no time limit except the one set in their instructions: take the time the work needs.
+Times are ET start times. S3 and S4 run the evening before D, in order; S6 to S10 run on D, in the morning, after the morning news summary (S5, 8:50am). S6 and S7 start together, and so do S8, S9 and S10; S6 and S7 never read each other's file, S8 and S9 never read each other's, and S10 never reads S8's or S9's. Runs have no time limit except the one set in their instructions: take the time the work needs.
 
 ## Steps
 
