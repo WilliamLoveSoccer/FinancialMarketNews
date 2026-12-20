@@ -39,15 +39,13 @@ Use exactly the headings and field labels below, in this order. Do not rename th
 
 - 日期 D: YYYY-MM-DD
 - 写作时间: YYYY-MM-DD HH:MM ET
-- 起点: S&P 500 [点位] ([收盘/盘前/...], [tradetime ET])   ← every 概率 and 幅度 below is measured from this level
 - 缺失的输入: 没有 | [which, and what you did instead]
 - 上一份报告: [path] | 没有
 
 ## 核心论点
 - 一句话结论: [one sentence, at most 60 words]
-- 短期 (1 个月, 到 YYYY-MM-DD): 收低概率 [x]% | 下跌情景 −[a]% 到 −[b]% (点位 [..]–[..]) | 上涨情景 +[c]% 到 +[d]% | 主要靠: [argument ids]
-- 长期 (6 个月, 到 YYYY-MM-DD): 收低概率 [x]% | 下跌情景 ... | 上涨情景 ... | 主要靠: [argument ids]
-- 论点强度: 高/中/低 (reasons are in 论点强度)
+- 短期 (1 个月, 到 YYYY-MM-DD): 判断 [量表词] | 把握 [量表词] | 主要靠: [argument ids]
+- 长期 (6 个月, 到 YYYY-MM-DD): 判断 [量表词] | 把握 [量表词] | 主要靠: [argument ids]
 - 较上一份的变化: [one line; details in 与上一份报告相比]
 
 ## 看空理由
@@ -61,17 +59,17 @@ Use exactly the headings and field labels below, in this order. Do not rename th
   - [指标]: [值+单位] | [as-of, ET] | [收盘/盘前/盘中/期货/共识/官员言论/我方计算] | [来源]
 - 已定价: [what the market already reflects, with the figure that shows it]
 - 未定价: [what it does not reflect yet, and why you think so]
-- 幅度: 单独成立时 S&P 500 −[a]% 到 −[b]%, [窗口], 条件: [trigger]
+- 影响: 单独成立时对 S&P 500 的下行影响 [量表词], [窗口], 条件: [trigger]
 - 最强反驳: [the best bullish answer to this argument, one or two sentences]
 - 回应: [your answer to it, or 无法回应]
 - 相对上一份: 新增 | 加强 | 减弱 | 不变
 
 ## 未来风险事件
-| 日期 时间 ET | 事件 | 坏结果阈值 | 坏结果概率(估计) | 窗口 | 9:30后? | 论点 id |
+| 日期 时间 ET | 事件 | 坏结果阈值 | 坏结果可能性 | 窗口 | 9:30后? | 论点 id |
 
 ## 论点强度
-- 等级: 高 | 中 | 低
-- 理由: [bullets]
+- 短期把握的理由: [bullets: what the 把握 rests on, and what limits it]
+- 长期把握的理由: [bullets]
 - 最弱的一环: [argument id and why]
 - 没查到或没法核实: [list] | 没有
 
@@ -91,10 +89,19 @@ Use exactly the headings and field labels below, in this order. Do not rename th
 Status: complete
 ```
 
+Fixed scales. Use these words exactly, and no numbers, in 判断, 把握, 影响 and 可能性:
+
+- 判断 (your overall view of the S&P 500 over the window, the same five words in both analyst reports): `强烈看空` | `偏看空` | `中性` | `偏看多` | `强烈看多`
+- 把握 (how sure you are of your own 判断; it goes down when the evidence is thin, when something important could not be checked, or when the case rests on one thing): `很没把握` | `不太有把握` | `有一定把握` | `比较有把握` | `很有把握`
+- 影响 (how much one argument alone could move the S&P 500, over its 窗口): `很小` | `较小` | `中等` | `较大` | `很大`
+- 可能性 (how likely the event's bad result is): `几乎不会` | `不太可能` | `有可能` | `很可能` | `几乎肯定`
+
+You argue the bearish side, but 判断 is your honest view: if the evidence does not support your side for a window, say so with the word that fits. 判断 is not the 好 / 一般 / 差 rating and not a buy or sell call; only the Long-term US Market Outlook gives those.
+
 What goes in each part:
 
-- **核心论点**: your own estimates, never rounded to look careful. 收低概率 means the probability that the S&P 500 closes below the 起点 level on the last day of the window. Give 短期 and 长期 on the same 起点. The two scenario ranges are your own estimates of the typical fall and the typical rise, so they let a reader see the skew.
-- **看空理由**: the core section. Check the six 驱动 in the template, and also look on purpose outside the obvious places (use `其他`). Strongest first. The 幅度 of each argument stands alone and overlaps with the others: do not add them up. Always fill 已定价 and 未定价 separately; an argument with nothing in 未定价 is weak, and 强度 must say so.
+- **核心论点**: your own subjective view, not a calculation. 判断 and 把握 each take one word from the fixed scales below, used exactly as written. Do not give probabilities, index levels or ranges of moves here. Give 短期 and 长期 separately, so a reader can see where the case is stronger.
+- **看空理由**: the core section. Check the six 驱动 in the template, and also look on purpose outside the obvious places (use `其他`). Strongest first. The 影响 of each argument stands alone and overlaps with the others: do not add them up. Always fill 已定价 and 未定价 separately; an argument with nothing in 未定价 is weak, and 强度 must say so.
 - **未来风险事件**: dated events ahead that could confirm the case. Mark every event after 9:30 on D in 9:30后?, because the Long-term US Market Outlook does not see it.
 - **什么会证明我错了**: each row is one number or one event, with a threshold and a dated next check. 状态 is 已触发 or 未触发; for 未触发 write the distance in 距离, in the unit of the metric.
 - **与上一份报告相比**: keep each argument's `id` from the previous report when it is the same argument, so a reader can follow it from day to day. Never renumber. Give a new argument a new id (short, English, lowercase with hyphens, e.g. `fed-hikes`, `ai-capex-peak`).
@@ -104,7 +111,7 @@ What goes in each part:
 - **Writing for a machine reader**:
   - One fact per line. Each figure carries: value, unit, as-of date and time (ET, `YYYY-MM-DD HH:MM`), type (收盘 / 盘前 / 盘中 / 期货 / 共识 / 官员言论 / 我方计算 / 估计), and source. Type matters: never let an after-hours, pre-market or futures level read as a close.
   - Keep facts, reasoning and estimates apart. Facts go in 事实. Reasoning goes in 已定价 / 未定价 / 回应. Your own numbers are marked 估计 or 我方计算, with the inputs shown.
-  - Numbers: Arabic numerals, signed (`+3.19%`, `−11bp`), with the unit written each time (`%`, `bp`, `个百分点`, `$`, `倍`). Dates are `YYYY-MM-DD`; times are 24-hour ET. Give odds as a percent, never as words like 很可能.
+  - Numbers: Arabic numerals, signed (`+3.19%`, `−11bp`), with the unit written each time (`%`, `bp`, `个百分点`, `$`, `倍`). Dates are `YYYY-MM-DD`; times are 24-hour ET. Your own forecasts are never numbers: no probabilities, no index levels, no ranges of moves; use the fixed scales. Facts stay as numbers with their source (a close, a yield, a CME FedWatch probability).
   - One name for one thing, every time (for example always `10 年期收益率`, never `10Y`, `TNX` and `长债` for the same thing). Name a metric the same way in 事实, 未来风险事件 and 什么会证明我错了, so a reader can match them.
   - Each block stands alone. Do not point to other places by position (`上文`, `如前所述`, `见下`); use the argument id, and repeat the figure you need.
   - No filler, no rhetoric, no metaphors, no hedging words in place of a number. Do not explain ordinary market terms. Define a term only if you coined it, and do it once, in the line where it first appears.
