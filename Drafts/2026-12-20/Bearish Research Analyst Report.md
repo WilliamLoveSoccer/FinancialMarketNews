@@ -1,7 +1,7 @@
 # 空头研究员报告 - 2026-12-20
 
 - 日期 D: 2026-12-20
-- 写作时间: 2026-12-20 09:06 ET
+- 写作时间: 2026-12-20 09:07 ET
 - 起点: S&P 500 7,301.33 (收盘, 2026-12-18 16:40 ET；Google Sheet 2026-12-20 09:03 ET 读取，与 Drafts/2026-12-20/Data Snapshot.md 一致；2026-12-19 周六、2026-12-20 周日休市，没有更新的点位)
 - 缺失的输入: 没有 (晨间新闻摘要存在；周日没有 08:30 美国数据)
 - 上一份报告: Drafts/2026-12-19/Bearish Research Analyst Report.md
@@ -194,4 +194,72 @@
 - 回应: 同意是尾部，强度给弱；每项单独发生概率在 10%–15% (估计)，作用是让 fed-hikes 和 positioning-unwind 更容易成立。
 - 相对上一份: 不变
 
-Status: incomplete - still writing
+## 未来风险事件
+| 日期 时间 ET | 事件 | 坏结果阈值 | 坏结果概率(估计) | 窗口 | 9:30后? | 论点 id |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-20 18:00 | 股指和原油期货开盘，第一次交易周末的油轮爆炸、红海港口威胁、吉达和巴士拉袭击 | Brent 期货比 $90.02 高 3% 以上 | 30% | 短期 | 是 | oil-hormuz |
+| 2026-12-21 盘前 | ANT 进入 Nasdaq-100，指数基金约 $12.7B 买盘执行完 | 2026-12-21 至 2026-12-24 S&P 500 收在 7,196.60 以下 | 30% | 短期 | 是 | positioning-unwind |
+| 2026-12-21 | FRED 公布 2026-12-18 high yield 利差 | high yield 利差 ≥ 3.85% | 10% | 长期 | 是 | credit-ai-funding |
+| 2026-12-21 | Trump 谈 Cook 之后第一个完整债市交易日 | 30 年期收益率单日升 10bp 以上 | 10% | 两者 | 是 | fed-independence |
+| 2026-12-22 或 2026-12-23 | 以色列总理埃森科特在海湖庄园见 Trump (Axios 称周二，Jin10 预告称周三) | Brent 结算 ≥ $95 (1 个月内) | 20% | 短期 | 是 | oil-hormuz |
+| 2026-12-22 10:00 | 12 月 Conference Board 消费者信心 (共识 102.0，前值 103.3) | 低于 98 | 25% | 短期 | 是 | fed-hikes |
+| 日期未定 | 白宫 Cook 报告交给 Trump | Cook 被正式解雇且 30 年期收益率当天升 10bp 以上 | 15% | 两者 | 是 | fed-independence |
+| 2026-12-23 08:30 | 11 月 PCE (核心环比共识 +0.2%，同比 3.3%)、第三季度 GDP 第三次估计 (共识 4.3%)、耐用品、初请 (共识 187,000) | 核心 PCE 环比 ≥ +0.3% 或同比 > 3.4% | 30% | 两者 | 是 | fed-hikes |
+| 2026-12-24 | Fed 理事 Cook 讲话；BoJ Ueda 讲话 | Cook 宣布辞职或被停职；Ueda 暗示 2027-01 加息且 USD/JPY 跌破 155 | 10% | 两者 | 是 | fed-independence, other-tails |
+| 2026-12-24 13:00 | 股市提前收盘；年末约 $140B 调仓买盘在此前后结束 | 2026-12-28 S&P 500 收在 7,196.60 以下 | 30% | 短期 | 是 | positioning-unwind |
+| 2026-12-30 | FOMC 纪要 (日期来自 Admiral Markets) | 纪要显示多数官员支持 2027 年加息 2 次以上 | 35% | 两者 | 是 | fed-hikes |
+| 2027-01-01 | 加拿大汽车和卡车 50% 关税期限 | 关税生效 | 15% | 短期 | 是 | other-tails |
+| 2027-01-04 10:00 | 12 月 ISM 制造业 | 低于 48 且价格分项上升 | 没查到共识，无法估 | 短期 | 是 | fed-hikes |
+| 2027-01-08 08:30 | 12 月非农 (日期来自 BofA) | 非农为正且核心 CPI (2027-01-13) 环比 ≥ +0.3% | 30% | 短期 | 是 | fed-hikes |
+| 2027-01-10 | 中美关税休战到期 | 未正式延长 | 10% | 短期 | 是 | other-tails |
+| 2027-01-13 08:30 | 12 月 CPI (日期来自 BofA) | 核心 CPI 环比 ≥ +0.3% | 35% | 两者 | 是 | fed-hikes, oil-hormuz |
+| 2027-01-14 起 | 大银行财报季开始 | 任一大银行上调信贷损失准备并点名 AI 或商业贷款 | 30% | 长期 | 是 | credit-ai-funding |
+| 2027-01-19 | Entity List 在途货物宽限期结束 | Nvidia 或其他 S&P 500 公司披露收入影响 | 15% | 长期 | 是 | ai-policy-regulation, ai-earnings-concentration |
+| 2027-01-26 至 2027-01-27 | FOMC | 加息 25bp 并暗示 3 月再加 | 50% | 两者 (决议在短期窗口末端后 3 个交易日) | 是 | fed-hikes |
+| 2027-01-29 前 | Nvidia 董事会回应国会委员会 | 正式调查或起诉牵涉 Nvidia 公司本身 | 10% | 长期 | 是 | ai-policy-regulation |
+| 2027-01 下旬起 | 大型云公司财报和 2027 年 capex 指引 | 任一超大云公司下调 2027 年 capex | 15% | 长期 | 是 | ai-earnings-concentration |
+| 2027-03-17、2027-04-28、2027-06-09 | FOMC (federalreserve.gov 日历，2027 年日期为暂定) | 到 2027-06-09 累计再加 ≥ 75bp | 20% | 长期 | 是 | fed-hikes |
+| 2027-04 中旬起 | Q1 财报季 | CY2027 盈利增长共识降到 12% 以下 | 20% | 长期 | 是 | ai-earnings-concentration |
+
+## 论点强度
+- 等级: 中
+- 理由:
+  - 短期 (中): fed-hikes 有硬数据 (2027-01 加息概率 82.7%，缓冲 0.85 个百分点)；positioning-unwind 有时间表 (ANT 指数买盘 2026-12-21 执行完，年末买盘在 2026-12-31 前结束，1 月初事件集中)；oil-hormuz 有多个收盘后未交易的事件，但证据可信度低。区间中点加权 1 个月回报约 −0.94% (我方计算: 0.52 × −5.5% + 0.48 × +4.0%)，偏空但不多。
+  - 长期 (中偏低): 下跌情景需要 Fed 继续加 → 信用断在某处 → 盈利下修 → 估值再压，每一步有迹象 (OpenAI 银行融资收紧是信用一步的新迹象)，没有一步被硬数据证实。加权 6 个月回报约 −1.80% (我方计算: 0.48 × −13.5% + 0.52 × +9.0%)，偏空主要来自尾部幅度，不来自证据强度。
+  - 对空头不利的事实: high yield 利差一周 −34bp (Credit Bubble Bulletin)，VIX 17.39 低于 18，宽度三天超过 300 只上涨，FactSet Q4 EPS 预期自 2026-09-30 上调 1.1%，其余 493 家 CY2027 增长 17.3%，周末 Bitcoin +6.9%。
+  - 周末没有任何价格更新，所有概率维持上一份的数值；新增事实好坏相抵，不构成调整理由。
+- 最弱的一环: ai-earnings-concentration 的指数盈利下修目前没有任何数字支持 (FactSet CY2027 增长 16.3% → 16.4%，Q4 预期上调)；fed-hikes 与 credit-ai-funding 之间也有张力：前者要求经济够强让 Fed 继续加，后者要求信用先断，二者要先后成立长期下跌情景才完整。
+- 没查到或没法核实: 霍尔木兹 4 艘油轮爆炸的独立证实 (只有伊朗说法，Reuters 没能核实) ; Rubio "恢复 80%" 的英文原文 (搜索到的 80% 是 Energy Secretary Wright 2026-10-19 的说法，不是本次) ; 2026-12-20 巴士拉油轮袭击的英文报道 (搜到的都是 2026-12-16 和 2026-03 的旧事件) ; 吉达天然气公司袭击的英文报道 ; FT 关于 OpenAI 芯片抵押融资收紧的原文 (只从 Jin10 转述，Reuters 2026-12-16 的银行顾虑已核实) ; Meta token 预算的英文原文 ; 2026-12-18 的 FRED high yield 利差 (2026-12-21 才公布) ; 周末股指或原油期货报价 ; 12 月 ISM 制造业共识 ; JPMorgan 和 Jefferies 当前 2027 年 EPS 增速预测 (沿用约 13%，未重新核实) ; Cook 2026-12-24 讲话的时间和题目
+
+## 什么会证明我错了
+| id | 指标 | 阈值 | 当前值 (as-of ET) | 状态 | 距离 | 下次检查 YYYY-MM-DD | 论点 id |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| core-pce | 11 月核心 PCE 环比 | ≤ +0.2% | 待公布；共识 +0.2% (2026-12-18, Reuters 调查) | 未触发 | 待 2026-12-23 公布；共识就在阈值上 | 2026-12-23 | fed-hikes |
+| fedwatch-mar | CME FedWatch 到 2027-03 累计加息 50bp 概率 | < 40% | 59.4% (2026-12-18 18:39) | 未触发 | 19.4 个百分点 | 2026-12-23 | fed-hikes |
+| ust10y-low | 10 年期收益率连续三个交易日收在阈值以下 | < 4.70% | 4.979% (2026-12-18 收盘) | 未触发 | 27.9bp，0/3 天 | 2026-12-21 | fed-hikes |
+| fed-cum-hikes | 2026-12-09 决议后到 2027-06-18 累计加息 | ≤ 25bp | 0bp (2026-12-18)；期货隐含 2027 年约 2 次 | 未触发 | 期末才能确认 | 2027-01-27 | fed-hikes |
+| spx-vix-1228 | 2026-12-28 收盘 S&P 500 和 VIX | S&P 500 > 7,196.60 且 VIX < 18 | S&P 500 7,301.33，VIX 17.39 (2026-12-18 收盘) | 未触发 | 两项目前都满足；S&P 500 高 104.73 点，VIX 低 0.61 点；2026-12-28 收盘判定 | 2026-12-28 | positioning-unwind |
+| fms-cash | BofA 1 月基金经理调查现金比例 | ≥ 4.5% | 3.5% (2026-12) | 未触发 | 1.0 个百分点 | 2027-01-19 (日期为估计) | positioning-unwind |
+| soxq-75 | SOXQ 连续 5 个交易日收盘 | > 75 | 80.34 (2026-12-18 16:00) | 未触发 | 已满足 1/5 天 (2026-12-18)，高 5.34 | 2026-12-24 | ai-earnings-concentration |
+| cy27-growth | FactSet CY2027 盈利增长共识 | ≥ 15% | 16.4% (2026-12-18) | 已触发 | — | 2027-01-08 | ai-earnings-concentration |
+| strategist-27 | J.P. Morgan 或 Jefferies 在 2027-03-31 前把 2027 年 EPS 增速上调到阈值 | ≥ 15% | 约 13% (沿用，未重新核实) | 未触发 | 约 2 个百分点 | 2027-01-15 | ai-earnings-concentration |
+| nvda-dso | Nvidia 下一份季报应收账款天数 | 不上升 | 没查到 | 未触发 | 待季报 (约 2027-02 下旬，日期没查到) | 2027-02-24 (日期为估计) | ai-earnings-concentration |
+| brent-80 | Brent 连续三个交易日结算 | < $80 | $90.02 (2026-12-18 结算) | 未触发 | $10.02，0/3 天 | 2026-12-21 | oil-hormuz |
+| brent-1221 | 2026-12-21 Brent 2 月合约结算 (检验周末油轮爆炸和红海威胁是否被定价为升级) | ≤ $90.02 | 周末未交易；上次 $90.02 (2026-12-18 结算) | 未触发 | 2026-12-21 结算判定 | 2026-12-21 | oil-hormuz |
+| hy-5d | 到 2027-01-21 high yield 利差连续五个交易日 | < 3.60% | 3.71% (2026-12-17, FRED) | 未触发 | 11bp，0/5 天 | 2026-12-21 | credit-ai-funding |
+| hy-4w | high yield 利差连续四周的周五读数 | < 3.60% | 3.80% (2026-12-11 周五读数)；最新 3.71% (2026-12-17, FRED) | 未触发 | 11bp，0/4 周 | 2026-12-21 | credit-ai-funding |
+| kre-hy | KRE 连续三天收涨，同时 high yield 利差 | < 3.70% | KRE 没查到；利差 3.71% (2026-12-17, FRED) | 未触发 | 利差 1bp | 2026-12-21 | credit-ai-funding |
+| cook-stays | Cook 在 2027-01-31 仍在任且 30 年期收益率未单日升 10bp 以上 | 两项同时成立 | Cook 在任；30 年期收益率 5.375% (2026-12-18 收盘) | 未触发 | 2027-01-31 判定 | 2026-12-21 | fed-independence |
+| dc-bill | 到 2027-06-18 没有限制数据中心扩张的法案通过任一院委员会表决 | 没有通过 | 新国会 2027-01-03 履职，尚无法案 (2026-12-20) | 未触发 | 期末判定 | 2027-02-01 | ai-policy-regulation |
+| usdjpy-155 | USD/JPY 在 2027-01-21 前未跌破阈值 | ≥ 155 | 161.67 (2026-12-18 16:10) | 未触发 | 期末判定；当前高 6.67 | 2026-12-28 | other-tails |
+
+## 与上一份报告相比
+- 新增论点: 没有
+- 删除或减弱: 没有 (credit-ai-funding 保持弱：利差继续收窄与 OpenAI 银行融资收紧相抵 ; oil-hormuz 保持中：上一份标为加强，本份不再加强，因为 Rubio 称恢复约 80% 和伊朗称产能 48 小时内恢复与新增袭击报告相抵)
+- 之前错了: 上一份 fed-hikes 用 FactSet 2026-12-11 版 16.6 倍换算 forward P/E 约 17.2 倍、缓冲 0.83 个百分点；FactSet 2026-12-18 版为 16.9 倍 (对应 7,196.60)，修正为约 17.15 倍、0.85 个百分点，差异来自 EPS 预期略升，不改变结论 ; 上一份 oil-hormuz 写"两艘油轮触雷"，伊朗当天稍后称共 4 艘爆炸，而 AFP 没有发现触雷报告，"触雷"一词改为"爆炸" ; 上一份 other-tails 包含"Nasdaq-100 调仓后的 ANT 集中度"，本份移出，因为 ANT 不在 S&P 500，与本报告范围无关
+- 阈值变化: 阈值数值都不变 ; other-tails 的条件新增"加拿大汽车 50% 关税在 2027-01-01 生效"一项，原因: 2026-12-19 15:00 ET 新出现的期限 ; ai-policy-regulation 的条件新增"Nvidia 披露出口相关罚款或收入下调"，原因: Entity List 2026-12-18 扩大 (上一份漏了这份公告)
+
+## 来源
+[TheStreet Pro 收盘稿](https://pro.thestreet.com/market-commentary/the-sp-500-notches-its-first-three-straight-1-gains-since-april-2025-as-all-11-sectors-rise-again) ; [Reuters 经 The Standard](https://www.thestandard.com.hk/finance/article/351808/Stocks-close-higher-for-third-day-but-Micron-weighs-on-chip-rally) ; [FactSet Earnings Insight 2026-12-18](https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf) ; [FactSet CY2027](https://insight.factset.com/sp-500-cy-2027-earnings-preview-analysts-expect-earnings-growth-of-16.4) ; [FactSet EPS 高估](https://insight.factset.com/are-industry-analysts-overestimating-sp-500-eps-for-2027) ; [Yahoo Finance (Micron)](https://finance.yahoo.com/markets/stocks/article/micron-stock-slumps-as-wall-street-says-some-guidance-was-underwhelming-171536827.html) ; [Federal Register Entity List 公告](https://public-inspection.federalregister.gov/2026-26009.pdf) ; [Bloomberg 经 Business Standard (Nvidia 10-Q)](https://www.business-standard.com/world-news/us-targets-megaspeed-affiliates-in-fresh-crackdown-on-nvidia-chip-exports-126121900121_1.html) ; [Reuters 经 Yahoo (Williams)](https://finance.yahoo.com/economy/policy/articles/feds-williams-says-demand-driven-151921453.html) ; [Reuters 经 Hawaii Tribune-Herald (Fed 官员)](https://www.hawaiitribune-herald.com/2026/12/18/nation-world-news/fed-officials-united-on-inflation-fight-but-keeping-rate-view-cards-close/) ; [Reuters 经 MarketScreener (Cook)](https://www.marketscreener.com/news/trump-says-he-would-like-to-fire-fed-s-lisa-cook-ce7850d2dd89f324) ; [24/7 Wall St. (Cook)](https://247wallst.com/investing/2026/12/19/trump-says-hed-like-to-fire-lisa-cook-the-feds-rate-hike-hawk/) ; [The Private Banker (Cook)](https://leprivatebanker.com/2026/12/19/trump-renews-push-to-remove-fed-governor-cook-as-white-house-panel-weighs-findings-with-no-active-criminal-case-against-her/) ; [Reuters 经 The Irish Times (Ras Isa、油轮)](https://www.irishtimes.com/world/middle-east/2026/12/19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/) ; [Anadolu 经 Anews (吉达港)](https://www.anews.com.tr/world/2026/12/19/houthis-threaten-to-target-jeddah-all-saudi-ports-along-red-sea-coast) ; [Gulf News (UKMTO、AFP)](https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300) ; [Modern Diplomacy (Yanbu)](https://moderndiplomacy.eu/2026/12/06/saudi-red-sea-oil-exports-risk-assessment-next-90-days/) ; [The Circuitry (油价)](https://thecircuitry.to/article/brent-settles-at-9002-and-wti-at-8125-on-a-6-weekly-gain-mxtia3p6) ; [Energy News Beat (油价、汽油)](https://energynewsbeat.co/diesel/oil-posts-biggest-weekly-gain-in-two-months-as-iran-and-houthis-widen-attacks-but-u-s-pump-prices-keep-falling/) ; [Shafaq News (Wright 80%，2026-10-19)](https://shafaq.com/en/World/US-signals-80-recovery-in-Hormuz-oil-flows) ; [Reuters 经 bdnews24 (OpenAI 银行顾虑)](https://bdnews24.com/business/cb24aso1ae) ; [Credit Bubble Bulletin](https://creditbubblebulletin.blogspot.com/) ; [FRED high yield](https://fred.stlouisfed.org/series/BAMLH0A0HYM2) ; [FRED CCC](https://fred.stlouisfed.org/series/BAMLH0A3HYC) ; [FRED real yield](https://fred.stlouisfed.org/series/DFII10) ; [Benzinga (私募信贷)](https://www.benzinga.com/markets/private-markets/26/12/64230643/private-credit-faces-a-tougher-2027-more-defaults-fewer-lenders) ; [Broad Spectrum Finance (BofA 调查)](https://broadspectrum.substack.com/p/broad-spectrum-finance-136-three) ; [FinanceFeeds (Bitcoin)](https://financefeeds.com/bitcoin-price-47255-saturday-7-percent-jump-in-extreme-fear-bull-51000-bear-43600/) ; [The Crypto Desk (Bitcoin)](https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-19-december) ; [CNBC 经 Longbridge (ANT 指数买盘)](https://longbridge.com/en/news/309233757) ; [Atlanta Fed GDPNow](https://www.atlantafed.org/en/research-and-data/data/gdpnow/current-and-past-gdpnow-commentaries) ; [Federal Reserve FOMC 日历](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) ; [Admiral Markets (FOMC 纪要日期)](https://admiralmarkets.com/analytics/traders-blog/fomc-minutes-preview-30-december-2026) ; [Google Sheet](https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit) ; [Jin10 2026-12-20](https://github.com/WilliamLoveSoccer/FinancialMarketNews/blob/main/code/data/jin10/2026-12-20.md) ; [Jin10 2026-12-19](https://github.com/WilliamLoveSoccer/FinancialMarketNews/blob/main/code/data/jin10/2026-12-19.md) ; [Jin10 2026-12-18](https://github.com/WilliamLoveSoccer/FinancialMarketNews/blob/main/code/data/jin10/2026-12-18.md)
+
+Status: complete
