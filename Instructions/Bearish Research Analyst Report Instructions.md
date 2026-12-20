@@ -34,6 +34,8 @@ If an input is missing, say which one and carry on with what exists. If the US f
 
 Use exactly the headings and field labels below, in this order. Do not rename them, add sections, or skip one: if a field has nothing, write `没有` or `没查到`. Headings and labels are fixed so a reader can find a field without reading the whole file.
 
+The page has two parts. **The main body** is everything above 附录: it is what a reader needs to form a view, and it must fit on about one page (around 1,500 characters; not counting tables of events and tests). **附录** holds the rest of the evidence, for a reader who wants to look something up. Put the three arguments that matter most in the main body, and everything else in 附录.
+
 ```
 # 空头研究员报告 - [D]
 
@@ -43,47 +45,60 @@ Use exactly the headings and field labels below, in this order. Do not rename th
 - 上一份报告: [path] | 没有
 
 ## 核心论点
-- 一句话结论: [one sentence, at most 60 words]
+- 论述: [one paragraph, 4–6 sentences: what you believe, why, how your main arguments feed each other, and what the market is missing]
 - 短期 (1 个月, 到 YYYY-MM-DD): 判断 [量表词] | 把握 [量表词] | 主要靠: [argument ids]
 - 长期 (6 个月, 到 YYYY-MM-DD): 判断 [量表词] | 把握 [量表词] | 主要靠: [argument ids]
-- 较上一份的变化: [one line; details in 与上一份报告相比]
+- 把握的理由: [one line: what the 把握 rests on, and what limits it]
 
 ## 看空理由
-(blocks, strongest first, at most 8)
+(at most 3 blocks, strongest first; only arguments with 强度 强 or 中)
 
 ### [id] [headline]
 - 驱动: 利率与Fed | 通胀与经济数据 | 信用与融资 | 盈利与AI开支 | 估值与情绪 | 政策与地缘 | 其他: [name]
 - 窗口: 短期 | 长期 | 两者 (主要: 短期/长期)
-- 强度: 强 | 中 | 弱
-- 事实:
+- 强度: 强 | 中
+- 关键事实: (the two or three figures the argument rests on, no more)
   - [指标]: [值+单位] | [as-of, ET] | [收盘/盘前/盘中/期货/共识/官员言论/我方计算] | [来源]
 - 已定价: [what the market already reflects, with the figure that shows it]
 - 未定价: [what it does not reflect yet, and why you think so]
 - 影响: 单独成立时对 S&P 500 的下行影响 [量表词], [窗口], 条件: [trigger]
+- 联系: [id]: [how this argument feeds or is fed by that one] | 没有
 - 最强反驳: [the best bullish answer to this argument, one or two sentences]
 - 回应: [your answer to it, or 无法回应]
 - 相对上一份: 新增 | 加强 | 减弱 | 不变
 
-## 未来风险事件
-| 日期 时间 ET | 事件 | 坏结果阈值 | 坏结果可能性 | 窗口 | 9:30后? | 论点 id |
-
-## 论点强度
-- 短期把握的理由: [bullets: what the 把握 rests on, and what limits it]
-- 长期把握的理由: [bullets]
-- 最弱的一环: [argument id and why]
-- 没查到或没法核实: [list] | 没有
-
-## 什么会证明我错了
-| id | 指标 | 阈值 | 当前值 (as-of ET) | 状态 | 距离 | 下次检查 YYYY-MM-DD | 论点 id |
-(状态: 已触发 | 未触发)
-
 ## 与上一份报告相比
+- 真正变了的: [at most 3 lines: what changed since the last report that matters] | 没有变化 (say so plainly)
 - 新增论点: [ids] | 没有
 - 删除或减弱: [ids, and why] | 没有
 - 之前错了: [what today showed was wrong] | 没有
 - 阈值变化: [id]: 旧值 → 新值, 原因 | 没有
 
-## 来源
+## 未来风险事件
+| 日期 时间 ET | 事件 | 坏结果阈值 | 坏结果可能性 | 窗口 | 9:30后? | 论点 id |
+
+## 什么会证明我错了
+| id | 指标 | 阈值 | 当前值 (as-of ET) | 状态 | 距离 | 下次检查 YYYY-MM-DD | 论点 id |
+(状态: 已触发 | 未触发)
+
+## 附录
+
+### 其他理由
+- [id] | [驱动] | 强度 弱 | [one line: the argument and its figure] | [why it is not in the main body]
+(at most 5 lines; 没有 if none)
+
+### 已查的驱动
+- [驱动]: [id of the argument above or below] | 查了, 没有足够理由: [one line]
+(one line for each of the six 驱动 that has no argument in the main body, and one for 其他 if you looked outside the obvious places)
+
+### 补充事实
+- [指标]: [值+单位] | [as-of, ET] | [类型] | [来源] | [论点 id]
+
+### 论点强度
+- 最弱的一环: [argument id and why]
+- 没查到或没法核实: [list] | 没有
+
+### 来源
 [one line: English-language links, separated by " ; "]
 
 Status: complete
@@ -96,29 +111,33 @@ Fixed scales. Use these words exactly, and no numbers, in 判断, 把握, 影响
 - 影响 (how much one argument alone could move the S&P 500, over its 窗口): `很小` | `较小` | `中等` | `较大` | `很大`
 - 可能性 (how likely the event's bad result is): `几乎不会` | `不太可能` | `有可能` | `很可能` | `几乎肯定`
 
-You argue the bearish side, but 判断 is your honest view: if the evidence does not support your side for a window, say so with the word that fits. 判断 is not the 好 / 一般 / 差 rating and not a buy or sell call; only the Long-term US Market Outlook gives those.
+判断 is not the 好 / 一般 / 差 rating and not a buy or sell call; only the Long-term US Market Outlook gives those.
 
 What goes in each part:
 
-- **核心论点**: your own subjective view, not a calculation. 判断 and 把握 each take one word from the fixed scales below, used exactly as written. Do not give probabilities, index levels or ranges of moves here. Give 短期 and 长期 separately, so a reader can see where the case is stronger.
-- **看空理由**: the core section. Check the six 驱动 in the template, and also look on purpose outside the obvious places (use `其他`). Strongest first. The 影响 of each argument stands alone and overlaps with the others: do not add them up. Always fill 已定价 and 未定价 separately; an argument with nothing in 未定价 is weak, and 强度 must say so.
+- **核心论点**: your own subjective view, not a calculation. 论述 is the part most readers will take: write it first and write it as a connected account (this, so that, which feeds that), not a list. 判断 and 把握 each take one word from the fixed scales, used exactly as written. Do not give probabilities, index levels or ranges of moves anywhere. Give 短期 and 长期 separately, so a reader can see where the case is stronger.
+- **看空理由**: the core section. At most 3 arguments, the ones that matter most to the S&P 500. Do not spend a block on an argument you rate 弱; one line in 其他理由 is enough. Check the six 驱动 before you choose (also look on purpose outside the obvious places, using `其他`), and record every driver you looked at but did not choose in 已查的驱动. Always fill 已定价 and 未定价 separately; an argument with nothing in 未定价 is weak. The 影响 of each argument stands alone and overlaps with the others: do not add them up. Use 联系 to say how the arguments affect each other, so the reader does not have to connect them.
+- **与上一份报告相比**: lead with 真正变了的. If nothing real changed, say 没有变化; do not invent change. Keep each argument's `id` from the previous report when it is the same argument, so a reader can follow it from day to day. Never renumber. Give a new argument a new id (short, English, lowercase with hyphens, e.g. `fed-hikes`, `ai-capex-peak`).
 - **未来风险事件**: dated events ahead that could confirm the case. Mark every event after 9:30 on D in 9:30后?, because the Long-term US Market Outlook does not see it.
 - **什么会证明我错了**: each row is one number or one event, with a threshold and a dated next check. 状态 is 已触发 or 未触发; for 未触发 write the distance in 距离, in the unit of the metric.
-- **与上一份报告相比**: keep each argument's `id` from the previous report when it is the same argument, so a reader can follow it from day to day. Never renumber. Give a new argument a new id (short, English, lowercase with hyphens, e.g. `fed-hikes`, `ai-capex-peak`).
+- **附录**: nothing in it is needed to understand the main body. Put evidence here instead of lengthening a block.
 
 ## Rules
 
+- **Advocate, not hedge**: pick the arguments that make your side strongest, even where the other side has a good answer; 最强反驳 and 回应 show that answer. Do not pad the main body with weak arguments to look thorough. A 判断 hedged towards 中性 helps no one: use 中性 only when your own best honest case does not move you off neutral. Do not copy the consensus view, and do not lead with the same data that every other report leads with: look for what your side can see that others pass over.
+- **Direction check**: before an argument rests on a figure or a report, say in one line what the source says and check its direction (up or down, who is buying and who is selling, who is asking and who is answering). If the meaning is unclear, write 没法确定 and do not build on it. A figure read the wrong way is worse than a missing one.
+- **No made-up precision**: your own forecasts are never numbers: no probabilities, no index levels, no ranges of moves; use the fixed scales. Facts stay as numbers with their source (a close, a yield, a CME FedWatch probability). Your own calculations are allowed only when marked 我方计算 with their inputs, and they are evidence, not a forecast.
 - **Writing for a machine reader**:
-  - One fact per line. Each figure carries: value, unit, as-of date and time (ET, `YYYY-MM-DD HH:MM`), type (收盘 / 盘前 / 盘中 / 期货 / 共识 / 官员言论 / 我方计算 / 估计), and source. Type matters: never let an after-hours, pre-market or futures level read as a close.
-  - Keep facts, reasoning and estimates apart. Facts go in 事实. Reasoning goes in 已定价 / 未定价 / 回应. Your own numbers are marked 估计 or 我方计算, with the inputs shown.
-  - Numbers: Arabic numerals, signed (`+3.19%`, `−11bp`), with the unit written each time (`%`, `bp`, `个百分点`, `$`, `倍`). Dates are `YYYY-MM-DD`; times are 24-hour ET. Your own forecasts are never numbers: no probabilities, no index levels, no ranges of moves; use the fixed scales. Facts stay as numbers with their source (a close, a yield, a CME FedWatch probability).
-  - One name for one thing, every time (for example always `10 年期收益率`, never `10Y`, `TNX` and `长债` for the same thing). Name a metric the same way in 事实, 未来风险事件 and 什么会证明我错了, so a reader can match them.
+  - One fact per line. Each figure carries: value, unit, as-of date and time (ET, `YYYY-MM-DD HH:MM`), type (收盘 / 盘前 / 盘中 / 期货 / 共识 / 官员言论 / 我方计算), and source. Type matters: never let an after-hours, pre-market or futures level read as a close.
+  - Keep facts, reasoning and judgement apart. Facts go in 关键事实 and 补充事实. Reasoning goes in 已定价 / 未定价 / 回应. Judgement uses the fixed scales.
+  - Numbers: Arabic numerals, signed (`+3.19%`, `−11bp`), with the unit written each time (`%`, `bp`, `个百分点`, `$`, `倍`). Dates are `YYYY-MM-DD`; times are 24-hour ET.
+  - One name for one thing, every time (for example always `10 年期收益率`, never `10Y`, `TNX` and `长债` for the same thing). Name a metric the same way in every field, so a reader can match them.
   - Each block stands alone. Do not point to other places by position (`上文`, `如前所述`, `见下`); use the argument id, and repeat the figure you need.
-  - No filler, no rhetoric, no metaphors, no hedging words in place of a number. Do not explain ordinary market terms. Define a term only if you coined it, and do it once, in the line where it first appears.
+  - No filler, no rhetoric, no metaphors, no hedging words in place of a judgement. Do not explain ordinary market terms. Define a term only if you coined it, once, where it first appears.
   - Do not use bold or any other emphasis inside blocks. Structure carries the emphasis: order (strongest first) and the 强度 field.
 - **Language**: write in Chinese. Keep market and financial terms in English, and keep tickers and company names as they are. Field labels stay as in the template. These Instructions stay in English.
 - **Sources**: English-language sources only, except Jin10 items from Will's FinancialMarketNews GitHub repo. Label every figure with the date of the data itself. If something cannot be found, write 没查到 in the field; never guess.
-- **Length**: at most 8 arguments in 看空理由; if more qualify, keep the strongest 8. Every line carries a fact, a number or a judgement. Do not repeat the US final report: take only the figure you need and label it.
+- **Length**: the main body is about one page. At most 3 arguments in 看空理由, at most 5 lines in 其他理由. 附录 has no limit, but every line carries a fact or a judgement. Do not repeat the US final report: take only the figure you need and label it.
 - **Time**: the Long-term US Market Outlook run (S8) starts at 9:30am on D and reads this file. Write 核心论点 and 看空理由 first. If the rest will not be done by 9:15am on D, push what you have, marked `Status: incomplete - still writing`, then finish and push again.
 - **Thresholds**: when a threshold from your previous report changes, write the old value, the new value and the reason in 与上一份报告相比. Never change one only to keep the case alive.
 - **Files**: write only your own file, and commit and push only it. A rerun replaces the file only with a complete result or a newer reading.
