@@ -174,4 +174,77 @@
 - 回应: 交付延迟推迟收入, 不减少大型云公司订单; 这条只抵消一个有日期的风险, 不是上涨动力, 所以强度为弱, 幅度上限从 +1% 降到 +0.5%。
 - 相对上一份: 减弱
 
-Status: incomplete - still writing
+## 未来催化剂
+(D 为周日, 美股休市; 下列事件都在 2026-12-20 09:30 ET 之后。概率为我方 2026-12-20 09:10 ET 的估计。)
+
+| 日期 时间 ET | 事件 | 好结果阈值 | 好结果概率(估计) | 窗口 | 9:30后? | 论点 id |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-20 18:00 | 股指期货和原油期货开盘, 第一次定价周末霍尔木兹和红海消息 | Brent 2 月合约低于 $90.02 (2026-12-18 结算) | 50% | 短期 | 是 | hormuz-easing |
+| 2026-12-21 开盘前 | S&P 500 和 Nasdaq-100 指数调整生效 | 2026-12-21 收盘 S&P 500 ≥ 7,301.33 | 50% | 短期 | 是 | flows-rebalance |
+| 2026-12-21 (FRED 更新时间约 11:25) | 2026-12-18 FRED high yield 利差公布 | high yield 利差 < 3.70% | 65% | 短期 | 是 | credit-easing |
+| 2026-12-21 至 2026-12-24 | 期权到期后第一周, JPMorgan 估计约 $140B 调仓买盘执行 | 2026-12-24 收盘 S&P 500 > 7,196.60 且 VIX < 18 | 60% | 短期 | 是 | flows-rebalance |
+| 2026-12-22 10:00 | Conference Board 12 月消费者信心 (预期 102.0, 前值 103.3) | ≥ 102.0 | 50% | 短期 | 是 | recession-overpriced |
+| 2026-12-22 盘前 | Paychex 财报 (预期 EPS $1.28, 收入 $1.62B) | EPS ≥ $1.28 且不下调全年指引 | 60% | 两者 | 是 | recession-overpriced |
+| 2026-12-22 或 2026-12-23 (Axios 称周二, 金十日程称周三) | 以色列总理 Eisenkot 与 Trump 海湖庄园会晤 | 不宣布恢复对伊朗打击; Brent 结算 < $90 | 45% | 两者 | 是 | hormuz-easing |
+| 2026-12-23 08:30 | 11 月 PCE (预期整体环比 0.0%, 核心环比 +0.2%, 核心同比 3.3%) | 核心 PCE 环比 ≤ +0.2% 且核心同比 ≤ 3.3% | 55% | 短期 | 是 | pce-cooling |
+| 2026-12-23 08:30 | 初请失业金 (预期 187,000)、第三季度 GDP 第三次估计 (预期 4.3%)、11 月耐用品 | 初请 < 210,000 | 80% | 两者 | 是 | recession-overpriced |
+| 2026-12-24 至 2027-01-05 | Santa Claus rally 期间 (2026-12-24 13:00 提前收盘, 2026-12-25 和 2027-01-01 休市) | 期间 S&P 500 收涨 | 70% | 短期 | 是 | flows-rebalance |
+| 2026-12-30 | FOMC 2026-12 会议纪要 | 没有多数官员支持 2027-03 前加息 50bp 的表述 | 45% | 短期 | 是 | pce-cooling |
+| 2027-01-01 | Trump 对加拿大汽车 50% 关税期限 | 期限前达成协议或推迟 | 65% | 短期 | 是 | chip-policy |
+| 2027-01-04 10:00 和 2027-01-06 10:00 | 12 月 ISM 制造业 (第 1 个工作日) 和 ISM 服务业 (第 3 个工作日) | 两项不同时 < 50 | 60% | 两者 | 是 | recession-overpriced |
+| 2027-01-08 08:30 | 12 月非农 (日期来自 BofA, 经 US 日报) | 非农 ≥ +50,000 | 65% | 两者 | 是 | recession-overpriced |
+| 2027-01-08 | FactSet Earnings Insight 下一版 | CY2027 盈利增长共识 ≥ 16.0% | 65% | 长期 | 是 | ai-cash-demand, valuation |
+| 2027-01-10 | 中美关税休战到期 | 美方正式确认延期 | 85% | 短期 | 是 | chip-policy |
+| 2027-01-13 08:30 | 12 月 CPI (日期来自 BofA, 经 US 日报) | 核心 CPI 环比 ≤ +0.2% | 40% | 两者 | 是 | pce-cooling |
+| 2027-01-14 起 | 大银行 Q4 财报 (日期来自 BofA, 经 US 日报) | 不上调贷款损失拨备指引, 不报告 AI 相关信贷损失 | 60% | 长期 | 是 | credit-easing, recession-overpriced |
+| 2027-01-19 | Entity List 在途货物宽限期结束 | Nvidia 不下调指引, 不披露 material 收入影响 | 75% | 短期 | 是 | chip-policy |
+| 2027-01-26 至 2027-01-27 | FOMC | 加 25bp 且声明不暗示 3 月继续加息 | 25% | 长期 | 是 | pce-cooling |
+| 2027-01 下旬 (具体日期没查到) | Microsoft、Alphabet、Meta、Amazon Q4 财报 | 没有一家下调 2027 年 capex | 75% | 长期 | 是 | ai-cash-demand |
+| 2027-01-29 前 | Nvidia 董事会接受参议院银行委员会问询 | 没有对 Nvidia 公司或员工的起诉 | 70% | 短期 | 是 | chip-policy |
+
+## 论点强度
+- 等级: 中
+- 理由:
+  - 长期 (6 个月) 为中: forward P/E 约 17.1 倍, 低于 10 年均值 19.1; FactSet 2026-12-18 完整版确认 CY2027 盈利增长 16.4%、Q4 EPS 自 2026-09-30 上调 1.1%, 盈利端没有下修; 56% 的基金经理预计大型云公司削减 capex, 仓位已偏悲观; 股市隐含衰退概率约 46%, 高于经济学家约 26%。这些不需要 Fed 转向, 只需要盈利不大幅下修、信用不恶化。
+  - 短期 (1 个月) 偏低: 三天 +5.9% 已拿走"最坏情况被排除"的大部分收益, 本周约九成涨幅来自估值扩张 (US 日报); 剩下的短期理由 (credit-easing, flows-rebalance, pce-cooling, hormuz-easing) 都是"可能"; 利率一侧几乎确定在窗口内施压 (2027-01 加息概率 82.7%, 10 年期收益率 4.979% 离 5% 约 2.1bp)。
+  - 我方计算的期望值 (按中点和概率加权): 短期 0.53 × (+4.5%) + 0.47 × (−5.5%) ≈ −0.2%; 长期 0.62 × (+11.5%) + 0.38 × (−11%) ≈ +3.0%。短期期望值接近零, 长期为正。
+  - 周末新信息好坏相抵: 信用补到 2026-12-18 数据 (好), 霍尔木兹和伊朗产能的官员言论 (好, 未证实); Entity List 扩大 (坏, 上一份漏看), OpenAI 融资门槛提高 (坏), 胡塞武装威胁沙特红海港口 (坏), 加拿大汽车 50% 关税威胁 (坏)。净效果不足以改变概率, 所以短期 53% 和长期 62% 不变。
+- 最弱的一环: hormuz-easing。唯一依据是官员言论, Rubio 的"恢复约 80%"与 UKMTO 七天 174 次、比战前低约 80% 的数据不一致, 伊朗革命卫队否认, 2026-12-20 08:03 Basra 转运区又有油轮遭袭。若 2026-12-20 18:00 ET 原油期货开盘上涨, 这条当天就失效。短期理由中 pce-cooling 也弱: Fed 官员口径偏鹰, 两个核心 PCE 共识 3.3% 和 3.4% 不一致。
+- 没查到或没法核实: 2026-12-18 FRED high yield 利差 (2026-12-21 公布); 2026-12-18 的 CDS; JPMorgan 46% 衰退概率的英文原文 (只有 Jin10); Rubio 霍尔木兹说法和伊朗石油部长说法的英文来源 (只有 Jin10); Goldman Sachs 油轮运力 5% 的原文; Meta token 预算和 OpenAI 融资收紧的 FT 原文 (只有 Jin10 转述); Amazon–STMicroelectronics 激光器采购的公司公告; 以色列总理会晤的确切日期 (2026-12-22 或 2026-12-23); 2027-01 大型云公司财报日期; 周末股指期货和原油报价 (2026-12-20 18:00 ET 前没有交易); Nvidia 对 Entity List 扩大的回应和收入影响。
+
+## 什么会证明我错了
+| id | 指标 | 阈值 | 当前值 (as-of ET) | 状态 | 距离 | 下次检查 YYYY-MM-DD | 论点 id |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| w-10y | 10 年期收益率 | 连续 3 个交易日收盘 ≥ 5.0% | 4.979% (2026-12-18 收盘), 连续 0/3 日 | 未触发 | 2.1bp | 2026-12-21 | valuation, pce-cooling |
+| w-erp | 盈利收益率减 10 年期收益率 | < 0.5 个百分点 | 0.85 个百分点 (2026-12-18, 我方计算) | 未触发 | 0.35 个百分点 | 2026-12-21 | valuation |
+| w-pce-headline | 11 月整体 PCE 环比 | ≥ +0.3% | 预期 0.0% (2026-12-18 共识) | 未触发 | 0.3 个百分点 | 2026-12-23 | pce-cooling |
+| w-pce-core | 11 月核心 PCE 环比 | ≥ +0.4% | 预期 +0.2% (2026-12-18 共识) | 未触发 | 0.2 个百分点 | 2026-12-23 | pce-cooling |
+| w-ppi-core | 11 月 core PPI 环比 | ≥ +0.4% | 已在 2026-12-15 触发 (之前报告记录) | 已触发 | 没有 | 2027-01-14 (12 月 PPI, 日期没查到, 估计) | pce-cooling |
+| w-claims | 初请失业金 | 连续 2 周 ≥ 230,000 | 181,000 (截至 2026-12-12 的一周) | 未触发 | 49,000 | 2026-12-23 | recession-overpriced |
+| w-payrolls | 12 月非农 | < 0 (负增长) | 没查到 (11 月值本次没有重新核对) | 未触发 | 没查到 | 2027-01-08 | recession-overpriced |
+| w-retail | 12 月零售总额环比 | < −0.5% | 0% (11 月) | 未触发 | 0.5 个百分点 | 2027-01-15 (日期没查到, 估计) | recession-overpriced |
+| w-hy-short | FRED high yield 利差 | 截至 2027-01-20, 连续 3 个读数 ≥ 4.20% | 3.71% (2026-12-17), 连续 0/3 | 未触发 | 0.49 个百分点 | 2026-12-21 | credit-easing |
+| w-hy-long | FRED high yield 利差 | 连续 4 周周末读数 > 4.50% | 3.71% (2026-12-17), 连续 0/4 周 | 未触发 | 0.79 个百分点 | 2026-12-21 | credit-easing, ai-cash-demand |
+| w-cds-crwv | CoreWeave 5 年期 CDS | ≥ 1,300bp | 1,180bp (2026-12-17) | 未触发 | 120bp | 2026-12-21 | credit-easing |
+| w-eps-2027 | CY2027 S&P 500 盈利增长共识 (FactSet) | < 8% | 16.4% (2026-12-18) | 未触发 | 8.4 个百分点 | 2027-01-08 | ai-cash-demand, valuation |
+| w-capex | 大型云公司 2027 年 capex 指引 | 任一家下调 | 没有下调 (2026-12-19) | 未触发 | 没有 | 2027-01-28 (财报季, 日期没查到, 估计) | ai-cash-demand |
+| w-orcl-guide | Oracle 云收入增长指引 | 下调 | 没有下调 (FY2027 指引) | 未触发 | 没有 | 2027-03-10 (Oracle 第三财季财报, 日期没查到, 估计) | ai-cash-demand |
+| w-orcl-capex | Oracle 全年 capex 指引 | 上调 (高于 FY2027 $90B–95B) | $90B–95B | 未触发 | 没有 | 2027-03-10 (日期没查到, 估计) | credit-easing |
+| w-brent | Brent 结算 (近月合约) | ≥ $95 | $90.02 (2026-12-18 结算, 2 月合约) | 未触发 | $4.98 | 2026-12-21 | hormuz-easing, pce-cooling |
+| w-truce | 中美关税休战 | 2027-01-10 前美方未确认延期, 或之后关税恢复加码 | 中方 2026-12-18 称将落实延期; 美方未确认 | 未触发 | 21 天 (到 2027-01-10) | 2027-01-10 | chip-policy |
+| w-nvda | 美国对 Nvidia 公司或员工的起诉 | 正式起诉 | 没有 (2026-12-19) | 未触发 | 没有 | 2027-01-29 | chip-policy, ai-cash-demand |
+| w-flows | S&P 500 收盘 | 2026-12-24 收盘 < 7,196.60 | 7,301.33 (2026-12-18 收盘) | 未触发 | −1.43% | 2026-12-24 | flows-rebalance |
+| w-vix | VIX 收盘 | ≥ 23 | 17.39 (2026-12-18 收盘) | 未触发 | 5.61 点 | 2026-12-21 | flows-rebalance, credit-easing |
+| w-cook | Fed 理事 Cook | 被正式解雇且 30 年期收益率当天升 ≥ 10bp | 未解雇; 30 年期收益率 5.375% (2026-12-18 收盘) | 未触发 | 没有 | 2026-12-21 | pce-cooling, valuation |
+
+## 与上一份报告相比
+- 新增论点: hormuz-easing (Rubio 2026-12-19 称霍尔木兹恢复约 80%, 伊朗石油部长 2026-12-20 称损失产能 80% 以上 48 小时内恢复, 财政部解除 6 家公司和 9 艘油轮制裁; 均在 2026-12-18 收盘后)
+- 删除或减弱: tariff-refund 删除 (2026-12-18 以来没有新信息; 新增退款可能超过 $30B, 不到 S&P 500 年度盈利 2%, 单独幅度上限只有 +0.3%, 让位给 hormuz-easing, 保持不超过 8 条); chip-policy 减弱 (Commerce 47 个实体进 Entity List, 幅度上限 +1% → +0.5%)
+- 之前错了: 上一份 chip-policy 写"芯片和中美关系的最坏情况继续后退", 没有看到 2026-12-18 生效的 Entity List 扩大 (47 个实体, 推定拒绝); 实际是口风转软与执法收紧同时发生, 方向不是单纯后退。上一份 credit-easing 把 2026-12-18 信用写成没查到, 实际 2026-12-18 利差继续收窄, CoreWeave 2032 年债两天 −73bp, 好转比上一份写的更广。
+- 阈值变化: 没有 (沿用上一份全部门槛, 数值未改); w-hy-short 窗口终点随 1 个月窗口从 2027-01-19 改为 2027-01-20, 原因: D 后移一天; 新增 w-brent (Brent 结算 ≥ $95, 与 US 日报 政策与地缘 改压制的条件一致) 和 w-erp (盈利收益率减 10 年期收益率 < 0.5 个百分点, 与 US 日报 估值 改压制的条件一致)
+- 其他: valuation 的 forward P/E 从约 17.2 倍改为约 17.1 倍, 是换算基准从 FactSet 2026-12-11 版 (16.6 倍, 7,046.57) 换成 2026-12-18 版 (16.9 倍, 7,196.60), 不是价格变化
+
+## 来源
+[Google Sheet](https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit) ; [FactSet Earnings Insight 2026-12-18](https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf) ; [FactSet CY2027](https://insight.factset.com/sp-500-cy-2027-earnings-preview-analysts-expect-earnings-growth-of-16.4) ; [Micron prepared remarks](https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf) ; [FourWeekMBA (季度 capex)](https://fourweekmba.com/ai-6-of-9-ai-giants-doubled-capex-only-amazon-of-those-is-up/) ; [Broad Spectrum Finance (BofA 调查)](https://broadspectrum.substack.com/p/broad-spectrum-finance-136-three) ; [FRED high yield](https://fred.stlouisfed.org/series/BAMLH0A0HYM2) ; [FRED investment grade](https://fred.stlouisfed.org/series/BAMLC0A0CM) ; [FRED real yield](https://fred.stlouisfed.org/series/DFII10) ; [Credit Bubble Bulletin](https://creditbubblebulletin.blogspot.com/) ; [The Inference (CDS)](https://theinference.org/article/credit-markets-cut-coreweave-s-default-risk-105-basis-points-in-a-day) ; [Reuters 经 Yahoo (Williams)](https://finance.yahoo.com/economy/policy/articles/feds-williams-says-demand-driven-151921453.html) ; [Darden 8-K](https://www.sec.gov/Archives/edgar/data/0000940944/000094094426000079/exhibit991-q2fy27.htm) ; [Carnival 8-K](https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm) ; [Energy News Beat (油价、汽油)](https://energynewsbeat.co/diesel/oil-posts-biggest-weekly-gain-in-two-months-as-iran-and-houthis-widen-attacks-but-u-s-pump-prices-keep-falling/) ; [Gulf News (UKMTO)](https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300) ; [Bloomberg 经 Yahoo (JPMorgan $140B)](https://uk.finance.yahoo.com/news/jpmorgan-strategists-see-140-billion-093251198.html) ; [Reuters 经 WTBX (年底季节性)](https://wtbx.com/2026/12/18/inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/) ; [LPL Research (Santa Claus rally)](https://www.lpl.com/research/blog/will-the-santa-claus-rally-spark-a-bullish-start-to-2026.html) ; [S&P Dow Jones Indices (指数调整)](https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600) ; [TheStreet 经 Yahoo (Nasdaq-100 调整)](https://finance.yahoo.com/technology/ai/articles/cramer-openai-warning-sends-signal-230700805.html) ; [FinanceFeeds (Bitcoin)](https://financefeeds.com/bitcoin-price-47255-saturday-7-percent-jump-in-extreme-fear-bull-51000-bear-43600/) ; [Federal Register Entity List 公告](https://public-inspection.federalregister.gov/2026-26009.pdf) ; [Reuters 经 WHTC (Bessent 和 Lutnick)](https://whtc.com/2026/12/18/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute/) ; [Admiral Markets (FOMC 纪要日期)](https://admiralmarkets.com/analytics/traders-blog/fomc-minutes-preview-30-december-2026) ; US 日报: Reports/2026-12-20/US Market Report.md ; Jin10: Drafts/2026-12-20/News Summary.md 和 Drafts/2026-12-20/News Summary - Morning.md
+
+Status: complete
