@@ -53,9 +53,9 @@ The account starts on 2026-12-10.
 ## Suggestions
 
 - **No selling, ever.** Never suggest a sale; what is bought stays in the account.
-- At most one suggestion per day: 建议买入 $X (saying how much comes from cash and how much from bonds), or 建议不买. No suggestion on a day the US market is closed.
+- At most one suggestion per day: 建议买入 $X (saying how much comes from cash and how much from bonds), or 建议不买.
 - A suggestion is not yet a buy. Nothing is bought until Will writes a row in the `Log`. When he does, the sheet prices it at the S&P 500 close on D.
-- Write or replace D's page only before 16:00 ET on D. Never change a past page.
+- Never change a past page.
 - The record uses the index price and ignores dividends. When you decide, still count them.
 
 ## Ledger
