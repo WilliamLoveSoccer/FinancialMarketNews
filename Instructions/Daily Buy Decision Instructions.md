@@ -1,6 +1,6 @@
 # Daily Buy Decision — Instructions
 
-Two runs a day follow this page, on D, the day of the decision, both starting at 9:30am ET. Each writes one buy or no-buy suggestion for the same account. The run rules (commit, reruns) are in `Instructions/Market Run Rules Instructions.md`.
+Two runs a day follow this page, on D, the day of the decision, both starting at 9:30am ET. Each writes one buy or no-buy suggestion for the same account. The run rules (commit) are in `Instructions/Market Run Rules Instructions.md`.
 
 | Run | Step | Model | Starts | Writes |
 | --- | --- | --- | --- | --- |
@@ -10,7 +10,7 @@ Two runs a day follow this page, on D, the day of the decision, both starting at
 The two runs are independent on purpose, so Will can compare two views. They use the same inputs and this same page, and **never read each other's file** or any `Long-term US Market Outlook*.md` file. Which run you are is in your prompt. Each run writes only its own file and does not mention the other run.
 
 - **Output**: in English.
-- **Past pages are never rewritten.** A re-run replaces D's page and starts with a short **Re-run note**: what the replaced page suggested, what changed since (inputs or reasoning), and why. If the inputs did not change, keep its amounts unless you show that it got a fact wrong.
+- **Every run is a fresh run.** If D's page is already there, do not read it or mention it: write yours from today's inputs and replace it. Never change a page for an earlier day.
 - **Last line of the file**: `Status: complete` or `Status: incomplete - <reason>`.
 
 ## The decision
@@ -39,7 +39,7 @@ How you decide is up to you, from a **macro view**: where growth, jobs, inflatio
 
 Context:
 
-- **Macro only.** No technical analysis: no chart patterns, moving averages, RSI or support and resistance levels, and no reasoning from recent price moves (how far it is from a high, how much it rose in three days). The price is context, not a reason.
+- **Macro only.** No technical analysis: no chart patterns, moving averages, RSI or support and resistance levels. The price is context, not a reason.
 - **No home-made calculations.** Do not build valuation or break-even arithmetic (earnings yield against the bond yield, break-even P/E, wait lines, price targets from scenarios). Quote a reported figure (for example a forward P/E from FactSet) with its date where it matters, and reason in words.
 - **No made-up odds.** Never give a probability or confidence of your own as a number or share; say how strong a view is in words (high / medium / low). Do not use the analysts' probabilities or expected values as evidence.
 
@@ -82,14 +82,13 @@ The reports are inputs, not conclusions: use them for facts, and say where you r
 | Bullish Research Analyst Report (today) | `Drafts/[D]/Bullish Research Analyst Report.md` |
 | Bearish Research Analyst Report (today) | `Drafts/[D]/Bearish Research Analyst Report.md` |
 | Morning news summary (today) | `Drafts/[D]/News Summary - Morning.md` |
-| Your newest complete page | The latest `Reports/*/Daily Buy Decision - [your run].md` ending with `Status: complete` (for the Will run, older `Daily Buy Decision.md` pages are also its own): what you suggested and the targets you named. Nothing in it binds you |
+| Your newest complete page before D | The latest `Reports/*/Daily Buy Decision - [your run].md` before D, ending with `Status: complete` (for the Will run, older `Daily Buy Decision.md` pages are also its own): what you suggested and the targets you named. Nothing in it binds you |
 | Your pages from about one and three months before D | For the Forecast check |
 
 ## The page
 
 Every figure has an as-of time, written short (for example 8:30 or 12/15 8:30). **No source names or links in sections 1–4**: they go in Sources in the appendix. Only a doubtful source is named in the text, where the doubt matters. Title the file `# Daily Buy Decision - [YouJu or Will] - [D]`. Sections, in this order:
 
-0. **Re-run note**: only on a re-run.
 1. **Suggestion**: Buy $X (cash $A, bonds $B) or No buy, with its share of the money still available (cash plus bonds), so Will can follow at a different size. One line on the main reason. Nothing else.
 2. **Account**: from the ledger, saying which close it uses: cash available, bond balance, market value of the holding, total value and return, and whether the last suggestion was carried out. Today's suggestion is not counted.
 3. **Analysis**: the most important part of the page. Numbers are evidence for a point, never the point: do not list data without saying what it means.
