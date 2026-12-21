@@ -1,7 +1,7 @@
 # Bearish Research Analyst Report - 2026-12-21
 
 - Date D: 2026-12-21
-- Written at: 2026-12-21 09:10 ET
+- Written at: 2026-12-21 09:04 ET
 - Missing inputs: None. Google Sheet read at 2026-12-21 09:03 ET: S&P 500, Nasdaq, NVDA, ORCL, SOXQ still carry 2026-12-18 tradetimes (2026-12-18 closes); 10-year yield (TNX), VIX and DXY carry 2026-12-21 pre-market tradetimes and are not closes. S&P 500 futures level Not found; only the move (+0.5%, Jin10 2026-12-21 06:47).
 - Previous report: Drafts/2026-12-20/Bearish Research Analyst Report.md
 
@@ -62,7 +62,7 @@
 - Versus previous: Stronger
 
 ## Changes Since Previous Report
-- What really changed: 10-year yield trades at 5.007% pre-market (2026-12-21 07:45), above 5.00% for the first time in this series ; weekend Middle East strikes traded and oil fell (Brent 89.53, −1%, 2026-12-21 02:03, Jin10 preliminary; Jizan port "运营未受影响", Saudi Press Agency via Jin10 2026-12-21) ; AI funding stress spread to Nscale, the New York Fed review and new-issue concessions
+- What really changed: 10-year yield trades at 5.007% pre-market (2026-12-21 07:45), back above 5.00% for the first time since the 2026-12-08 close of 5.004% and +16.8bp from the 2026-12-15 close of 4.839% ; weekend Middle East strikes traded and oil fell (Brent 89.53, −1%, 2026-12-21 02:03, Jin10 preliminary; Jizan port "运营未受影响", Saudi Press Agency via Jin10 2026-12-21) ; AI funding stress spread to Nscale, the New York Fed review and new-issue concessions
 - New arguments: None (credit-ai-funding moved from Other Arguments to the main body)
 - Dropped or weakened: oil-hormuz Moderate → Weak, moved to Other Arguments (weekend strikes did not move oil up) ; credit-ai-funding Weak → Moderate (three new sources on funding stress, still no spread confirmation)
 - Earlier errors: oil-hormuz said the weekend strikes were not yet traded and implied upside for Brent; futures opened with WTI −0.7% and Brent −1%, so the market did not price them as a supply loss
@@ -107,4 +107,63 @@
 
 ## Appendix
 
-Status: incomplete - still writing
+### Other Arguments
+- oil-hormuz | Policy and geopolitics | Evidence strength Weak | Houthis hit Jizan port (one dead) after declaring all Saudi Red Sea ports targets; two more ships hit in Hormuz and a tanker 8 nautical miles north of Sohar, Oman (UKMTO via Jin10, 2026-12-21 06:49); Brent February $89.53 (2026-12-21 02:03, intraday, Jin10 preliminary) | weekend strikes traded and oil fell; Saudi Press Agency says Jizan "港口运营未受影响"; Goldman sees an oil surplus of about 0.8 mb/d in early December
+- positioning-unwind | Valuation and sentiment | Evidence strength Weak | three-day +5.9% is the largest since 2025-04; fund manager cash 3.5% (BofA sell-signal zone); Anthropic joins the Nasdaq-100 today with about $18.7B of passive buying (Jin10 2026-12-21 05:20) and up to 15.2B lock-up shares may unlock within a year; year-end rebalancing buying ends by 2026-12-31 | no independent trigger; year-end seasonality (average +1.2% since 1950) and S&P 500 futures +0.5% (2026-12-21 06:47) work against it
+- fed-independence | Policy and geopolitics | Evidence strength Weak | Trump again asks for rate cuts of 3 percentage points; White House report on firing Cook is imminent; Hassett says Trump will decide on Cook (Jin10 2026-12-21) | Supreme Court in 2026-06 required cause and a hearing, so removal is slow; Warsh is signalling hikes, so the Fed is not yielding
+- ai-policy-regulation | Policy and geopolitics | Evidence strength Weak | Senate unanimously passed the chip export-control package (S.6088), now in the House; China's foreign ministry promises "坚决措施" (Jin10 2026-12-21 02:29); EU says Nvidia may not close the Hugging Face deal before approval (Jin10 2026-12-21 05:54) | divided government and executive branch leaning to loosening; Hugging Face deal is small for Nvidia
+- other-tails | Other: tariffs, FX, cyber, AI safety | Evidence strength Weak | 50% tariff on Canadian cars deadline 2027-01-01; USD/JPY 161.67; Nadella warns AI lowers the cost of cyberattacks; OpenAI reports goal drift in internal model "EIM1" (Jin10 2026-12-20 18:05); a former Norway fund chief urges cutting US assets | all tail risks without a dated trigger
+
+### Drivers Checked
+- Inflation and economic data: fed-hikes (core PCE consensus 3.3% y/y; November CFNAI −0.15, prior revised to 0, Jin10 2026-12-21 08:30); slower growth hurts equities only alongside hikes, so it is not argued separately
+- Valuation and sentiment: positioning-unwind (Other Arguments); the valuation part is inside fed-hikes as the 0.82 percentage point cushion
+- Policy and geopolitics: oil-hormuz, fed-independence, ai-policy-regulation (Other Arguments)
+- Other: other-tails (Other Arguments); also checked the shelved bank liquidity rule reform (Jin10 2026-12-21 06:06): it removes a possible source of Treasury demand, but no date or size, Checked, not enough to argue; Treasury returns trailing cash by the most in over 40 years (Jin10 2026-12-21 01:28): supports fed-hikes, no separate argument
+
+### Additional Facts
+- S&P 500: 7,301.33, +1.46% | 2026-12-18 16:40 tradetime | Close | Google Sheet read 2026-12-21 09:03 ET | all
+- S&P 500 futures: +0.5%, at a session high | 2026-12-21 06:47 | Futures | Jin10 (code/data/jin10/2026-12-21.md) | all
+- Nasdaq: 24,888.18, +1.92% | 2026-12-18 17:15 tradetime | Close | Google Sheet | ai-earnings-concentration
+- VIX: 17.38, −0.06% | 2026-12-21 07:47 tradetime | Pre-market | Google Sheet (2026-12-18 close 17.39) | positioning-unwind
+- 10-year yield: 5.007%, +0.56% | 2026-12-21 07:45 tradetime | Pre-market | Google Sheet TNX 50.07 ÷ 10 | fed-hikes
+- 10-year yield closes: 5.004% (2026-12-08), 4.839% (2026-12-15), 4.979% (2026-12-18) | Close | Data Snapshots 2026-12-09, 2026-12-16, 2026-12-21 | fed-hikes
+- DXY: 106.18, −0.24% | 2026-12-21 08:46 tradetime | Pre-market | Google Sheet | fed-hikes
+- NVDA: $141.22 | 2026-12-18 16:00 tradetime | Close | Google Sheet | ai-earnings-concentration
+- ORCL: $120.46 (2026-12-18 close); pre-market about +5.8% | 2026-12-21 04:39 | Pre-market | Jin10 | credit-ai-funding
+- SOXQ: 80.34 | 2026-12-18 16:00 | Close | Data Snapshot 2026-12-21 (the sheet now shows 80.25 with the same tradetime; Unclear, not used) | ai-earnings-concentration
+- Probability of a 25bp hike at the 2027-01 FOMC: 83.8%; 50bp cumulative by 2027-03: 58.1% | 2026-12-20 17:15 | Futures | CME FedWatch via Jin10, via US Market Report 2026-12-21 | fed-hikes
+- Second source for the 2027-01 hike probability: "nearly an 83%" | 2026-12-20 18:06 | Futures | CNBC via US Market Report 2026-12-21 | fed-hikes
+- Fed funds target range: 4.00%–4.25% | since 2026-12-09 | Official remark | Reuters via Hawaii Tribune-Herald | fed-hikes
+- Danske Bank expects Fed hikes in 2027-01 and 2027-03: "我们预计美联储将在明年1月和3月连续加息两次" | 2026-12-21 02:38 | Consensus | Jin10 (code/data/jin10/2026-12-21.md; reading: two hikes, slightly faster than market) | fed-hikes
+- MUFG expects the last Fed hike in 2027-03 | 2026-12-21 06:34 | Consensus | Jin10 | fed-hikes
+- UBS expects the 10-year yield to settle in 4.50%–5.00% | 2026-12-21 01:24 | Consensus | Jin10 | fed-hikes
+- 2-year yield: 4.822%; 30-year yield: 5.375% | 2026-12-18 | Close | TheStreet Pro (via previous report) | fed-hikes
+- 10-year real yield: 2.86% | 2026-12-17 | Close | FRED DFII10 | fed-hikes
+- Forward P/E: 16.9x at the 2026-12-17 close of 7,196.60; 17.15x at the 2026-12-18 close (Own calculation) | 2026-12-18 | Consensus | FactSet Earnings Insight | fed-hikes
+- Forward P/E 5-year average 19.7x, 10-year average 19.1x | 2026-12-18 | Consensus | FactSet | fed-hikes
+- November core PCE consensus: +0.2% m/m, 3.3% y/y | 2026-12-18 | Consensus | Reuters poll (via US Market Report) | fed-hikes
+- CY2027 earnings growth, Magnificent 7 versus other 493: 14.0% versus 17.3% | 2026-12-18 | Consensus | FactSet | ai-earnings-concentration
+- Average analyst overestimate of full-year EPS: 5.9% (2001–2025) | 2026-12-04 | Consensus | FactSet | ai-earnings-concentration
+- Fund managers expecting a hyperscaler capex cut within 6 months: 56% | 2026-12 | Consensus | BofA survey | ai-earnings-concentration
+- Omdia 2027 DRAM average price forecast: +40.9% (September forecast +31.5%), peak in 2027 | 2026-12-21 00:43 | Consensus | Jin10 | ai-earnings-concentration
+- Argus cuts Micron target $1,500 → $1,200 | 2026-12-21 07:40 | Consensus | Jin10 | ai-earnings-concentration
+- Nscale: over $103B of contracts, under 1% of target capacity built by 2026-08; Anthropic committed $45B over six years for phase one and may exit if delivery is late | 2026-12-21 02:41 | Official remark | Jin10 citing FT | credit-ai-funding
+- OpenAI chip-backed loan terms cut from 5 years to as short as 3 years | 2026-12-20 | Official remark | FT via US Market Report 2026-12-21 | credit-ai-funding
+- High-yield spread (OAS): 3.71% | 2026-12-17 | Close | FRED BAMLH0A0HYM2 (2026-12-18 value Not found) | credit-ai-funding
+- Oracle 5-year CDS: 373bp | 2026-12-16 | Close | Reuters via bdnews24 | credit-ai-funding
+- Global 2027 debt issuance estimate: $22T, a record | 2026-12-21 04:26 | Consensus | Jin10 | credit-ai-funding
+- Amazon signs a 20-year purchase of 1,900 MW from Vistra's Beaver Valley plant | 2026-12-21 05:03 | Official remark | Jin10 | credit-ai-funding (objection)
+- WTI: $80.85, −1.00% | 2026-12-20 19:48 | Futures | Jin10 preliminary | oil-hormuz
+- Brent February: $89.53, −1% (2026-12-18 settlement $90.02) | 2026-12-21 02:03 | Futures | Jin10 preliminary | oil-hormuz
+- Goldman oil balance: surplus about 1.3 mb/d in October, near balance in November, about 0.8 mb/d in early December | 2026-12-21 06:50 | Consensus | Jin10 | oil-hormuz
+- Jizan port: one worker dead, limited fire, "港口运营未受影响" | 2026-12-21 03:31 | Official remark | Saudi Press Agency via Jin10 | oil-hormuz
+- USD/JPY: 161.67 | 2026-12-18 16:10 | Close | Jin10 | other-tails
+
+### Evidence Strength
+- Weakest link: credit-ai-funding rests on Jin10 relays of FT, Semafor and a Goldman/J.P. Morgan view, with no move in the high-yield spread (3.71%, 2026-12-17); ai-earnings-concentration still has no index-level earnings cut (cy27-growth Triggered); fed-hikes and ai-earnings-concentration pull against each other (one needs a strong economy, the other weaker AI spending), so a long-term fall needs both in sequence.
+- Not found or not verifiable: S&P 500 futures level this morning ; FRED high-yield spread for 2026-12-18 ; English originals of the FT Nscale report, the Semafor New York Fed review and the Goldman/J.P. Morgan new-issue concession note ; FedWatch update after 2026-12-20 17:15 ; Saudi confirmation of the East-West pipeline pumping station No. 5 claim ; current J.P. Morgan and Jefferies 2027 EPS growth forecasts
+
+### Sources
+[Google Sheet](https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit) ; [FactSet Earnings Insight 2026-12-18](https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf) ; [FactSet CY2027](https://insight.factset.com/sp-500-cy-2027-earnings-preview-analysts-expect-earnings-growth-of-16.4) ; [FactSet EPS overestimate](https://insight.factset.com/are-industry-analysts-overestimating-sp-500-eps-for-2027) ; [Reuters via Yahoo (Williams)](https://finance.yahoo.com/economy/policy/articles/feds-williams-says-demand-driven-151921453.html) ; [Reuters via Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com/2026/12/18/nation-world-news/fed-officials-united-on-inflation-fight-but-keeping-rate-view-cards-close/) ; [FRED DFII10](https://fred.stlouisfed.org/series/DFII10) ; [FRED BAMLH0A0HYM2](https://fred.stlouisfed.org/series/BAMLH0A0HYM2) ; [The Circuitry (Brent settlement)](https://thecircuitry.to/article/brent-settles-at-9002-and-wti-at-8125-on-a-6-weekly-gain-mxtia3p6) ; [Reuters via bdnews24 (OpenAI)](https://bdnews24.com/business/cb24aso1ae) ; [Broad Spectrum Finance (BofA survey)](https://broadspectrum.substack.com/p/broad-spectrum-finance-136-three) ; [Jin10 2026-12-21](https://github.com/WilliamLoveSoccer/FinancialMarketNews/blob/main/code/data/jin10/2026-12-21.md) ; [Jin10 2026-12-20](https://github.com/WilliamLoveSoccer/FinancialMarketNews/blob/main/code/data/jin10/2026-12-20.md)
+
+Status: complete
