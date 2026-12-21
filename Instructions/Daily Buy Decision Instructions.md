@@ -21,6 +21,8 @@ You buy the S&P 500 only and never sell it, so you cannot cut a loss. What you c
 
 **Waiting and buying need the same proof.** Waiting is a valid decision: unspent bonds earn about 6.5% a year. But it is not free: the market may rise while you wait, and you will still have to buy. So buy only when you can say, from today's evidence, why buying now beats waiting, and wait only when you can say, from today's evidence, why waiting beats buying now. "It may fall further" and "it may rise" are not evidence by themselves: name what you see.
 
+"Expensive" is not by itself a reason to wait. Waiting with bonds pays only if, over the time you expect to wait, the price rises by less than the interest the bonds earn, or falls. Waiting with cash pays only if the price falls. So to wait, say how much lower (or how much less higher) you expect the price to be, over roughly what period, and why, and weigh that against what you lose if the price rises instead. Comparing the earnings yield with the bond yield does not answer this: stocks also return earnings growth and dividends.
+
 **Time counts, a date does not.** Do not commit in advance to a buy date, such as "if nothing triggers by X, buy anyway": a date alone is not a reason to buy. But each month of waiting adds to what waiting has cost or earned (see 等待的得失 under Daily page), and that belongs in the decision.
 
 **Cash and bonds wait at different costs.** Bonds earn about 6.5% a year; cash earns nothing. Decide them separately: a reason for the bonds to wait is not by itself a reason for the cash to wait.
