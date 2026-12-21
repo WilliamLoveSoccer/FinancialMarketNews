@@ -1,170 +1,137 @@
 # Daily Buy Decision - YouJu - 2026-12-20
 
-Decision time: 2026-12-20 (Sunday) 9:30 ET. The US market was closed, so every price is the 12/18 close. Nothing published after 9:30 is used.
+> 提醒：两份分析师报告写于 12/20 15:57 和 16:05，晚于 9:30。我只用其中 9:30 前已有的事实，它们引用的 9:30 后的消息都没有用。
 
-## 1. Suggestion
+## 1. 建议
 
-**No buy** (cash $0, bonds $0; 0% of the $102,678 still available).
+**No buy**（现金 $0，债券 $0；占可用资金 $102,678 的 0%）。主要理由：我在等两个具体的东西：周末中东消息在 12/21 的第一次定价，以及 12/23 8:30 的 11 月核心 PCE。三天涨了 5.9%，涨幅几乎全来自估值，收益率又接近 5%，现在买不如等这两件事落地。
 
-Main reason: the weekend Middle East news and Wednesday's inflation data are both still unpriced, and rates can only surprise the wrong way before then. Waiting for them costs very little.
+## 2. 账户
 
-## 2. Account
+数字来自 ledger（`Log`、`Dashboard`、`Daily` 三个 tab，12/21 00:3x ET 只读）。用的是 `Daily` 表 12/20 那一行，市值按 **12/18 收盘 7,301.33**（12/19、12/20 休市，没有新收盘）。`Dashboard` 已经是 12/21 的数（多一天债券利息），不用它的余额。
 
-From the ledger (`Log`, `Dashboard`, `Daily`), read 12/21 00:09 ET. I use the `Daily` row for 12/20, valued at the **12/18 close of 7,301.33**. The `Dashboard` already shows 12/21, so I did not use its balances.
+- 可用现金：$2,500
+- 债券余额：$100,178（12/20）
+- 可用合计（现金 + 债券）：$102,678
+- 持仓：27.7778 units，市值约 $202,815（12/18 收盘）
+- 总资产：$305,493；投入 $302,500；回报 **+0.99%**
+- 待定价买入：$0。`Log` 没有任何一行：开户以来没有买过。
+- 上次建议执行了吗：我最近一份完整页面（12/19）因为休市没有给建议，`Log` 也没有买入，两者一致。
 
-- **Cash available:** $2,500
-- **Bonds:** $100,178.22 (interest earned since 12/10: $178.22, about 6.5% a year)
-- **Available to spend (cash + bonds):** $102,678
-- **Holding:** 27.7778 units (the opening $200,000, average cost 7,200), worth $202,815 at 7,301.33
-- **Total value:** $305,493. Money put in: $302,500. **Return: +0.99%.**
-- **Buys waiting for a closing price:** none. `Log` has no rows: nothing has been bought since 12/10.
-- **Was the last suggestion carried out?** My last complete page (12/19) made no suggestion because the market was closed. It leaned toward waiting. No buy was made, which fits.
+今天的建议不计入以上数字。
 
-About 66% of the account is already in the S&P 500. The rest, $102,678, is my only edge over the twin.
+## 3. 分析
 
-## 3. Analysis
+### 3.1 宏观判断
 
-### 3.1 Macro view
+**下个月（到 2027-01-20 左右）**
 
-#### Next month (to about 1/20)
+**我预计：区间震荡，下行风险大于上行。大致在 12/15 低点（约 6,900）和 10/6 高点（7,819）之间，月底比现在高的可能不大。把握：低到中。**
 
-**A range, staying within a few percent of 7,300, with more risk of a dip in early January than of a breakout. Confidence: low.**
+- **为什么：**
+  - 12/15 到 12/18 涨了 5.9%（12/18 收盘），但利润预期几乎没动。涨幅主要是估值回升，而 10 年期收益率同期没有下降（4.979%，12/18），1 月加息仍是市场的基本假设。
+  - 还没进价格的有两类事：一是周末的中东升级（胡塞武装把沙特红海港口列为目标，12/20 凌晨吉达一家燃气公司被确认遭袭，12/20 8:46 伊拉克外海一艘油轮被击中），原油和股指期货 12/20 18:00 才开盘；二是 1 月的一串硬数据：12/23 核心 PCE、1/8 非农、1/13 CPI、1/27 FOMC。
+  - 年底资金流（再平衡、节日季节性）对 12/31 前的价格有支撑，但它是机械性的，1 月初就结束。
+  - 这一个月我认为**空头的理由更强**：它靠的是有日期的发布和可以核对的利率数字；多头自己对一个月的把握也写的是"不太确定"，他的短期理由（信用确认）还在等 12/21 的官方读数。
+- **主要驱动：**
+  - **加息预期还会往上走，不会往下走。** 我的看法：核心 PCE 预期是环比 +0.2%、同比 3.3%（12/18），而 3.3% 是四舍五入勉强得来的，稍高一点就是 3.4%。官员们（Williams、Goolsbee、Hammack，12/17–18）都在讲需求和 AI 投资推高通胀。市场已经定价 1 月加息，但没定价"3 月再加、2027 年加三次"。效果：利空。把握：数字可以核对（预期、收益率），"会往上走"是我的判断。
+  - **估值已经没有缓冲。** 我的看法：共识 forward P/E 16.9 倍（12/17 收盘价），低于自己的 5 年和 10 年均值，但对国债已经不便宜；当日报告算出的股票收益率比 10 年期只高不到 1 个百分点，三天少了约三分之一。在这个位置，一个偏热的通胀数就足以让涨幅回吐。效果：利空。把握：P/E 是公布的数；"足以回吐"是判断。
+  - **油价是通胀的变数。** 我的看法：Brent 12/18 结算 $90.02，本周 +6.19%，还没交易周末的港口威胁和油轮遇袭。汽油价格还在降（$3.35，12/19），但这是滞后，原油的涨幅会在 1 月传到 CPI。只要没有被证实的港口或管线停运，影响有限；一旦有，就会和加息叠加。效果：利空，幅度小到中。把握：结算价可查；停运与否目前只有威胁和单方说法。
+  - **信用在变好，这是最大的反方向力量。** 我的看法：high yield 利差 12/17 降到 3.71%，12/18 另一口径继续收窄；最弱的 AI 借款人债券也在涨。如果 12/21 的官方读数低于 3.70% 并且守住，说明下跌风险比我想的小。效果：利多。把握：数字可查，但 12/18 的官方读数还没出。
 
-**Why.** The next month is all about rates. A January hike is already priced: about 83–85% (12/18). That means data in line with forecasts helps little, while a hot reading hurts twice. It would push the 10-year yield (4.979%, 12/18) over 5%, and it would squeeze a multiple that just jumped. The release dates are fixed: core PCE on 12/23 (forecast 3.3% y/y, +0.2% m/m), FOMC minutes on 12/30, payrolls on 1/8, CPI on 1/13. Oil was rising before the weekend: Brent settled at $90.02 on 12/18, up 6.2% on the week. Gasoline has not caught up yet (down 8.5 cents on the week to 12/19). So January's inflation data are more likely to disappoint than December's.
+**未来三个月（到 2027-03 下旬）**
 
-Against that, year-end flows and seasonal buying usually hold up the last two weeks of December. Credit is still improving.
+**我预计：大致区间，中途有一次有意义的回调（从高位回落 5% 以上）的风险不小；三个月后点位和现在相差不大。把握：低。**
 
-For this window **the bearish case is stronger**. Its main argument rests on prices and dates anyone can check. The bullish case admits its own short-term confidence is low, and its credit argument is partly priced already: the 12/18 rally came after the 12/17 spread narrowing.
+- **为什么（只写和一个月不同的部分）：**
+  - 三个月里多了两件决定性的事：1 月下旬起大型云公司公布 2027 年 capex 指引，以及 1 月和 3 月两次 FOMC。
+  - 利润端是真实的支撑：CY2027 盈利增长共识 16.4%（12/18），Q4 EPS 自 9/30 以来上调 1.1%，分析师没有下修。这是多头最硬的证据，所以我不预期深跌。
+  - 但这份增长很集中：去掉 Nvidia 和 Micron 只有 9.5%（12/18）。最大的 AI 买家融资在变难（12/20 早间报道贷款机构收紧 OpenAI 芯片抵押贷款）。
+  - 三个月我认为**两边差不多**：多头赢在利润，空头赢在利率。利率不停，估值就上不去；利润不降，价格就跌不深。所以是区间。
+- **主要驱动：**
+  - **加息持续到 3 月。** 我的看法：如果 1/13 CPI 也偏热，3 月加息会被定价，这是三个月内最可能触发回调的事。效果：利空。把握：判断为主，日期确定。
+  - **云公司不砍 capex。** 我的看法：大型云公司最近一季 capex 同比翻倍（截至 9/30），基金经理却越来越多预期会砍。1 月底如果没人砍，仓位会被迫回补。效果：利多。把握：capex 数字可查；"没人砍"是判断。
+  - **集中度风险。** 我的看法：指数增长近一半压在两家公司上，任何一家的指引或出口问题（12/18 新增 47 个实体进出口管制名单）都会放大成指数问题。效果：利空，尾部风险。把握：集中度数字可查，触发时间不确定。
 
-**Driving forces**
+### 3.2 买还是等
 
-- **Rates: the next surprise is more likely hawkish than dovish, and the multiple has no room for it.**
-  - *My view:* The 12/15–12/18 rally (+5.9%) came almost all from a higher multiple. Profit forecasts barely moved, and the 10-year yield rose 9.6bp on the week. Fed speakers on 12/17–12/18 linked AI construction to demand-driven inflation. That argues for more hikes, not fewer. The market prices about two hikes in 2027, not three.
-  - *Effect:* bearish.
-  - *Confidence:* medium. The hike pricing, the yields and the release dates can be checked. That a hot print is more likely than a soft one is my judgment, based on oil and on what Fed speakers said.
-- **Oil and the Gulf: the weekend made things worse, and none of it is priced yet.**
-  - *My view:* Since the 12/18 close the Houthis have named all Saudi Red Sea ports as targets. The Saudi-led coalition confirmed a drone hit on a Jeddah gas company (12/20 03:05). Two tankers were reportedly hit by drones at Basra (12/20 08:03). Those Red Sea ports are Saudi Arabia's way around Hormuz. On the other side, the US says Hormuz traffic is about 80% restored, and Iran says lost capacity returns within 48 hours. Both claims are contested. Futures do not trade until Sunday 18:00. The risk is in headline inflation more than in earnings.
-  - *Effect:* bearish, small unless an export outlet is confirmed shut.
-  - *Confidence:* low to medium. The Jeddah strike is confirmed. Most of the rest is claims from one side.
-- **Year-end flows: they support the index until about 12/31, then stop.**
-  - *My view:* Index rebalancing (effective 12/21 before the open) and year-end buying set a floor for the next two weeks. They do not change the January picture.
-  - *Effect:* bullish to 12/31, neutral after.
-  - *Confidence:* medium on direction, low on size.
+**现在买的最强理由：**
 
-#### Next three months (to about 3/20)
+1. 利润没有被下修，信用在改善；如果 12/21 信用读数确认、12/23 PCE 符合预期，年底季节性可能把指数推回 7,400 以上，等待会错过。
+2. 指数仍比 10/6 高点低 6.6%（12/18），不是在高点买。
+3. 现金 $2,500 一分利息都没有，等待本身有成本。
 
-**A modest rise from 7,301, likely after a dip in January. Confidence: low to medium.**
+**等待的最强理由：**
 
-**Why (what differs from the month).** In this window earnings and AI spending matter more than rates. A January hike will be priced and done by 1/27. Q4 earnings and the big cloud companies' 2027 capex plans arrive in late January. Every check so far says profits are holding:
+1. 这次反弹几乎全是估值，而利率在上、加息在前。估值扩张遇上偏热通胀数，最容易回吐。
+2. 有日期很近的明确事件：周末消息 12/21 定价，核心 PCE 12/23 出。等三个交易日的代价很小，信息却多很多。
+3. 我已经持有约三分之二的股票；手里没花的钱是我唯一的优势，应该留给真正的回调，而不是追三天 5.9% 的反弹。
 
-- Q4 EPS forecasts are up 1.1% since 9/30. In a typical year they fall.
-- The 2027 growth forecast is 16.4% and has not been cut.
-- The high-yield spread fell from 3.89% to 3.71% (12/16 to 12/17).
-- The forward P/E is 16.9 (12/18 report, priced at the 12/17 close), below its 5-year average of 19.7.
+**哪边更强：等待更强，把握中等。** 和共识的不同：分析师和市场多把年底看成季节性上涨窗口；我认为季节性是真的，但幅度小，而 1 月的利率风险更大，所以等待的预期收益更高。和多头的不同：他把信用改善当成短期支撑，我同意方向，但认为它防的是深跌，不足以支撑在估值扩张之后加码。
 
-For this window **the bullish case is stronger**. The bearish long-term case needs higher rates to choke AI funding and then force profit cuts. Its author admits no link in that chain has shown up in hard data yet, and that its two main arguments pull against each other.
+### 3.3 现金和债券
 
-**Driving forces**
+- **现金 $2,500：等，目标是 12/23 8:30 的核心 PCE。** 如果核心环比 ≤ +0.2% 且同比 ≤ 3.3%，而且周末消息没有让油价大涨，就在 12/23 收盘用这 $2,500 买入；如果偏热（环比 ≥ +0.3% 或同比 ≥ 3.4%），留着等回调，1/1 还会再到 $5,000。
+- **债券 $100,178：等，目标是一次由利率引起的回调，时间在 12/23 到 1 月底之间。** 触发事件是偏热的 PCE 或 1/13 CPI、10 年期收在 5% 以上、或 1/27 FOMC 暗示 3 月再加息。如果指数回吐大部分 12/15–12/18 的涨幅（回到 7,000 左右或以下），我会开始用债券分批买，第一步约 $15,000–$20,000，其余留给更深的跌幅。如果到 1/13 CPI 之后这些都没发生、通胀数据温和、信用继续改善，等待的理由就不成立了，我会开始小步用债券买入。债券每年约 6.5%，等一个月的代价不大。
+- **上次的目标：** 12/19 那页因休市没给建议，只列了周一要看的事（周日晚间油价和期货的反应、12/21 官方 high yield 利差、Cook 是否被解雇、指数调整当天能否守住）。截至 12/20 9:30，这些都还没发生，理由仍然成立。
 
-- **AI capex guidance in late January will confirm the 2027 profit plan, not cut it.**
-  - *My view:* The cloud companies' latest capex was up 80–120% y/y (quarter to 9/30), and 2027 memory supply is sold out. A cut by one of them is what fund managers fear: 56% expected one in the December survey. That fear is not what the companies are saying. The weak spots are at the end of the chain: lenders are tightening chip-backed loans to the largest private AI buyer (reported 12/20 06:08).
-  - *Effect:* bullish.
-  - *Confidence:* medium. Forecasts and capex can be checked. Whether guidance holds is my judgment.
-- **Concentration: about 42% of 2027 growth comes from two chip companies.**
-  - *My view:* Excluding Nvidia and Micron, 2027 growth is 9.5%. A stumble at either one moves the whole index forecast. This is the main thing that could turn my three-month view.
-  - *Effect:* bearish risk.
-  - *Confidence:* high that the concentration is real; low on timing.
-- **Rates keep a lid on the multiple even if profits deliver.**
-  - *My view:* With the 10-year near 5% and the real yield at 2.86% (12/17), profit growth has to do the work. Expect a slow grind up, not a quick recovery to the October high (7,818.93).
-  - *Effect:* caps the upside.
-  - *Confidence:* medium.
+## 4. 什么会改变决定
 
-### 3.2 Buy or wait
+9:30 后今天没有美国数据（周日）。原油和股指期货 12/20 18:00 开盘，那是第一次定价周末消息。
 
-**Strongest case for buying now**
+**会让我买（或买更多）：**
 
-- My three-month view is a modest rise. If that is right, every week the cash waits it earns nothing and falls behind the twin.
-- Profits and credit are both improving, so a fall would need a new shock, not just a mood change. The twin bought on 12/10 at 7,046.57, so every rise that I miss counts against me.
-- The last two weeks of December usually hold up, so waiting for a cheaper price before January may not pay.
+- 12/23 8:30 核心 PCE 环比 ≤ +0.2% 且同比 ≤ 3.3%：买入现金 $2,500。
+- 12/21 公布的 12/18 官方 high yield 利差低于 3.70%，并在下一个读数守住：信用确认，减少对深跌的担心。
+- 指数回吐大部分三天涨幅（7,000 左右或以下），而利润预期没有下修：开始用债券分批买。
+- 1 月加息预期明显降温（市场定价从"几乎确定"变成"不到六成"），或 10 年期连续收在 4.70% 以下：等待的理由消失，开始买。
+- 1 月下旬大型云公司没有下调 2027 年 capex：三个月看法转向偏多，加大买入。
 
-**Strongest case for waiting**
+**会让我继续等或等更久：**
 
-- Information that will exist by the time a buy can happen is missing now. A buy suggested today cannot fill before the Monday 12/21 close. By then the oil and futures reopen (Sunday 18:00) and the 12/18 spread reading will be known, and none of it is visible to me at 9:30 Sunday.
-- The risks ahead are lopsided and dated: 12/23 PCE, 1/13 CPI, then the 1/27 FOMC. With a hike priced, the market gains little if the data come in line and loses if they run hot, and the 12/15–12/18 rally used up the margin.
-- Bonds earn about 6.5% a year while they wait, so a few weeks of patience costs little.
+- 核心 PCE 环比 ≥ +0.3% 或同比 ≥ 3.4%（12/23）。
+- 10 年期收盘在 5.00% 以上（下一次：12/21）。
+- Brent 结算在 $95 以上，或沙特红海港口、东西管线被证实停运。
+- VIX 回到 23 以上，但指数还没明显下跌：先等跌幅出来。
+- 12/30 FOMC 纪要显示多数官员支持 2027 年加两次以上；1/13 CPI 核心环比 ≥ +0.3%。
 
-**Which side wins.** Waiting, with **medium** strength through 12/23 and **low** strength beyond mid-January. The case for waiting is about timing, not about the direction. I do not expect a bear market. I expect a chance to buy cheaper in the next four to six weeks, and a clear set of dates when that chance either comes or does not.
+**接下来的日程：** 12/21 FRED 利差、指数调整生效；12/22 10:00 消费者信心（预期 102.0）；12/22 或 12/23 以色列总理见 Trump（日期报道不一致）；12/23 8:30 PCE、Q3 GDP 第三次估计（预期 4.3%）、初请，10:00 新屋销售；12/24 13:00 提前收盘；12/25 休市；1/1 每月 $5,000 现金到账、加拿大汽车关税期限；1/8 非农；1/13 CPI；1/14 起银行财报；1/26–27 FOMC。
 
-**Where I differ from the consensus.** The consensus treats the January hike as the last big rate risk. I think the risk is a third 2027 hike, driven by oil and AI-driven demand, which is not priced. I also differ from the bearish analyst on the long term: earnings risk is concentrated, but I see no sign of it breaking before the late-January guidance.
+## 5. 附录
 
-### 3.3 Cash and bonds
+### 预测核对
 
-- **Cash $2,500: wait.** Target: the 12/23 core PCE and the first oil pricing after the weekend. If core PCE is at or below +0.2% m/m and 3.3% y/y, and Brent is below $95, buy the full $2,500 on my next trading-day page after 12/23. If PCE runs hot, hold it for a January dip, and add the $5,000 that arrives 1/1.
-- **Bonds $100,178: wait.** The bonds are for a fall, and they earn about 6.5% while they wait. Targets:
-  - **A fall driven by rates (late December to mid-January).** Trigger: a hot 12/23 PCE or 1/13 CPI pushes the 10-year above 5% and the index drops toward its 12/15 level while 2027 profit forecasts hold. Then buy about $25,000 from bonds. Buy about $25,000 more if the fall goes on toward 10% below the October high with profits still intact. Keep at least $50,000 in bonds for a deeper fall.
-  - **If the fall does not come by the late-January cloud earnings:** if the guidance holds and the index has not dipped, the reason to wait is used up. Then I start buying from bonds in steps of about $20,000.
-  - **If the data come in soft:** if 12/23 PCE and 1/13 CPI are both benign and the 10-year falls back below about 4.8%, the rate risk is smaller and I buy a first $15,000–$20,000 without waiting for a fall.
-- **Targets from my last page (12/19):**
-  - The Sunday oil and futures reaction, the 12/18 spread reading (out 12/21), the Cook news and the index-rebalance day: all were still ahead at 9:30 today. They are not resolved, and the reason to wait stands.
-  - 12/23 PCE: still ahead.
+还没有约一个月前（11/20 左右）和三个月前（9/20 左右）的 YouJu 页面。最早的一页是 12/18 的收盘后测试页（未完成），所以暂时没有可以核对的预测。
 
-## 4. What would change the decision
+### 读了什么
 
-**Buy more or sooner:**
+- **US Market Report（12/20，写于 12/19 18:46）：** 休市，S&P 500 停在 7,301.33；信用好转、利润预期稳，但红海威胁升级、芯片出口收紧；市场是反弹后的中性。完整。
+- **多头报告（12/20 15:57）：** 一个月偏多、不太确定；六个月偏多、比较确定。依据是利润没下修、信用好转、股票定价了过多衰退。写于 9:30 后。
+- **空头报告（12/20 16:05）：** 一个月偏空、不太确定；六个月偏空、不太确定。依据是持续加息而股票对国债缓冲只剩约 0.85 个百分点、2027 增长集中在两家公司、油价。写于 9:30 后。
+- **早间新闻摘要（12/20，窗口到 8:30）：** 完整；另外我看了金十 8:30–9:30 的条目（UKMTO 油轮遇袭、吉赞警报、伊朗计划替代出口路线），9:30 后的条目没有用。
+- **我最近一份完整页面：** 12/19（休市，不给建议，倾向等待）。
+- **没有用的 9:30 后信息：** 两份分析师报告里的参议院出口管制法案（10:33）、伊朗称两艘油轮触雷（11:55）、胡塞称袭击东西管线泵站（12:57）、伊朗政府停工（14:08）；市场数据表里 12/21 00:06 的美元指数读数。
+- **价格：** 全部是 12/18 收盘（市场数据表 12/21 00:3x 读，S&P 500、VIX、10 年期、NVDA、ORCL 都和 12/20 快照一致），没有替换任何数字；没有盘中价。
+- **核对过的数字：** CY2027 增长 16.4%、去掉 Nvidia 和 Micron 9.5%（FactSet CY2027 页面）；核心 PCE 预期环比 +0.2%、同比 3.3%（Trading Economics、Wells Fargo 经 FXStreet，两家都在 12/18 发布）。forward P/E 16.9 倍的 FactSet 12/18 PDF 我打不开，沿用当日报告和两份分析师报告一致的读数。
+- **有疑问的来源：** high yield 利差的 Credit Bubble Bulletin 口径没写指数名，只看方向；周末中东袭击多为单方说法；以色列总理见 Trump 的日期（12/22 或 12/23）两处报道不一致。
+- **一处说明：** 12/19 页面写债券约 6% 一年；ledger 实际按约 6.5% 计息（每天约 $17.8），本页按 6.5%。
 
-- 12/23 08:30: core PCE at or below +0.2% m/m and 3.3% y/y, and jobless claims below 210,000. Then buy the $2,500 cash and consider a first bond step.
-- The high-yield spread below 3.70% for two readings in a row (first one out 12/21). Credit would then be confirming.
-- Brent back below $85, or Gulf export routes confirmed working.
-- A fall of about 5% from the 12/18 close on rate fear while 2027 profit forecasts hold. Then buy about $25,000 from bonds (see 3.3).
-- Late January: cloud companies keep or raise 2027 capex. If no dip has come by then, start buying bonds in steps.
+### 来源
 
-**Buy less or later:**
-
-- The Sunday 18:00 reopen: Brent more than about 3% above $90.02, or a Saudi Red Sea port or the East-West pipeline confirmed shut. A Brent settle at or above $95 means waiting longer, even for the cash.
-- The 10-year yield closing above 5% for several days, or core PCE at or above +0.3% m/m or above 3.4% y/y (12/23). Then the wait continues, and I look for a lower entry before using the bonds.
-- 12/30 FOMC minutes showing most officials favor two or more hikes in 2027.
-- Any cloud company cutting 2027 capex, or the 2027 growth forecast falling below about 14% (next report 1/8). That would weaken my three-month view itself, and I would buy smaller steps even after a fall.
-- Formal removal of Fed Governor Cook with a sharp jump in long-term yields.
-
-**Pending after 9:30 today:** no US releases (Sunday). Equity and oil futures reopen 18:00 ET. Next releases: Conference Board confidence on 12/22 at 10:00, then PCE, GDP, claims and durable goods on 12/23 at 08:30.
-
-## 5. Appendix
-
-### Forecast check
-
-There are no pages from one or three months ago to check. My first page was 12/18, a test run after the close marked incomplete. My 12/19 page made no forecast because the market was closed. This page is my first stated one-month and three-month view. Check it around 1/20 and 3/20.
-
-### What was read
-
-- **US Market Report (12/20, written 12/19 18:46, complete):** neutral after the rally. Earnings are steady and credit is improving. The Red Sea threat is worse and chip export controls are tighter. Its one correction (the 47-entity export list) is followed here.
-- **Bullish analyst (12/20, complete):** leaning bullish for both one and six months; most sure about six. Rests on unrevised earnings, improving credit and recession being overpriced.
-- **Bearish analyst (12/20, complete):** leaning bearish for both, not very sure. Rests on Fed hikes against a thin cushion, AI profit concentration and oil.
-- **Morning news summary (12/20, window to 08:30, complete):** the Jeddah strike confirmed by the coalition, the Basra tanker attacks, the Rubio and Iran claims on Hormuz, the FT report on OpenAI lending, and next week's calendar.
-- **My last complete page:** 12/19 (no suggestion; leaned toward waiting).
-- **Written after 9:30:** both analyst reports were rewritten at about 16:00 ET on 12/20, after my decision time. I set aside the items they cite from after 9:30: the Senate export-control bill (10:33), the IRGC claim of mine strikes (11:55), the Houthi claim on pipeline pump station 5 (12:57) and Iran's office closures (14:08). I used only facts dated before 9:30.
-- **Other later values not used:** the ledger `Dashboard` shows 12/21; I used the 12/20 `Daily` row. The market sheet's DXY row shows 106.3 at 12/20 23:49; I used the 12/18 close of 106.44 from the snapshot. Every other market-sheet row still showed the 12/18 close. No price needed replacing.
-- **Checks:** a second source confirms the core PCE forecast of 3.3% y/y (prior 3.3%). The 82.7% vs 85% January hike figures come from two readings of the same futures-based tool at different times. I could not reopen the FactSet 12/18 PDF: the fetch was refused. The 16.9 forward P/E and 16.4% 2027 growth are as quoted in three of the inputs.
-- **Doubtful sources:** the Iranian mine and tanker claims and the Houthi damage claims are one-sided and not confirmed. The Rubio "80% restored" remark was seen only through a Chinese-language feed.
-- **Disclosure:** I am Claude, made by Anthropic. Anthropic (ANT) news over the weekend played no part in this decision.
-
-### Sources
-
-- [Ledger "Agent Account For Claude"](https://docs.google.com/spreadsheets/d/1CBxr9uaYtTLnvXQ9JTJyKHhwZfEh1DcG7UApSy2Wj10/edit): balances, the empty Log, the 12/20 Daily row
-- [Market sheet "Daily Market Tracker For Claude"](https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit): 12/18 closes (S&P 500, VIX, TNX, DXY)
-- [FactSet Earnings Insight 12/18](https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf): forward P/E 16.9, 5-year average 19.7, Q4 EPS +1.1%, 2027 growth 16.4% and 9.5% excluding Nvidia and Micron (via the inputs)
-- [FactSet CY2027 preview](https://insight.factset.com/sp-500-cy-2027-earnings-preview-analysts-expect-earnings-growth-of-16.4): 2027 growth 16.4%
-- [Forex Fundamentals, core PCE 12/23](https://forexfundamentals.com/economic-calendar/us-core-pce/2026-12-23): core PCE forecast 3.3%, 08:30 ET release
-- [FRED high-yield OAS](https://fred.stlouisfed.org/series/BAMLH0A0HYM2): 3.71% (12/17), 3.89% (12/16)
-- [FRED 10-year real yield](https://fred.stlouisfed.org/series/DFII10): 2.86% (12/17)
-- [Reuters via Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com/2026/12/18/nation-world-news/fed-officials-united-on-inflation-fight-but-keeping-rate-view-cards-close/): policy rate 4.00–4.25%, Fed speakers' tone
-- [Reuters via Yahoo (Williams)](https://finance.yahoo.com/economy/policy/articles/feds-williams-says-demand-driven-151921453.html): demand-driven inflation, higher rates
-- [Energy News Beat](https://energynewsbeat.co/diesel/oil-posts-biggest-weekly-gain-in-two-months-as-iran-and-houthis-widen-attacks-but-u-s-pump-prices-keep-falling/): Brent $90.02, weekly oil gain, gasoline down 8.5 cents
-- [Gulf News (UKMTO)](https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300): Hormuz transits about 80% below pre-war
-- [Reuters via The Irish Times](https://www.irishtimes.com/world/middle-east/2026/12/19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/): Houthi threat to Saudi ports
-- [Broad Spectrum Finance (BofA survey)](https://broadspectrum.substack.com/p/broad-spectrum-finance-136-three): 56% expect a cloud capex cut
-- [FourWeekMBA](https://fourweekmba.com/ai-6-of-9-ai-giants-doubled-capex-only-amazon-of-those-is-up/): cloud capex growth for the quarter to 9/30
-- [Federal Register 2026-26009](https://public-inspection.federalregister.gov/2026-26009.pdf): 47 entities added to the export list
-- Jin10 feed ([12/19](https://github.com/WilliamLoveSoccer/FinancialMarketNews/blob/main/code/data/jin10/2026-12-19.md), [12/20](https://github.com/WilliamLoveSoccer/FinancialMarketNews/blob/main/code/data/jin10/2026-12-20.md)): 12/18 hike odds, Jeddah strike, Basra tankers, Rubio and Iran remarks, FT on OpenAI lending (items before 9:30 only)
-- Inputs: Reports/2026-12-20/US Market Report.md; Drafts/2026-12-20/Bullish Research Analyst Report.md; Drafts/2026-12-20/Bearish Research Analyst Report.md; Drafts/2026-12-20/News Summary - Morning.md; Drafts/2026-12-20/Data Snapshot.md; Reports/2026-12-19/Daily Buy Decision - YouJu.md
+- [Ledger: Agent Account For Claude](https://docs.google.com/spreadsheets/d/1CBxr9uaYtTLnvXQ9JTJyKHhwZfEh1DcG7UApSy2Wj10/edit)：余额、持仓、买入记录
+- [Daily Market Tracker For Claude](https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit)：12/18 收盘价、VIX、10 年期
+- [FactSet CY2027 earnings preview](https://insight.factset.com/sp-500-cy-2027-earnings-preview-analysts-expect-earnings-growth-of-16.4)：CY2027 增长 16.4%、去掉两家 9.5%、利润率
+- [FactSet Earnings Insight 12/18](https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf)：forward P/E 16.9、Q4 EPS 上调（经当日报告，本次未能打开）
+- [Trading Economics week ahead](https://tradingeconomics.com/articles/12182026183700.htm)：核心 PCE 环比 +0.2%、GDP 4.3%
+- [Wells Fargo via FXStreet](https://www.fxstreet.com/analysis/economics-week-ahead-202612181821)：核心 PCE 同比 3.3%（3.34%）
+- [FRED BAMLH0A0HYM2](https://fred.stlouisfed.org/series/BAMLH0A0HYM2)：high yield 利差 3.71%（12/17）
+- [Credit Bubble Bulletin](https://creditbubblebulletin.blogspot.com/)：12/18 利差方向、CoreWeave 和 Oracle 债收益率
+- [Energy News Beat](https://energynewsbeat.co/diesel/oil-posts-biggest-weekly-gain-in-two-months-as-iran-and-houthis-widen-attacks-but-u-s-pump-prices-keep-falling/)：Brent、汽油价格
+- [Reuters via Yahoo (Williams)](https://finance.yahoo.com/economy/policy/articles/feds-williams-says-demand-driven-151921453.html)：Fed 官员口径
+- [Reuters via The Irish Times](https://www.irishtimes.com/world/middle-east/2026/12/19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/)：胡塞威胁沙特港口
+- [Federal Register 2026-26009](https://public-inspection.federalregister.gov/2026-26009.pdf)：47 个实体进入出口管制名单
+- [Broad Spectrum Finance (BofA survey)](https://broadspectrum.substack.com/p/broad-spectrum-finance-136-three)：基金经理预期云公司砍 capex
+- 金十（code/data/jin10/2026-12-20.md，8:30–9:30 条目）：吉达燃气公司遇袭、UKMTO 油轮、OpenAI 融资收紧（转引 FT）
+- 仓库内：Reports/2026-12-20/US Market Report.md；Drafts/2026-12-20/ 两份分析师报告、早间新闻摘要、Data Snapshot；Reports/2026-12-19/Daily Buy Decision - YouJu.md
 
 Status: complete
