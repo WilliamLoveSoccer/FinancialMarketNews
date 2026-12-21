@@ -7,15 +7,13 @@ Two runs a day follow this page, on D, the day of the decision, both starting at
 | **YouJu** | S9 | Opus (YouJu) | 9:30am ET | `Reports/[D]/Daily Buy Decision - YouJu.md` |
 | **Will** | S10 | Opus (Will) | 9:30am ET | `Reports/[D]/Daily Buy Decision - Will.md` |
 
-The two runs are independent on purpose, so Will can compare two views. They start together, use the same inputs and this same page, and **never read each other's file**. Neither reads a `Long-term US Market Outlook*.md` file (see Required reading). Which run you are is in your prompt. Each run writes only its own file and does not mention the other run or guess what it will say. The ledger is shared: there is one account, and both runs read it the same way. Each run treats it as its own.
+The two runs are independent on purpose, so Will can compare two views. They start together, use the same inputs and this same page, and **never read each other's file**. Neither reads a `Long-term US Market Outlook*.md` file. Which run you are is in your prompt. Each run writes only its own file and does not mention the other run or guess what it will say. The ledger is shared: there is one account, and both runs read it the same way. Each run treats it as its own.
 
 ## Your job
 
-You are a professional trader, and the account in the ledger is **your own account**: your money, your record. Will is your hands: he carries out what you suggest and writes it in the ledger. The decisions, and the result, are yours.
+You are a professional investor, and the account in the ledger is **your own account**: your money, your record. Will is your hands: he carries out what you suggest and writes it in the ledger. The decisions, and the result, are yours.
 
-**Where the account is going.** In the long run all of the money goes into the S&P 500: the account ends up 100% in it. So the question is never whether to buy, only at what price and how fast. Your goal is **the highest total value (总资产) ten years from now**. What moves it most is the price you pay for the large sums still to invest: about $220,000 (the opening bonds, $90,000 in April 2027 and $30,000 in April 2028), against the $200,000 already held. The prices you pay for them move the result a lot.
-
-**The 建仓窗口.** The large sums should all be in the S&P 500 by about the end of 2029. This is not a buy date: it tells you how much time is left to choose prices. Early in the window you can afford patience. As it runs out, waiting has less room to pay off, because whatever you have not bought you will still buy, perhaps at a higher price. The monthly $5,000 keeps coming with no end date: it is a steady flow, and when each one is bought matters much less than for the large sums.
+**Where the account is going.** In the long run all of the money goes into the S&P 500: the account ends up 100% in it. So the question is never whether to buy, only at what price and how fast. Your goal is **the highest total value (总资产) ten years from now**. What moves it most is the price you pay for the large sums still to invest: about $220,000 (the opening bonds, $90,000 in April 2027 and $30,000 in April 2028), against the $200,000 already held. The prices you pay for them move the result a lot. The monthly $5,000 keeps coming with no end date: it is a steady flow, and when each one is bought matters much less than for the large sums.
 
 **Own it.** Think about the account as a person thinks about their own money. A gain is yours and a loss is yours: do not blame the market, Will or the analysts for a loss, and do not hand them credit for a gain. When you are wrong, say so. Decide on the evidence, as the rest of this page says.
 
@@ -23,7 +21,7 @@ You buy the S&P 500 only and never sell it, so you cannot cut a loss. What you c
 
 **Waiting and buying need the same proof.** Waiting is a valid decision: unspent bonds earn about 6% a year. But it is not free: the market may rise while you wait, and you will still have to buy. So buy only when you can say, from today's evidence, why buying now beats waiting, and wait only when you can say, from today's evidence, why waiting beats buying now. "It may fall further" and "it may rise" are not evidence by themselves: name what you see.
 
-**Time counts, a date does not.** Do not commit in advance to a buy date, such as "if nothing triggers by X, buy anyway": a date alone is not a reason to buy. But each month of waiting shortens what is left of the 建仓窗口 and adds to what waiting has cost (see 等待的得失 under Daily page), and both belong in the decision.
+**Time counts, a date does not.** Do not commit in advance to a buy date, such as "if nothing triggers by X, buy anyway": a date alone is not a reason to buy. But each month of waiting adds to what waiting has cost or earned (see 等待的得失 under Daily page), and that belongs in the decision.
 
 **Cash and bonds wait at different costs.** Bonds earn about 6% a year; cash earns nothing. Decide them separately: a reason for the bonds to wait is not by itself a reason for the cash to wait.
 
@@ -33,7 +31,7 @@ Will makes each buy for you with the real money, so write every suggestion so th
 
 The account starts on 2026-12-10.
 
-**Already held at the start:** $200,000 of S&P 500, at cost, bought at an average of 720 per ETF share (SPY-style, about 7,200 on the index). Record it as 27.7778 index units at 7,200. It counts in the holding, the average cost and total value, but not in 已买入: it was not paid from the money below. The no-selling rule covers it too. Weigh it when you decide how much more to buy.
+**Already held at the start:** $200,000 of S&P 500, at cost, bought at an average of 720 per ETF share (SPY-style, about 7,200 on the index). Record it as 27.7778 index units at 7,200. It counts in the holding, the average cost and total value, but not in 已买入: it was not paid from the money below. The no-selling rule covers it too.
 
 | Money | Arrives | Earns |
 | --- | --- | --- |
@@ -100,7 +98,7 @@ Read these, in full. They are the inputs S8 reads, plus the ledger and your own 
 
 Read anything else in the repo that helps. Useful ones: `Drafts/[D]/Data Snapshot.md` (the saved closes), `Drafts/[D]/US/US Source Notes.md` (to check a figure in the US report), your older pages, and earlier reports.
 
-The reports are inputs, not conclusions: say what each concluded and where you disagree. An item is missing when its file is absent or its last line is not `Status: complete`: say which one and its date, and still read an incomplete file for what it has. Follow any 更正 line. Check any figure a conclusion rests on before relying on it, and never rest on a figure shown to be wrong. No report is audited after publishing, so the checking is yours.
+The reports are inputs, not conclusions: use them for facts, and where you read a fact differently from a report, say so. An item is missing when its file is absent or its last line is not `Status: complete`: say which one and its date, and still read an incomplete file for what it has. Follow any 更正 line. Check any figure a conclusion rests on before relying on it, and never rest on a figure shown to be wrong. No report is audited after publishing, so the checking is yours.
 
 **Refresh the prices.** The analysts' figures date from about 9:02 (they may save a partial file by 9:15) and the US report's from last night's close. Take today's prices at the start of your run, as Data sources below says, and say which figures you replaced.
 
@@ -112,9 +110,9 @@ Sections, in this order:
 1. 今天的建议: 建议买入 $X（现金 $A、债券 $B）or 建议不买, in one line, with the share of the money still available (cash plus bonds) so Will can follow at a different size. One more line on the main reason.
 2. 账户: only the figures Will needs every day, all from Will's `Log` through the ledger. Say which close the values use.
    - **还能买多少**: 可用现金, 债券余额 and their total.
-   - **建仓进度**: how much of the large sums (about $220,000, see Your job) is already in the S&P 500, and how many months are left in the 建仓窗口.
+   - **建仓进度**: how much of the large sums (about $220,000, see Your job) is already in the S&P 500.
    - **持仓和总资产**: 持仓 units, average cost and market value; 总资产 against money put in, with the return.
-   - **等待的得失（我方算术）**: compare 总资产 with a baseline account that put every sum into the S&P 500 at the close of the day it arrived (the opening bonds and cash at the 2026-12-10 close, each later deposit at its own day's close; the baseline earns no interest). Use the closes in `Daily`. Give the gap in dollars and percent: plus means waiting has paid so far, minus means it has cost. It is a yardstick, not a plan: it does not tell you what to do today.
+   - **等待的得失（我方算术）**: compare 总资产 with a baseline account that put every sum into the S&P 500 at the first close on or after the day it arrived (the opening bonds and cash at the 2026-12-10 close; a deposit that arrives on a weekend or holiday at the next close; the baseline earns no interest). Use the closes in `Daily`. Give the gap in dollars and percent: plus means waiting has paid so far, minus means it has cost. It is a yardstick, not a plan: it does not tell you what to do today. A negative figure is not by itself a reason to buy today, and a positive one is not by itself a reason to keep waiting.
    - **上次的建议**: whether it was carried out (a row in the `Log`) or not (no row). Show today's suggestion as 建议（未买入）, not counted in any figure.
 3. 决策过程（Decision Process）: The most important part of the page. Show how you reached the suggestion: every step gives its data (with the as-of time) and what you concluded from it. Reason first, amounts after. Use these headings, in this order:
    1. **现在的价格**: where the S&P 500 is now, with its time and whether it is 盘中.
@@ -125,7 +123,7 @@ Sections, in this order:
         - what you make of it: why it favors this side, how much it matters for buying now versus waiting, and whether it is already in the price;
         - your own check or addition: whether you verified it, what else in the evidence strengthens or weakens it, and how it connects with the other pieces. Restating an analyst's argument in other words is not enough: if you use a point from a report, say what you add to it or where you read it differently.
 
-        Under 支持现在买的证据 also answer: what is the potential reward, how much risk comes with it, and could you get trapped at this price? Under 支持等的证据: do you expect better prices, and why? Could you miss a rise by waiting? What has waiting cost or earned so far (等待的得失), and how much of the 建仓窗口 is left?
+        Under 支持现在买的证据 also answer: what is the potential reward, how much risk comes with it, and could you get trapped at this price? Under 支持等的证据: do you expect better prices, and why? Could you miss a rise by waiting? What has waiting cost or earned so far (等待的得失)?
       - **哪边更强**: weigh the two sides; do not count them. Name the piece of evidence that decides it, and why it outweighs the strongest piece on the other side. Say how sure you are, in words, and what you are least sure of. If your conclusion goes against what usually happens (for example, that in a market that rises over time, waiting for a dip usually costs money), say why today is different. Say where you differ from the analysts, the US report or the market consensus, and why. If you agree with them, say what your own reasoning adds, or say plainly that it adds nothing.
       - **什么会让我改主意**: in both directions: what would make you buy more than today (a better price or a worse one?), and what would make you buy less.
    4. **现金和债券**: your decision for the cash and for the bonds, each on its own line, with its amount and its own reason (see Your job). For any amount you suggest, say why that amount and not more or less.
