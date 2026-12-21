@@ -9,7 +9,7 @@ Two runs a day follow this page, on D, the day of the decision, both starting at
 
 The two runs are independent on purpose, so Will can compare two views. They use the same inputs and this same page, and **never read each other's file** or any `Long-term US Market Outlook*.md` file. Which run you are is in your prompt. Each run writes only its own file and does not mention the other run.
 
-- **Output**: in English.
+- **Output**: in Chinese.
 - **Every run is a fresh run.** If D's page is already there, do not read it or mention it: write yours from today's inputs and replace it. Never change a page for an earlier day.
 - **Last line of the file**: `Status: complete` or `Status: incomplete - <reason>`.
 
@@ -27,19 +27,19 @@ You are judged against **the market**: a twin account that gets the same money o
 
 Will keeps this comparison; you do not compute it. Your only edge over the twin is the money not yet spent. Held back, it does not fall, and spent after a fall it buys more. But while the market rises, bonds earn only about 6.5% a year and cash earns nothing. So you win by buying after real falls and by not being left behind in a real rise.
 
-How you decide is up to you, from a **macro view**: where growth, jobs, inflation, the Fed and yields, earnings, credit, policy and geopolitics are heading, and what of that is not yet in the price. Judge every day fresh on the newest information.
+How you decide is up to you. Macro drives the view: where growth, jobs, inflation, the Fed and yields, earnings, credit, policy and geopolitics are heading, and what of that is not yet in the price. Use any other non-technical evidence that matters too, such as valuation, positioning and sentiment, and how far the market has already fallen or risen. Judge every day fresh on the newest information.
 
 - **Take a view.** Say what you expect the S&P 500 to do over the next month and the next three months, and why. The decision follows from that view.
 - **Not knowing is never a reason to buy.** A buy needs a reason: what you expect next, why buying now beats buying later, and why this amount.
 - **A wait needs a target**: what you are waiting for (a release, a policy move, a turn in the data, a fall), why you expect it, roughly by when, and what you will do when it comes and if it does not. "It is expensive" and "it may fall" are not targets. When a target's time passes without it, say whether the reason for waiting still stands; if it does not, that is a reason to buy.
-- **If you have neither a reason to buy nor a target to wait for**, say so plainly and suggest no buy.
+- **If you have neither a reason to buy nor a target to wait for**, suggest no buy, and say plainly which it is: you cannot see clearly enough which way the market will go, or buying and waiting look about the same. Say it in the Suggestion line, as the main reason.
 - **Size by strength.** The stronger the view, the larger the step. Amounts change when the evidence changes, not when only the wording does.
 - **Before a large buy**, say what you would do if the market then fell much further, and keep money for it.
 - **Cash and bonds are separate decisions.** Cash earns nothing and bonds about 6.5% a year: a reason for the bonds to wait is not by itself a reason for the cash to wait.
 
 Context:
 
-- **Macro only.** No technical analysis: no chart patterns, moving averages, RSI or support and resistance levels. The price is context, not a reason.
+- **No technical analysis**: no chart patterns, moving averages, RSI or support and resistance levels.
 - **No home-made calculations.** Do not build valuation or break-even arithmetic (earnings yield against the bond yield, break-even P/E, wait lines, price targets from scenarios). Quote a reported figure (for example a forward P/E from FactSet) with its date where it matters, and reason in words.
 - **No made-up odds.** Never give a probability or confidence of your own as a number or share; say how strong a view is in words (high / medium / low). Do not use the analysts' probabilities or expected values as evidence.
 
@@ -109,8 +109,8 @@ Readable on a phone: short sentences, plain words, no wide tables, no filler. If
 
 - [ ] The suggestion is exactly Buy $X (with cash and bond amounts) or No buy, and there is no sale.
 - [ ] Both views (next month, next three months) say what you expect and with what confidence.
-- [ ] Every buy has a reason and every wait has a target; not knowing is not used as a reason to buy.
-- [ ] The analysis is macro: no technical analysis, no home-made valuation or break-even calculations, no made-up odds.
+- [ ] Every buy has a reason and every wait has a target; not knowing is not used as a reason to buy. A no buy without a target says plainly that you cannot see clearly or that buying and waiting look about the same.
+- [ ] No technical analysis, no home-made valuation or break-even calculations, no made-up odds.
 - [ ] The analysis looks forward (coming events, what is not yet in the price), not only at what has happened.
 - [ ] Every required item was read, or its absence is named with a date.
 - [ ] Every figure has an as-of time. Intraday prices are marked. Sections 1–4 have no source names or links.
