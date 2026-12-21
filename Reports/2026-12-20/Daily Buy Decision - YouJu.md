@@ -1,195 +1,273 @@
 # Daily Buy Decision - YouJu - 2026-12-20
 
-## 重跑说明
+## Re-run note
 
-- **被替换的版本**（23:09 ET，commit 9ff6b93）：建议买入 $2,500（现金 $2,500、债券 $0）。债券不动的主要理由：债券约 6.5% 高过 S&P 500 约 5.83% 的 forward earnings yield，所以债券等待"代价低"，留给更低的价格。
-- **这次变了什么**：
-  - **输入没变。** ledger（23:18 ET 重读）、market sheet（仍是 2026-12-18 收盘 7,301.33）、新闻（金十最新一条仍是 22:43 ET）都和上一版一样。我也没找到今晚新的期货点位。
-  - **只有推理变了。** instructions 在 23:11 ET 加了一条："贵"本身不是等的理由；拿 earnings yield 和债券利率比，回答不了该不该等，因为股票还有盈利增长和 dividends。上一版对债券的决定性证据正是这个比较。它确实漏掉了增长：这是我的错，不是规则改了才变错。
-  - 按新规则重算：债券等待要划算，指数在我等的这段时间里涨幅必须低于债券利息。我算出来，未来一年这件事要成立，需要盈利预期被下修到历史平均水平，**同时** forward P/E 还要从 17.15 倍降到约 16.7 倍以下。我有一些证据支持这个方向，但不足以押上全部债券。
-- **结论**：现金不变，仍买 $2,500。债券从 $0 改为 **$25,000**，其余 $75,000 继续等。
+- **Replaced version** (23:16 ET, commit 39c911a): Buy $27,500 (cash $2,500, bonds $25,000). Main reason: at an unchanged P/E, stocks were put at about +9.5% a year after a normal cut to earnings estimates, above the bonds' 6.5%. With rate events close, it bought only a quarter of the bonds.
+- **Inputs: unchanged.** I re-read the ledger at about 23:50 ET and it matches. The market sheet still shows the 2026-12-18 close of 7,301.33; only dxy moved (106.32 at 23:33). Since 23:18 the news has brought nothing in an English source that bears on the S&P 500 (see Appendix).
+- **What changed: the instructions and the reasoning.** The instructions were rewritten at 23:47 ET. I now judge myself against a fully invested twin, give a forecast, and need a thesis for each buy and a target for each wait. That changes how the page is built. It is not new evidence.
+- **An error of fact in the replaced page.** It applied CY2027 earnings growth (16.4%) to the current forward EPS (about $425.8). But that forward EPS already mostly *is* 2027 earnings. The forward EPS a year from now depends on 2028 growth, and I could not find a 2028 consensus. So its "+9.5% a year" figure is not supported. That was its deciding evidence for the bonds.
+- **Amounts: kept.** The error removes that one figure. It does not show the opposite, and no price, data or news has changed. Under the re-run rule I keep $2,500 cash and $25,000 bonds. Below, the bond buy now rests on a different thesis: estimate revisions ahead of the Q4 earnings season, which does not use the faulty figure.
 
-## 今天的建议
+## Today's suggestion
 
-**建议买入 $27,500（现金 $2,500、债券 $25,000）**，占还能买的钱（$102,678.22）的 26.8%。
+**Buy $27,500 (cash $2,500, bonds $25,000)**, which is 26.8% of the money still available ($102,678.22).
 
-主要理由：现金不生息，全部买。债券：我说不出足够强的理由相信未来几个月的价格会低到抵消债券利息还有余，所以先买约四分之一；剩下的留着，因为三天后的 PCE 和 1 月 FOMC 前，利率是压估值的那一边。
+- **Main reason:** Cash earns nothing and I expect no fall to wait for. For the bonds, earnings estimates are rising when they normally fall, so I expect the next three months to end near or a bit above the bonds' wait line. The view is weak to moderate, so I buy a quarter and keep three quarters for falls and for the rate events in January.
+- **Forecast:** Next month, a range of about 7,000–7,500, with no strong direction. Next three months, a modest rise to about 7,400–7,700. Both views are weak to moderate.
+- The US market is closed today (Sunday). The earliest this buy can be made is at the close on Monday, 2026-12-21. Monday's 9:30 page will decide again on Monday's prices. If the two pages differ, follow the newer one.
 
-今天周日休市，这笔买入最早在 2026-12-21（周一）收盘执行。周一 9:30 的页面会按当时价格重新判断；两页不同时，以较新的一页为准。
+## Scorecard (our arithmetic)
 
-## 账户
+Closes from `Daily`, last close 2026-12-18 (7,301.33). Money put in is $302,500 for both accounts. The twin bought $102,500 at the 2026-12-10 close (7,046.57), which is 14.5461 units. With the opening 27.7778 units it holds 42.3239 units and earns no interest.
 
-数字全部来自 ledger 的 `Log`、`Dashboard`、`Daily`（2026-12-20 约 23:18 ET 只读）。市值用 **2026-12-18 收盘 7,301.33**（12/19、12/20 休市，`Daily` 的 Close 为空，沿用上一收盘）。没有错误，Check 为 OK，没有待定价的买入。
+- **Beat the market:** Mine is $305,492.95; the twin's is $309,020.48. **I am behind by $3,527.53 (−1.14%).** I am not meeting this goal. The index rose 3.6% from the twin's buy price while my $102,678 sat in bonds and cash.
+- **Drawdown** (total value ÷ money put in, below its highest since 2026-12-10):
+  - Today: me 0.00%, twin 0.00%. Both are at their highs.
+  - Largest so far: **me −1.58%, twin −2.44%** (both at the 2026-12-15 close, measured from the 2026-12-11 high). I am meeting this goal.
+- **Recovery:**
+  - Neither account is below its previous high now.
+  - The one fall so far: both were below the 2026-12-11 high for 3 trading days (12/14–12/16) and both were back above it at the 2026-12-17 close. **This one is a tie.**
+- **Summary:** I fall less, I recover at the same speed, and I trail on value. That is what holding back costs in a rebound. Today's buy narrows that gap a little if prices rise, and makes my next fall a little deeper. I accept that trade on a quarter of the bonds, not on all of them.
 
-**还能买多少**
-- 可用现金：$2,500
-- 债券余额：$100,178.22（Dashboard 显示 $100,178）
-- 合计：$102,678.22
+## Account
 
-**建仓进度**
-- 大额资金约 $220,000（开户债券 $100,000、2027 年 4 月 $90,000、2028 年 4 月 $30,000）中，已买入 S&P 500 的是 **$0，即 0%**。
+All figures come from the ledger (`Log`, `Dashboard`, `Daily`), read at about 23:50 ET on 2026-12-20. Values use the **2026-12-18 close of 7,301.33**. The market was closed on 12/19 and 12/20, so `Daily` carries the last close forward. There are no errors, Check shows OK, and no buy is waiting for a closing price.
 
-**持仓和总资产**
-- 持仓：27.7778 units（全部是开户时的 $200,000），average cost 7,200，市值 $202,815。
-- 总资产：$305,493；投入 $302,500（持仓成本 $200,000 + 债券 $100,000 + 现金 $2,500）；return **+0.99%**。
+**Left to buy with**
+- Cash: $2,500.00
+- Bonds: $100,178.22
+- Total: $102,678.22
 
-**等待的得失（我方算术）**
-- 基准账户：开户的 $102,500 在 2026-12-10 收盘 7,046.57 全部买入，得 14.5461 units；之后还没有新存款。连同开户持仓，按 7,301.33 值 $309,021（不计利息）。
-- 我的总资产 $305,493，比基准少 **$3,528，即 −1.14%**。到现在为止，等待让我少赚了这么多。这是我自己的决定。
-- 这是一把尺子，不是计划。它是负数，不等于今天就该买。
+**Holding and total value**
+- Units: 27.7778 (all from the opening holding). Average cost: 7,200. Market value: $202,814.72.
+- Total value: $305,492.95, against $302,500 put in. Return **+0.99%**.
 
-**上次的建议**
-- 上次完整的页面是今天 23:09 那一版：建议买 $2,500 现金。今天休市，不可能执行。`Log` 没有任何一行，开户以来没买过。
-- 今天的建议：**建议（未买入）$27,500（现金 $2,500、债券 $25,000）**，不计入以上任何数字。
+**Last suggestion**
+- The replaced version (23:16 ET today) said Buy $27,500. The earliest it could be made is Monday's close, so it is not due yet. `Log` has no rows, as expected.
+- 12/19 page: no suggestion (market closed). 12/18 page: a test page, which said No buy. No `Log` row, which matches.
+- No buy has been made since the account opened.
+- Today: **Buy $27,500 (cash $2,500, bonds $25,000), suggested (not bought).** It is not counted in any figure above.
 
-## 决策过程（Decision Process）
+## Forecast
 
-### 1. 现在的价格
+**Next month (to about 2027-01-20): a range of about 7,000–7,500, no strong direction. Weak view.**
+- **Mechanism:**
+  - Earnings estimates set a floor. They are holding and rising.
+  - Rates set a ceiling. The 10-year is at 4.979%, the Fed is about to hike again, and the forward P/E is back to about 17.1x after three days of multiple expansion.
+- **Evidence:**
+  - Late December is supported by year-end flows and the season: JPMorgan estimates about $140B of rebalancing buying (second-hand), and Almanac and LPL statistics on the year-end window are both positive.
+  - The risk sits in dated releases: 12/23 core PCE, 12/30 FOMC minutes, 1/8 payrolls and 1/13 CPI.
+- **I am wrong if:**
+  - The S&P 500 closes above 7,550 while the 10-year stays at or above 4.9%. That would mean demand is stronger than I allow for.
+  - It closes below 6,950 (−4.8%). That would be a larger fall than I expect.
 
-- **S&P 500：7,301.33**，**2026-12-18（周五）收盘**（market sheet tradetime 2026-12-18 16:40，+1.46%；我 23:18 ET 读）。今天周日休市，不是盘中价。
-- 同表都是 12/18 收盘：VIX 17.39；TNX 49.79，即 10 年期 4.979%；NVDA 141.22。dxy 106.33（12/20 22:52，外汇已开盘）。
-- 期货开盘：S&P 500 期货 +0.1%，没有点位（CNBC 经镜像，12/20 18:06 ET，二手）。之后没找到可靠的期货点位。
-- 油价：WTI 19:48 $80.85（−1.0%）（金十，初步，合约未注明）。
-- 位置：比 2026-10-06 收盘高点 7,818.93 低 6.6%；比 12/15 收盘 6,893.46 高 5.9%（三个交易日）。
-- 估值：forward P/E 约 17.15 倍（FactSet 12/18 版 16.9 倍 × 7,301.33 ÷ 7,196.60，假设 EPS 不变；我重算过），隐含 forward EPS 约 $425.7。12/15 是约 16.2 倍。
+**Next three months (to about 2027-03-20): a modest rise to about 7,400–7,700, ending near or a bit above the bonds' 3-month wait line (about 7,420). Weak to moderate view.**
+- **Mechanism:**
+  - The Q4 earnings season runs from 1/14 (banks) to late January (hyperscalers and their 2027 capex guidance).
+  - Estimates are going into it rising, not falling, so the bar is being met.
+  - A January hike is already about 83% priced, so the hike itself should not do much damage.
+- **The main risk:** the Fed signals March as well and the 10-year holds above 5%. The P/E would then fall back to about 16x, around 6,900.
+- **I am wrong if:**
+  - FactSet's CY2027 growth falls below 14% (next update 1/8).
+  - A hyperscaler cuts its 2027 capex.
+  - The 10-year closes above 5.1% after the January FOMC.
 
-### 2. 两位分析师
+**Forecast check:** My first YouJu page is dated 2026-12-18. There is no page from about one month or three months before D, so there is nothing to check yet.
 
-- **多头**（1 个月和 6 个月都 Leaning bullish）：盈利预期没有下修，信用在 12/18 继续好转，股市定价的衰退风险高于经济学家预测。
-- **空头**（两个期限都 Leaning bearish）：三天涨幅几乎全靠估值，1 月加息基本已定价，股票对国债只剩 0.85 个百分点；2027 年盈利增长约 42% 靠 Nvidia 和 Micron。
-- **我认为哪边更强**：一两个月内，空头的数字更硬（FedWatch、10 年期、缓冲都有日期、我能核对），多头自己写 1 个月"Not very sure"。六个月以上，多头更强：空头承认指数层面还没有任何盈利下修，他的长期链条一环都没被硬数据证实。
-- **读得不同的地方**：空头的 oil-hormuz 我看得更轻：周末连续几条袭击消息，WTI 期货反而跌。空头列出的"分析师平均高估全年 EPS 5.9%"（FactSet，2001–2025），我认为是他报告里对等待最有用的一条，但他只用来支持"会下跌"；我用它来算"会少涨多少"（见下文）。
+## Decision process
 
-### 3. 买还是等
+### 1. Price now
 
-先把门槛算清楚，下面每条证据都对着它看。
+- **S&P 500: 7,301.33. This is the Friday 2026-12-18 close, not intraday.** Market sheet tradetime 2026-12-18 16:40, +1.46%; I read it at 23:49 ET on 12/20. The market is closed today.
+- The same sheet shows 12/18 closes: VIX 17.39, 10-year 4.979% (TNX 49.79), NVDA $141.22. dxy 106.32 (12/20 23:33, FX trading).
+- **Futures:** S&P 500 futures were +0.1% at 18:06 ET (CNBC via a mirror, second-hand, no level). WTI futures were $80.96 (−0.7%) at 18:01 (Jin10, preliminary). I found no later futures level.
+- **Where it stands:** 6.6% below the 2026-10-06 closing high of 7,818.93, and 5.9% above the 2026-12-15 close of 6,893.46.
+- **Valuation:** forward P/E about 17.15x (FactSet's 16.9x at 7,196.60, scaled to 7,301.33, assuming EPS is unchanged; implied forward EPS about $425.8). It was about 16.2x on 12/15.
+- **Wait lines** (prices at which waiting would have paid; my arithmetic, 6.5% a year compounded daily, dividends not counted):
+  - Bonds: about 7,341 at 1 month, 7,421 at 3 months and 7,542 at 6 months.
+  - Cash: 7,301.33. Cash pays to wait only if the price falls.
+  - Counting dividends would set these lines a little lower. I did not find a current dividend yield.
 
-**债券等待的门槛（我方算术，不计 dividends）**：债券每年约 6.5%，每天约 $17.8。从 7,301.33 起，等待要划算，指数到时候必须低于：1 个月后约 7,341；到 1 月 FOMC（约 5 周）约 7,351；3 个月后约 7,420；6 个月后约 7,539；12 个月后约 7,776。计入 dividends，这些门槛还要再低一点（股息率这次没查到）。**现金的门槛就是 7,301.33 本身**：现金只有价格下跌才赚。
+### 2. The two analysts
 
-**一年后的粗算（我方算术）**：CY2027 盈利增长共识 16.4%（FactSet 12/18，二手）。如果像历史平均那样被高估 5.9%（FactSet 2001–2025，经空头报告转述），实际增长约 9.5%，一年后的 forward EPS 约 $466。那时：
-- P/E 不变（17.15 倍）→ 约 7,997（+9.5%），股票明显胜过债券；
-- P/E 回到 12/15 的 16.2 倍 → 约 7,554（+3.5%），债券胜；
-- 打平的 P/E 约 16.7 倍。
+- **One month: the bearish case is stronger.** Its main argument (fed-hikes) rests on dated, checkable facts: FedWatch, the 10-year, and an equity cushion over Treasuries that fell from 1.32 to 0.85 points in three days. The bull rates its own 1-month view "Not very sure."
+- **Six months: the bullish case is stronger.** The bear concedes that no index-level earnings cut has appeared. His long-term chain (hikes → tighter AI funding → earnings cuts) has no link confirmed by hard data yet.
+- **Where I read differently:**
+  - The bear's oil-hormuz argument looks weaker after the reopen: futures up, WTI down.
+  - The bull's "40–45% recession priced in" comes from one JPMorgan note, quoted second-hand. I give it little weight.
 
-这是粗算：它假设 forward EPS 一年后按实际增长率上移，忽略 dividends。它说明的是：债券等一年要赢，需要"盈利被正常下修"**加上**"估值小幅压缩"两件事一起发生；只发生一件，股票仍然赢或打平。
+### 3. Buy or wait
 
-#### 支持现在买的证据
+#### Evidence for buying now
 
-**1. 不能再拿"earnings yield 低于债券利率"当等的理由；按总回报算，股票的预期回报仍高于债券。**
-- 事实：forward earnings yield 约 5.83%（12/18，我方计算）；CY2027 增长共识 16.4%，按历史平均高估打折后约 9.5%（我方计算，来源二手）。债券约 6.5%。
-- 我的看法：这是今天改变债券决定的那条。股票回报 ≈ 估值不变时的盈利增长 + dividends，打折后的增长约 9.5%，仍高于 6.5%。所以按"估值不变"这个中性假设，每多等一个月，债券的那部分钱大约少赚一个月的差价。
-- 我的核对：按上面的粗算，打平需要 P/E 降到约 16.7 倍。我承认上一版的推理漏了增长，这正是我错的地方。这条的弱点：9.5% 本身依赖 Nvidia 和 Micron（去掉两家只有 9.5% 的共识，再打折会更低）。所以我只说"股票预期略好于债券"，不说"好很多"。
-- **回报、风险、会不会被套**：回报是上面估值不变情形下一年约 +9.5%，加 dividends。风险：如果 P/E 回到 16.2 倍，这笔钱一年后只涨约 3.5%，比债券少约 3 个百分点，$25,000 少赚约 $750；极端情况跌 20%，$27,500 亏约 $5,500。会不会被套：不会被套住手脚。买完还剩 $75,178 债券，4 月还有 $90,000 现金，更低的价格我仍有大量的钱可以买。
+**1. Earnings estimates are rising when they normally fall, just before earnings season.**
+- **Fact:** Q4 2026 bottom-up EPS is $94.56, up 1.1% since 2026-09-30. The five-year average over the same stretch is about a 2.3% cut. CY2027 growth is 16.4%, unchanged to slightly up from 16.3%. Guidance: 59 companies positive, 54 negative. All FactSet, 2026-12-18, second-hand through the US report.
+- **What I make of it:**
+  - This is the strongest piece for the bonds. Q4 reports start in mid-January, and companies are clearing a bar that is moving up, not down.
+  - It is the most likely way the index ends above the 3-month wait line, and it would happen *after* the January rate events, which I cannot time around.
+- **Already in the price?** Partly. The P/E went back from 16.2x to 17.1x in three days. But the price is still 6.6% below the October high while forward EPS has risen 5.4% since 9/30 (FactSet).
+- **My check:** Implied forward EPS was about $424 on 12/10 and about $425.8 now: up, but only a little. This is not a "cheap" signal. It is a "the floor is holding" signal.
 
-**2. 现金不生息，而且金额小。**
-- 事实：可用现金 $2,500，利息 0（ledger，12/20）。
-- 我的看法：现金只有价格跌才赚。我没有证据说周一收盘会比现在低，所以现金没有理由等。
-- 我的核对：就算等到 5% 回调，也只省约 $125。1 月 1 日还有 $5,000 现金到账，用掉这 $2,500 不影响 1 月手里有现金。
+**2. Credit is confirming the rebound, so the route to a deeper fall is narrowing.**
+- **Fact:**
+  - FRED high-yield OAS was 3.71% on 12/17, from 3.89% on 12/16.
+  - On Credit Bubble Bulletin's measure, spreads narrowed 34bp on the week to 338bp, the largest weekly narrowing since 2025-05 (12/18; a different index, so not compared with FRED).
+  - CoreWeave's 2032 bond yield fell 73bp in two days to 15.19%.
+- **What I make of it:** The October–December fall came with credit stress around AI borrowers. That stress is easing, so a new leg down needs a new cause.
+- **Already in the price?** Mostly: the 12/17–12/18 rally came with it.
+- **My check:** Leveraged loans fell to 94.34, a two-month low, and CoreWeave at 15% is still distressed. So credit says "stopped getting worse", not "healthy". The 12/18 FRED reading comes out 12/21.
 
-**3. 盈利端没坏，信用跟着好转，周末坏消息没被当真。**
-- 事实：Q4 2026 EPS 自 9/30 上调 1.1%，同期五年平均下调约 2.3%（FactSet 12/18，二手）。FRED high yield 利差 3.71%（12/17）。周末胡塞武装称打击沙特管线泵站、霍尔木兹又有油轮被击中，但 S&P 500 期货开盘 +0.1%（18:06），WTI 到 19:48 跌 1.0%。
-- 我的看法：这几条一起说明，短期大跌需要一个新的、市场还没定价的坏消息；目前看到的坏消息，市场都没有放大。这降低了"等就能等到便宜价"的可能。
-- 我的核对：期货只是几个小时、很薄的交易，WTI 是金十初步价，只能说"没变坏"。另外，上周 EPS 只升约 0.3%（我按 FactSet 两版反推），涨幅约九成来自估值，所以这条证据说"不用怕"，不说"便宜"。
+**3. The weekend's bad news was not amplified.**
+- **Fact:** Over the weekend came Houthi threats to Saudi Red Sea ports, a confirmed strike on a Jeddah gas company, and a tanker hit off Basra. At the reopen, S&P 500 futures were +0.1% and WTI −0.7%.
+- **What I make of it:** The quick dip I might wait for needs a shock the market has not seen. The shocks it has seen are not being priced as supply outages.
+- **My check:** That was six minutes of thin trading, and the WTI figure is preliminary. It says "nothing broke"; it is not a direction for Monday.
 
-#### 支持等的证据
+#### Evidence for waiting
 
-**1. 三天的涨幅几乎全靠估值，而利率在往上，股票对国债的缓冲很薄。**
-- 事实：forward P/E 三天从约 16.2 倍升到 17.15 倍；同期 10 年期升到 4.979%，股票对 10 年期的缓冲从 1.32 降到 0.85 个百分点（US 报告，我方重算）。FedWatch 1 月加息 83.8%（CME 经金十，12/20 17:15）。
-- 我的看法：这是对剩下债券最有力的一条，而且它直接对着门槛：债券等一年要赢，需要 P/E 降到约 16.7 倍以下，而三天前它在 16.2 倍。利率没有变好，估值却回去了一大半。如果 12/23 核心 PCE 或 1 月数据偏热，估值回到 16.2–16.7 倍的区间并不需要什么意外。
-- 我的核对：P/E 三天里的变化我自己重算过。它是"已在价格里"的反面：利率风险没有被价格反映多少，因为价格是在利率上升时涨的。但我不能说它一定回落：年底季节性和机械买盘（JPMorgan 估约 $140B，二手）都在另一边。
+**1. The rebound was multiple expansion while rates rose, and the cushion over Treasuries is thin.**
+- **Fact:**
+  - Forward P/E went from about 16.2x to 17.15x in three days (my calculation).
+  - The 10-year is 4.979%, +9.6bp on the week. Earnings yield minus the 10-year fell from 1.32 to 0.85 points (US report; I recomputed it).
+  - CME FedWatch puts a January hike at 82.7% (12/18 18:39, via Jin10; TheStreet gives 85%).
+- **What I make of it:** This is the strongest piece against using all the bonds. A hot PCE or CPI could take the P/E back to 16.2–16.5x (about 6,900–7,030) without any earnings news.
+- **Already in the price?** The January hike is. A third 2027 hike, or a March signal, is not.
+- **My check:** Year-end flows and the season work against a fall in late December, so the risk sits mainly around 1/13 CPI and the 1/27 FOMC.
 
-**2. 盈利共识大概率被下修，正好是"少涨"的那一半。**
-- 事实：分析师平均高估全年 EPS 5.9%（FactSet，2001–2025，经空头报告转述）；CY2027 净利率预测 16.4%，若实现是 2008 年以来最高；增长约 42% 来自 Nvidia 和 Micron（FactSet 12/18，二手）。
-- 我的看法：这是我说"预期价格会少涨多少"的依据：照历史平均下修，一年后的盈利比共识低约 6%，股票在 P/E 不变时的一年回报从约 16% 降到约 9.5%，离债券的 6.5% 只剩约 3 个百分点。再加上第 1 条的估值压力，等的一边就站得住。
-- 我的核对：5.9% 是 25 年的平均，有些年份上修（例如 Q4 2026 现在就在上修）。我没读到原文，只用方向。它和第 1 条是一条链：利率高 → 估值压缩，盈利下修 → 少涨，两件事要一起发生，债券等待才赢。
+**2. A run of dated rate events, with lopsided risk.**
+- **Fact:**
+  - 12/23 08:30 November PCE: core consensus +0.2% m/m, 3.3% y/y.
+  - 12/30 FOMC minutes; 2027-01-08 payrolls; 2027-01-13 CPI; 2027-01-26–27 FOMC.
+- **What I make of it:**
+  - An in-line print changes little; a hot one hits both yields and the P/E. That lopsidedness is the reason to keep money back through 1/27.
+  - Waiting is cheap over this stretch: the bond wait line rises only about 0.7% in five weeks (to about 7,351).
+- **My check:** Five weeks of interest on $75,178 is about $470.
+  - If the index revisits 6,893 (the 12/15 close), $75,000 buys about 5.9% more units.
+  - If it rises to the October high (+7.1%) instead, waiting costs about 6.5% after interest.
+  - The two outcomes are similar in size. That argues for splitting the bonds, not for betting on one outcome.
 
-**3. 近期事件集中，而且都在利率这一边。**
-- 事实：12/23 08:30 11 月 PCE（核心共识环比 +0.2%、同比 3.3%）；12/30 FOMC 纪要；2027-01-13 12 月 CPI；2027-01-26 至 27 FOMC。3 月前累计加 50bp 的概率 58.1%（CME 经金十，12/20 17:15）。
-- 我的看法：我预期的价格路径是：未来约 5 周里，利率事件决定 P/E 是守住 17 倍还是回到 16 倍区间。债券等到 1 月 FOMC，门槛只是约 7,351（+0.7%）。等的代价是：如果这段时间指数涨回 10 月高点 7,819（+7.1%），$75,000 等待的钱扣掉利息约少赚 $4,500。好处是：如果回到 12/15 的 6,893（−5.6%），$75,000 多买约 5.9%，连利息约多赚 $4,900。两边的金额差不多（我方算术，5 周利息约 $500）。
-- 我的核对：两边金额对称，所以这条本身不让我押方向，它支持的是"分开买"：一部分现在买，一部分等事件过后按价格和数据再判断。这个时间段来自事件日历，不是给买入定日期。
+**3. 2027 earnings rest on two companies and on record margins.**
+- **Fact:**
+  - About 42% of CY2027 growth comes from Nvidia and Micron (16.4% overall, 9.5% without them).
+  - The CY2027 net margin forecast of 16.4% would be a record since 2008.
+  - Analysts have overestimated full-year EPS by 5.9% on average (FactSet, 2001–2025, via the bearish report; I did not read the original).
+  - Lenders are tightening terms on OpenAI's chip-backed loans (FT via Jin10, unverified).
+- **What I make of it:** This is a reason to expect less upside over a year, and a risk to my 3-month view if hyperscaler guidance disappoints in late January.
+- **Already in the price?** Partly. Analysts' targets sit 23% above the price, so the market already doubts them.
+- **My check:** Estimates are still rising for now (evidence for buying 1). This piece matters later, not this week.
 
-**4. 能不能等到更好的价格、会不会错过上涨、等待到现在的得失。**
-- 是否预期更好的价格：有一点倾向，没有把握。理由是上面第 1、2 条：估值在利率不利时涨了回去，盈利共识历史上偏高。但信用和盈利修订都不支持大跌。
-- 会不会错过上涨：会。如果 P/E 守住 17 倍、盈利只被正常下修，一年后约 7,997，等的那部分钱少赚约 3 个百分点（$75,000 约 $2,250）。这是真实的代价。
-- 等待的得失：到现在 −$3,528（−1.14%）。按规则它本身不是买或等的理由，但它提醒我：开户以来我一直没用债券，而价格在这 10 天里先跌后涨，等待目前是亏的。
+#### Which side is stronger
 
-#### 哪边更强
+- **Cash: buying is stronger.** Cash pays to wait only if the price falls. My 1-month view is a range centred near today, not a fall, so I have no target to wait for.
+- **Bonds: close; buying is slightly ahead for a part.**
+  - The deciding piece is evidence for buying 1: estimates rising into earnings season. It outweighs evidence for waiting 1 for the first quarter of the bonds, because P/E compression needs a hot inflation surprise, and the consensus for 12/23 is benign.
+  - It does not outweigh it for the rest. The rate events are dated and close, the cushion is thin, and the cost of waiting five weeks is small.
+- **How sure:** Sure about the cash. Moderately sure about splitting the bonds. I am least sure about the direction of the P/E, which is the very thing that decides whether the bonds should wait.
+- **Where I differ:**
+  - Bear: I do not expect a fall.
+  - Bull: I agree on six months, but not on one month.
+  - US report: I share its "neutral after the rebound".
+  - Strategists' targets (about 9,007): I am far less optimistic.
+  - Replaced page: I no longer rest the bond buy on a one-year return figure I cannot support.
 
-- **对现金：买的一边更强。** 现金只有下跌才赚，而我没有证据说周一会更低。
-- **对债券：两边接近，买的一边略强，所以分开买。** 决定性的是买方第 1 条：按总回报算，即使盈利照历史平均下修，股票在估值不变时一年仍约 +9.5%，高于债券 6.5%。它胜过等方最强的一条（估值在利率不利时涨回），因为后者要变成债券的胜利，还需要盈利下修**同时**发生，而这两件我都只能说"有可能"，说不出"很可能"。反过来，等方的证据足以说明不该今天把全部债券用掉：利率事件就在眼前，而价格对它几乎没有缓冲。
-- **把握程度**：对现金很有把握。对债券"先买四分之一"中等：我最不确定的是 P/E 的方向，这恰恰是决定债券该不该等的那个变量。
-- **和通常情况相反吗**：不相反。通常在长期上涨的市场里，等回调要付钱；我的结论也接受这一点，所以债券开始买了。我留下大部分债券，不是因为"贵"，而是因为算下来两边差距小，近期又有明确的利率事件。
-- **我和别人哪里不同**：和上一版的我不同：我不再用 earnings yield 对债券利率来决定等待。和空头不同：我不押下跌。和多头不同：他说 6 个月看多，我同意方向，但不同意现在把等待成本低的钱全部用掉。我比两位分析师多算的一层是门槛：每个等待期间，价格要低到哪里，等待才划算。
+#### What would change my mind
 
-#### 什么会让我改主意
+- **Toward buying more bonds:**
+  - A lower price with no cut to earnings estimates.
+  - 12/23 core PCE at or below +0.2% m/m with the 10-year back below 4.8%.
+  - FactSet on 1/8 showing CY2027 growth holding or rising.
+- **Toward buying less, even no cash:**
+  - A confirmed outage at a Saudi port or the East-West pipeline.
+  - Brent settling above $95.
+  - The 10-year closing above 5% with futures sharply lower on Monday morning.
+- **A sharp Monday rally with rates and earnings unchanged:** a higher P/E, so fewer bonds. The cash would still go in.
 
-- **会让我多买（更多债券）**：
-  - 价格更低而盈利预期不变：价格越低，股票相对门槛的预期回报越高（见第 5 节）。
-  - 价格不变，但利率风险变小：12/23 核心 PCE 环比 ≤ +0.2% 且 10 年期回落到 4.8% 以下，或 3 月前加 50bp 的概率明显下降。那样估值压缩这条腿就弱了，我会再用一大笔债券。
-  - 1 月 8 日 FactSet 显示 CY2027 共识不降反升。
-- **会让我少买（连现金也不买）**：被证实的沙特管线或港口停运、Brent 结算超过 $95；或者 10 年期收在 5% 以上、期货大跌。那时等一两天看清楚的代价很小。
-- **价格更高**：如果周一大涨而利率和盈利没变，P/E 更高，门槛更难超过，我会少用债券；但不会停掉现金。
+### 4. Cash and bonds
 
-### 4. 现金和债券
+- **Cash: buy $2,500 (all of it).**
+  - Thesis: it earns nothing, and I expect a range, not a fall. Spending it now is worth more than spending it later at about the same price.
+  - All of it, because $5,000 more arrives on 2027-01-01, and the money for −10% and −20% is the bonds and April's $90,000.
+- **Bonds: buy $25,000; wait with $75,178.**
+  - **Thesis for the $25,000:**
+    - Why at this price: estimates are rising into Q4 earnings season, and I expect the 3-month result to end near or a bit above the wait line (about 7,420).
+    - Why now: that rise would come after the January rate events, and I cannot time the gap between them.
+    - Why this amount: a weak-to-moderate view allows a quarter, not more.
+    - At −10% (about 6,571), the remaining bonds are there to buy.
+  - **Target for the $75,178:**
+    - Price: at about 6,936 (−5%), bring total bonds used to $50,000. At about 6,571 (−10%), to $75,000. At about 5,841 (−20%), use all of it.
+    - Time and data: by about 2027-02-05, after the 1/27 FOMC and the hyperscalers' Q4 reports. If no fall has come, CY2027 estimates have held, and the Fed has not signalled March, the reason to wait (rate-event risk before the January FOMC) is gone. I would then buy a large step, about half of what remains.
+    - If 12/23 core PCE is at or below +0.2% m/m and the 10-year falls below 4.8%, I bring that step forward.
+- **Targets from my last page:**
+  - PCE / 10-year trigger: not yet (PCE comes 12/23).
+  - FactSet 1/8: not yet.
+  - Price levels: not reached, because the price has not changed.
 
-- **现金：买入 $2,500（全部）。** 理由：现金只有下跌才赚，我没有证据说会跌。全部买，因为分笔没有意义，1 月 1 日还有 $5,000 到账。
-- **债券：买入 $25,000（约四分之一），留 $75,178。** 理由：按总回报算股票的预期回报略高于债券，所以不该一直不用；但估值在利率不利时涨回，而 12/23 PCE 到 1 月 FOMC 都是利率事件，所以不全用。为什么是 $25,000：两边差距小，我把它当成第一笔，约四分之一；更多（例如一半）意味着我在押估值守住，而那正是我最没把握的变量；更少（例如 $10,000）则等于仍把"贵"当成主要理由，这是我刚刚承认的错误。
+### 5. How much at other prices
 
-### 5. 不同价位买多少
+On today's evidence, as the suggestion for a day at that price. These are not orders and are not owed. P/E assumes EPS is unchanged; if a fall came from earnings cuts, I would buy less.
 
-以下按今天的证据，不是指令，也不欠任何人。P/E 按 EPS 不变算；如果下跌是因为盈利被下修，P/E 降得少，我会买得更少。
+- **About 7,301 (today, P/E about 17.1):** cash $2,500, bonds $25,000.
+- **About 6,936 (−5%, P/E about 16.3):** cash $2,500, bonds $50,000.
+- **About 6,571 (−10%, P/E about 15.4):** cash $2,500, bonds $75,000.
+- **About 5,841 (−20%, P/E about 13.7):** cash $2,500, bonds all (about $100,178). April's $90,000 is the reserve after that.
 
-- **约 7,301（今天）**：现金 $2,500，债券 $25,000。
-- **约 6,936（−5%，P/E 约 16.3）**：现金 $2,500，债券 $50,000。这已接近我"一年打平 P/E 约 16.7"以下，估值压缩的一半风险进了价格。
-- **约 6,571（−10%，P/E 约 15.4）**：现金 $2,500，债券 $75,000。即使盈利照历史平均下修、P/E 不再回升，这里买进一年后也大致不输债券。
-- **约 5,841（−20%，P/E 约 13.7）**：现金 $2,500，债券全部约 $100,000。剩下的保底由 4 月的 $90,000 现金承担。
+These are the same amounts as the replaced page at every level; no evidence has changed.
 
-价格仍是上一版的 7,301，但金额变了：上一版在这个价位说债券 $0，−5% 说 $10,000，−10% 说 $30,000，−20% 说 $50,000。证据没变；改变的是推理：上一版用"earnings yield 低于债券利率"来压低每一档的债券金额，那个比较漏掉了盈利增长和 dividends。改用"价格是否高过等待期间的门槛"后，每一档都要更多。
+## Appendix: data and sources
 
-## 附录：数据和来源
+**Missing or incomplete inputs**
+- None. These all end in `Status: complete`:
+  - US Market Report 2026-12-20
+  - Morning News Summary 2026-12-20
+  - Bullish report (12/20 15:57 ET) and Bearish report (12/20 16:05 ET)
+- This page replaces the 23:16 ET version (commit 39c911a). It was written after midnight in a manual re-run, past the 16:00 ET deadline.
+- **Market closed:** The run prompt says no suggestion on a closed day. The instructions do not say that (the line was removed 2026-12-20 16:59 ET), so I follow the instructions and suggest a buy for Monday's close.
+- **Language:** The prompt says to write in Chinese. The instructions (rewritten 23:47 ET) say English, so I follow the instructions.
 
-**缺失或不完整的输入**
-- 没有缺失。US Market Report（12/20）、早间新闻摘要（12/20）、两份分析师报告（12/20 15:57 和 16:05 ET）都以 `Status: complete` 结尾。
-- 被替换的页面是今天 23:09 的版本（commit 9ff6b93）。
-- 本页在 12/20 约 23:20 ET 手动重跑写成，晚于 instructions 说的 16:00 ET。
-- 休市日：本次 prompt 写"休市日不给建议"，但 instructions 在 12/20 16:59 ET 删掉了这一句，今天之前的几版也都给了周一执行的建议。按"instructions 为准"，我照样给建议。
+**Fresher prices and doubtful sources**
+- Market sheet read at 23:49 ET: unchanged from the analysts' 15:53–15:54 read except dxy (106.32, 12/20 23:33). No figures replaced.
+- Added: S&P 500 futures +0.1% (CNBC via mirror, 12/20 18:06, second-hand, from `Reports/2026-12-21/US Market Report.md`) and WTI futures $80.96 (Jin10, 18:01, preliminary).
+- Searched for a later futures level: not found.
+- Not used: Jin10 items after 23:18 ET, which are Chinese-only. Monday's Asian session was higher (KOSPI, Hang Seng Tech, A-shares). Nvidia asked AI cloud providers to tighten vetting, which may delay deliveries. Under the data rules neither is evidence.
+- Searched for a FactSet CY2028 growth consensus to repair the replaced page's error: not found.
 
-**用更新价格替换的数字**
-- 分析师和 US 报告的价格都是 12/18 收盘。我 23:18 ET 读 market sheet，除 dxy（106.33，12/20 22:52）外没有变化，没有替换。
-- FedWatch 用 83.8% 和 58.1%（12/20 17:15，金十）替换了分析师的 82.7% 和 59.4%（12/18 18:39）。
-- 新加的：S&P 500 期货 +0.1%（CNBC 经镜像，12/20 18:06，二手，来自 `Reports/2026-12-21/US Market Report.md`）；WTI $80.85（19:48，金十，初步）。
-- 23:20 ET 搜索今晚的期货点位，没有找到 12/20 的报道：没查到。
+**Seen only second-hand**
+- FactSet 12/18 (forward P/E 16.9x, Q4 EPS +1.1%, CY2027 16.4% and 9.5% ex-Nvidia/Micron, 16.4% margin): via the US report and the analysts.
+- FactSet "5.9% average overestimate": via the bearish report only.
+- JPMorgan $140B rebalancing: via the bullish report.
+- FedWatch 82.7% (via Jin10) and 85% (TheStreet). FT on OpenAI loans (via Jin10). CNBC futures (via mirror).
 
-**只看过二手、没有核对原文的数字**
-- FactSet 12/18 版的 forward P/E 16.9、Q4 EPS +1.1%、CY2027 16.4%、去掉 Nvidia 和 Micron 9.5%、净利率 16.4%：沿用 US 报告和分析师的转述。
-- FactSet "分析师平均高估全年 EPS 5.9%（2001–2025）"：只来自空头报告，我没读原文。我的一年粗算用了它。
-- JPMorgan 年底再平衡买盘约 $140B：来自多头报告。
-- FT 关于 OpenAI 贷款的报道；CNBC 的期货涨跌。
-- 只来自金十、没有用作证据：特朗普要求降息 3 个百分点（22:13）；UKMTO 霍尔木兹油轮事件（19:39）。
+**Our arithmetic**
+- Twin units: 102,500 ÷ 7,046.57 = 14.5461. Twin value: 42.3239 × 7,301.33 = $309,020.48.
+- Drawdown series from `Daily` closes; twin = 42.3239 × close.
+- Wait line = 7,301.33 × (1 + 6.5% ÷ 365)^days.
+- P/E = 16.9 × price ÷ 7,196.60.
 
-**我方计算**
-- 债券每天利息 $100,178.22 × 6.5% ÷ 365 ≈ $17.84。
-- 门槛 = 7,301.33 × (1 + 6.5% × 月数 ÷ 12)。
-- 一年后 forward EPS ≈ 425.7 × 1.164 × (1 − 0.059) ≈ 466.3；打平 P/E ≈ 7,301.33 × 1.065 ÷ 466.3 ≈ 16.7。
+**Releases after 9:30 today**
+- None (Sunday).
+- Next:
+  - 12/21: FRED high-yield spread for 12/18; index rebalances take effect.
+  - 12/22: 10:00 Conference Board confidence (consensus 102.0); Paychex earnings.
+  - 12/23: 08:30 PCE, Q3 GDP third estimate, jobless claims; 10:00 new home sales.
+  - 12/24: early close 13:00.
+  - 12/25: closed.
 
-**今天 9:30 之后的发布**
-- 今天周日，美国没有经济数据。接下来：12/21 FRED 公布 12/18 high yield 利差，S&P 500 和 Nasdaq-100 调整生效；12/22 10:00 Conference Board 消费者信心（共识 102.0）；12/23 08:30 11 月 PCE、Q3 GDP 第三次估计、初请；12/24 13:00 提前收盘；12/25 休市。
+**Bought and interest**
+- This month: $0 (cash $0, bonds $0)
+- This year: $0 (cash $0, bonds $0)
+- In total: $0 (cash $0, bonds $0)
+- Bond interest earned: $178.22
 
-**已买入和利息**
-- 本月已买入：$0（现金 $0、债券 $0）
-- 今年已买入：$0（现金 $0、债券 $0）
-- 累计已买入：$0（现金 $0、债券 $0）
-- 累计债券利息：$178.22（按 6.5%）
-
-**来源**
-- Ledger："Agent Account For Claude"（Log、Dashboard、Daily，只读）
+**Sources**
+- Ledger "Agent Account For Claude" (Log, Dashboard, Daily; read-only)
 - [Market sheet "Daily Market Tracker For Claude"](https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit)
-- `Reports/2026-12-20/US Market Report.md`；`Reports/2026-12-21/US Market Report.md`（期货开盘）
-- `Drafts/2026-12-20/News Summary - Morning.md`；`Drafts/2026-12-20/Bullish Research Analyst Report.md`；`Drafts/2026-12-20/Bearish Research Analyst Report.md`
-- `code/data/jin10/2026-12-20.md`（WTI、FedWatch 83.8% 和 58.1%，初步）
+- `Reports/2026-12-20/US Market Report.md`; `Reports/2026-12-21/US Market Report.md` (futures reopen)
+- `Drafts/2026-12-20/News Summary - Morning.md`; `Drafts/2026-12-20/Bullish Research Analyst Report.md`; `Drafts/2026-12-20/Bearish Research Analyst Report.md`
+- `code/data/jin10/2026-12-20.md` (WTI, preliminary)
 - [FactSet Earnings Insight 2026-12-18](https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf)
-- [FactSet：分析师是否高估 2027 年 EPS](https://insight.factset.com/are-industry-analysts-overestimating-sp-500-eps-for-2027)
+- [FactSet: CY2027 earnings preview](https://insight.factset.com/sp-500-cy-2027-earnings-preview-analysts-expect-earnings-growth-of-16.4)
+- [FactSet: are analysts overestimating 2027 EPS](https://insight.factset.com/are-industry-analysts-overestimating-sp-500-eps-for-2027)
 - [FRED BAMLH0A0HYM2](https://fred.stlouisfed.org/series/BAMLH0A0HYM2)
-- [Bloomberg 经 Yahoo（JPMorgan $140B）](https://uk.finance.yahoo.com/news/jpmorgan-strategists-see-140-billion-093251198.html)
+- [Credit Bubble Bulletin](https://creditbubblebulletin.blogspot.com/)
+- [Bloomberg via Yahoo (JPMorgan $140B)](https://uk.finance.yahoo.com/news/jpmorgan-strategists-see-140-billion-093251198.html)
 
 Status: complete
