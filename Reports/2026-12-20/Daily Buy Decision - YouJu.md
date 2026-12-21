@@ -1,273 +1,176 @@
 # Daily Buy Decision - YouJu - 2026-12-20
 
-## Re-run note
+## 0. Re-run note
 
-- **Replaced version** (23:16 ET, commit 39c911a): Buy $27,500 (cash $2,500, bonds $25,000). Main reason: at an unchanged P/E, stocks were put at about +9.5% a year after a normal cut to earnings estimates, above the bonds' 6.5%. With rate events close, it bought only a quarter of the bonds.
-- **Inputs: unchanged.** I re-read the ledger at about 23:50 ET and it matches. The market sheet still shows the 2026-12-18 close of 7,301.33; only dxy moved (106.32 at 23:33). Since 23:18 the news has brought nothing in an English source that bears on the S&P 500 (see Appendix).
-- **What changed: the instructions and the reasoning.** The instructions were rewritten at 23:47 ET. I now judge myself against a fully invested twin, give a forecast, and need a thesis for each buy and a target for each wait. That changes how the page is built. It is not new evidence.
-- **An error of fact in the replaced page.** It applied CY2027 earnings growth (16.4%) to the current forward EPS (about $425.8). But that forward EPS already mostly *is* 2027 earnings. The forward EPS a year from now depends on 2028 growth, and I could not find a 2028 consensus. So its "+9.5% a year" figure is not supported. That was its deciding evidence for the bonds.
-- **Amounts: kept.** The error removes that one figure. It does not show the opposite, and no price, data or news has changed. Under the re-run rule I keep $2,500 cash and $25,000 bonds. Below, the bond buy now rests on a different thesis: estimate revisions ahead of the Q4 earnings season, which does not use the faulty figure.
+- **Replaced page** (23:53 ET, commit 2f64b13): Buy $27,500 (cash $2,500, bonds $25,000). Its reason: cash earns nothing and no fall is expected, and earnings estimates are rising into the Q4 season, so a quarter of the bonds goes in while the rest waits for the January rate events.
+- **Inputs: unchanged.** I re-read the ledger and the market sheet at about 23:57 ET. Both match the replaced page. No market has traded since the 12/18 close.
+- **What changed: the instructions** (rewritten 23:56 ET). The page is now macro-only. I dropped the scorecard against the twin, the wait lines, the P/E rescaling and the index-level price grid. I also now leave out everything released after 9:30 on D. That removes the Sunday-evening futures reopen and the Sunday-afternoon Middle East and chip-bill headlines the replaced page and the analysts used.
+- **Facts:** I found no wrong fact behind its amounts. Its reasoning used methods the new page does not allow. That is not evidence against the amounts.
+- **Amounts: kept.** Under the re-run rule I keep $2,500 cash and $25,000 bonds. The reasons below are stated in macro terms only.
+- This page is written after the 16:00 ET deadline, in a manual re-run.
 
-## Today's suggestion
+## 1. Suggestion
 
-**Buy $27,500 (cash $2,500, bonds $25,000)**, which is 26.8% of the money still available ($102,678.22).
+**Buy $27,500 (cash $2,500, bonds $25,000): 26.8% of the $102,678.22 still available.**
 
-- **Main reason:** Cash earns nothing and I expect no fall to wait for. For the bonds, earnings estimates are rising when they normally fall, so I expect the next three months to end near or a bit above the bonds' wait line. The view is weak to moderate, so I buy a quarter and keep three quarters for falls and for the rate events in January.
-- **Forecast:** Next month, a range of about 7,000–7,500, with no strong direction. Next three months, a modest rise to about 7,400–7,700. Both views are weak to moderate.
-- The US market is closed today (Sunday). The earliest this buy can be made is at the close on Monday, 2026-12-21. Monday's 9:30 page will decide again on Monday's prices. If the two pages differ, follow the newer one.
+Cash earns nothing and I see no fall to wait for; earnings estimates are rising into the Q4 season, so a quarter of the bonds goes in now and the rest waits for the January inflation data and FOMC.
 
-## Scorecard (our arithmetic)
+The US market is closed today (Sunday). The earliest this can be done is at the close on Monday 12/21. Monday's page decides again; if the two differ, follow the newer one.
 
-Closes from `Daily`, last close 2026-12-18 (7,301.33). Money put in is $302,500 for both accounts. The twin bought $102,500 at the 2026-12-10 close (7,046.57), which is 14.5461 units. With the opening 27.7778 units it holds 42.3239 units and earns no interest.
+## 2. Account
 
-- **Beat the market:** Mine is $305,492.95; the twin's is $309,020.48. **I am behind by $3,527.53 (−1.14%).** I am not meeting this goal. The index rose 3.6% from the twin's buy price while my $102,678 sat in bonds and cash.
-- **Drawdown** (total value ÷ money put in, below its highest since 2026-12-10):
-  - Today: me 0.00%, twin 0.00%. Both are at their highs.
-  - Largest so far: **me −1.58%, twin −2.44%** (both at the 2026-12-15 close, measured from the 2026-12-11 high). I am meeting this goal.
-- **Recovery:**
-  - Neither account is below its previous high now.
-  - The one fall so far: both were below the 2026-12-11 high for 3 trading days (12/14–12/16) and both were back above it at the 2026-12-17 close. **This one is a tie.**
-- **Summary:** I fall less, I recover at the same speed, and I trail on value. That is what holding back costs in a rebound. Today's buy narrows that gap a little if prices rise, and makes my next fall a little deeper. I accept that trade on a quarter of the bonds, not on all of them.
+From the ledger, read 12/20 23:57 ET. Values use the **12/18 close of 7,301.33** (no trading 12/19–12/20). Check shows OK. Nothing is waiting for a closing price.
 
-## Account
+- **Cash available:** $2,500.00
+- **Bond balance:** $100,178.22 (includes $178.22 interest)
+- **Holding:** 27.7778 units, market value $202,814.72
+- **Total value:** $305,492.95 against $302,500 put in, a return of **+0.99%**
+- **Last suggestion:** the replaced 23:53 page (Buy $27,500) is not due until Monday's close. `Log` has no rows, which is as expected. The 12/19 page made no suggestion (market closed). No buy has been made since the account opened.
+- Today's suggestion is not counted above.
 
-All figures come from the ledger (`Log`, `Dashboard`, `Daily`), read at about 23:50 ET on 2026-12-20. Values use the **2026-12-18 close of 7,301.33**. The market was closed on 12/19 and 12/20, so `Daily` carries the last close forward. There are no errors, Check shows OK, and no buy is waiting for a closing price.
+## 3. Analysis
 
-**Left to buy with**
-- Cash: $2,500.00
-- Bonds: $100,178.22
-- Total: $102,678.22
+### 3.1 Macro view
 
-**Holding and total value**
-- Units: 27.7778 (all from the opening holding). Average cost: 7,200. Market value: $202,814.72.
-- Total value: $305,492.95, against $302,500 put in. Return **+0.99%**.
+#### Next month (to about 2027-01-20)
 
-**Last suggestion**
-- The replaced version (23:16 ET today) said Buy $27,500. The earliest it could be made is Monday's close, so it is not due yet. `Log` has no rows, as expected.
-- 12/19 page: no suggestion (market closed). 12/18 page: a test page, which said No buy. No `Log` row, which matches.
-- No buy has been made since the account opened.
-- Today: **Buy $27,500 (cash $2,500, bonds $25,000), suggested (not bought).** It is not counted in any figure above.
+**A range, roughly flat around the 12/18 close, no clear direction. Confidence: low.**
 
-## Forecast
+**Why**
+- Two forces cancel. Earnings estimates and credit are holding up and support the market. Rates press down on it. The 10-year is near 5% (4.979%, 12/18), and the Fed is set to hike in January and is signalling more.
+- The month is full of dated inflation and Fed events: core PCE 12/23, FOMC minutes 12/30, payrolls 1/8, CPI 1/13. An in-line print changes little. A hot one hurts both yields and the multiple. So the risk is lopsided, but it is a risk, not my central case.
+- Late December usually has supportive year-end flows. That argues against a large fall before early January, not for a rise after it.
+- **Stronger analyst case for this window: the bearish one.** Its main argument rests on dated, checkable facts: the January hike already priced, a 10-year near 5%, Fed officials tying inflation to AI and demand. The bull rates his own one-month view as "not very sure". I read the bear's oil argument as weaker than he does. Attacks on Saudi bypass routes have recurred since September without a lasting outage, and Brent settled at $90.02 (12/18).
 
-**Next month (to about 2027-01-20): a range of about 7,000–7,500, no strong direction. Weak view.**
-- **Mechanism:**
-  - Earnings estimates set a floor. They are holding and rising.
-  - Rates set a ceiling. The 10-year is at 4.979%, the Fed is about to hike again, and the forward P/E is back to about 17.1x after three days of multiple expansion.
-- **Evidence:**
-  - Late December is supported by year-end flows and the season: JPMorgan estimates about $140B of rebalancing buying (second-hand), and Almanac and LPL statistics on the year-end window are both positive.
-  - The risk sits in dated releases: 12/23 core PCE, 12/30 FOMC minutes, 1/8 payrolls and 1/13 CPI.
-- **I am wrong if:**
-  - The S&P 500 closes above 7,550 while the 10-year stays at or above 4.9%. That would mean demand is stronger than I allow for.
-  - It closes below 6,950 (−4.8%). That would be a larger fall than I expect.
+**Driving forces**
 
-**Next three months (to about 2027-03-20): a modest rise to about 7,400–7,700, ending near or a bit above the bonds' 3-month wait line (about 7,420). Weak to moderate view.**
-- **Mechanism:**
-  - The Q4 earnings season runs from 1/14 (banks) to late January (hyperscalers and their 2027 capex guidance).
-  - Estimates are going into it rising, not falling, so the bar is being met.
-  - A January hike is already about 83% priced, so the hike itself should not do much damage.
-- **The main risk:** the Fed signals March as well and the 10-year holds above 5%. The P/E would then fall back to about 16x, around 6,900.
-- **I am wrong if:**
-  - FactSet's CY2027 growth falls below 14% (next update 1/8).
-  - A hyperscaler cuts its 2027 capex.
-  - The 10-year closes above 5.1% after the January FOMC.
+1. **Inflation data before the January FOMC will decide whether a March hike gets priced.**
+   - My view: November core PCE is expected at +0.2% m/m and 3.3% y/y. Falling gasoline helps the headline. But Brent rose about 6% last week (to $90.02, 12/18), and pump prices lag, so December CPI (1/13) carries more upside risk than PCE. A January hike is in the price. A March signal is only partly in it.
+   - Effect: bearish, if either print is hot. Neutral if in line.
+   - Confidence: medium. Release dates and consensus are checkable. Which way the surprise goes is my judgment.
+2. **Credit has stopped getting worse, so a new leg down needs a new cause.**
+   - My view: high-yield spreads narrowed to 3.71% (12/17), and the weakest AI borrowers' bonds rallied into 12/18. The October–December fall came with credit stress around AI borrowers, and that stress is easing. Leveraged loans at a two-month low (94.34, 12/18) say "stopped worsening", not "healthy".
+   - Effect: bullish, as a limit on the downside.
+   - Confidence: medium. The spread data are checkable. The 12/18 official reading is not out until 12/21.
+3. **Middle East threats to the Saudi bypass matter only if an outage is confirmed.**
+   - My view: the Houthis declared all Saudi Red Sea ports targets (12/19), and a strike on a Jeddah gas company was confirmed (12/20 03:05). Two tankers were reportedly hit at Basra (12/20 08:03, single source). None of this is a confirmed oil outage. The oil market has absorbed three months of similar attacks.
+   - Effect: bearish only if Brent settles above about $95 or a port or pipeline outage is confirmed. Otherwise small.
+   - Confidence: low. Most claims are unverified.
 
-**Forecast check:** My first YouJu page is dated 2026-12-18. There is no page from about one month or three months before D, so there is nothing to check yet.
+#### Next three months (to about 2027-03-20)
 
-## Decision process
+**A modest rise, a few percent above the 12/18 close by March. Confidence: medium, at the low end.**
 
-### 1. Price now
+**Why (only what differs from the month)**
+- The Q4 earnings season (banks from 1/14, hyperscalers in late January) comes after the January rate events. Estimates go into it rising, not falling. That is unusual and not fully in the price: the market still sits far below analysts' targets, so it doubts 2027 earnings.
+- **Stronger analyst case for this window: the bullish one.** Rising estimates and confirming credit are two independent kinds of evidence. The bear concedes that no index-level earnings cut has appeared. His long chain (hikes → tighter AI funding → earnings cuts) has no link confirmed by hard data yet. I give little weight to the bull's "40–45% recession priced in", which comes from one bank note quoted second-hand.
 
-- **S&P 500: 7,301.33. This is the Friday 2026-12-18 close, not intraday.** Market sheet tradetime 2026-12-18 16:40, +1.46%; I read it at 23:49 ET on 12/20. The market is closed today.
-- The same sheet shows 12/18 closes: VIX 17.39, 10-year 4.979% (TNX 49.79), NVDA $141.22. dxy 106.32 (12/20 23:33, FX trading).
-- **Futures:** S&P 500 futures were +0.1% at 18:06 ET (CNBC via a mirror, second-hand, no level). WTI futures were $80.96 (−0.7%) at 18:01 (Jin10, preliminary). I found no later futures level.
-- **Where it stands:** 6.6% below the 2026-10-06 closing high of 7,818.93, and 5.9% above the 2026-12-15 close of 6,893.46.
-- **Valuation:** forward P/E about 17.15x (FactSet's 16.9x at 7,196.60, scaled to 7,301.33, assuming EPS is unchanged; implied forward EPS about $425.8). It was about 16.2x on 12/15.
-- **Wait lines** (prices at which waiting would have paid; my arithmetic, 6.5% a year compounded daily, dividends not counted):
-  - Bonds: about 7,341 at 1 month, 7,421 at 3 months and 7,542 at 6 months.
-  - Cash: 7,301.33. Cash pays to wait only if the price falls.
-  - Counting dividends would set these lines a little lower. I did not find a current dividend yield.
+**Driving forces**
 
-### 2. The two analysts
+1. **Q4 reports will clear a bar that is rising, which is not yet in the price.**
+   - My view: Q4 2026 EPS estimates are up 1.1% since 9/30, against an average cut of about 2.3% over the same stretch in the last five years. CY2027 growth stays at 16.4%, and positive Q4 guidance slightly outnumbers negative (59 to 54). All dated 12/18. Companies rarely disappoint broadly after a run of upward revisions.
+   - Effect: bullish.
+   - Confidence: medium. The figures are checkable, though I saw them only second-hand. The weak spot is concentration: CY2027 growth is 9.5% without Nvidia and Micron.
+2. **The January FOMC's guidance on March, not the hike itself, sets the multiple.**
+   - My view: futures put a January hike at 82.7% (12/18 18:39) and 50bp by March at 59.4%. Officials sound uniformly hawkish. If the Fed signals March and the 10-year holds above 5%, the multiple falls even with good earnings.
+   - Effect: bearish.
+   - Confidence: medium. Pricing and remarks are checkable. The Fed's choice is my judgment.
+3. **AI funding is tightening at the edges, not at the hyperscalers.**
+   - My view: lenders are reported to be tightening terms on OpenAI's chip-backed loans (12/20 06:08), and Meta is moving to per-role AI token budgets. Both are signs of cost discipline among the biggest buyers. The hyperscalers still pay from operating cash flow, and their last-quarter capex roughly doubled year on year. The risk becomes real only if one cuts 2027 capex guidance in late January.
+   - Effect: bearish risk, mainly for the 3-month window.
+   - Confidence: low. The loan report is second-hand and unverified.
 
-- **One month: the bearish case is stronger.** Its main argument (fed-hikes) rests on dated, checkable facts: FedWatch, the 10-year, and an equity cushion over Treasuries that fell from 1.32 to 0.85 points in three days. The bull rates its own 1-month view "Not very sure."
-- **Six months: the bullish case is stronger.** The bear concedes that no index-level earnings cut has appeared. His long-term chain (hikes → tighter AI funding → earnings cuts) has no link confirmed by hard data yet.
-- **Where I read differently:**
-  - The bear's oil-hormuz argument looks weaker after the reopen: futures up, WTI down.
-  - The bull's "40–45% recession priced in" comes from one JPMorgan note, quoted second-hand. I give it little weight.
+### 3.2 Buy or wait
 
-### 3. Buy or wait
+**Strongest case for buying now**
+1. Cash earns nothing, and my one-month view is a range, not a fall. Holding cash pays only in a fall I do not expect.
+2. The most likely route to higher prices is the earnings season after the January events. I cannot time the gap between the rate scare and the earnings relief, so some money should already be in before it.
+3. Credit has stopped worsening, so the path to a deep fall now needs a new shock, not just the old one continuing.
 
-#### Evidence for buying now
+**Strongest case for waiting**
+1. The next five weeks hold the inflation prints and the FOMC. A hot surprise would hit the multiple at a time when rates are near 5% and the Fed is still hiking. Money kept back would buy more after such a hit.
+2. Bonds earn about 6.5% a year while they wait. That makes waiting through a dated, five-week stretch cheap for the bond money (not for the cash).
+3. 2027 earnings depend heavily on two chipmakers and on record margins. A disappointment there would show up in late January, which is a reason not to commit all the bonds before then.
 
-**1. Earnings estimates are rising when they normally fall, just before earnings season.**
-- **Fact:** Q4 2026 bottom-up EPS is $94.56, up 1.1% since 2026-09-30. The five-year average over the same stretch is about a 2.3% cut. CY2027 growth is 16.4%, unchanged to slightly up from 16.3%. Guidance: 59 companies positive, 54 negative. All FactSet, 2026-12-18, second-hand through the US report.
-- **What I make of it:**
-  - This is the strongest piece for the bonds. Q4 reports start in mid-January, and companies are clearing a bar that is moving up, not down.
-  - It is the most likely way the index ends above the 3-month wait line, and it would happen *after* the January rate events, which I cannot time around.
-- **Already in the price?** Partly. The P/E went back from 16.2x to 17.1x in three days. But the price is still 6.6% below the October high while forward EPS has risen 5.4% since 9/30 (FactSet).
-- **My check:** Implied forward EPS was about $424 on 12/10 and about $425.8 now: up, but only a little. This is not a "cheap" signal. It is a "the floor is holding" signal.
+**Which side is stronger**
+- **Cash: buying, clearly.** The case for waiting rests on rate risk that cash cannot earn through. Confidence: high.
+- **Bonds: close.** Buying is ahead for a part, because estimates are rising into the season. Waiting is ahead for the rest, because the rate events are dated, close and lopsided, and the bonds earn while they wait. Confidence: medium.
+- **Where I differ:** from the bear, I expect a range, not a fall, this month. From the bull, I agree on the longer run but see no reason to commit the bonds before the January FOMC. From the consensus of strategists, whose 2027 targets sit far above the price, I am much less optimistic. I expect a modest rise, not a re-rating.
 
-**2. Credit is confirming the rebound, so the route to a deeper fall is narrowing.**
-- **Fact:**
-  - FRED high-yield OAS was 3.71% on 12/17, from 3.89% on 12/16.
-  - On Credit Bubble Bulletin's measure, spreads narrowed 34bp on the week to 338bp, the largest weekly narrowing since 2025-05 (12/18; a different index, so not compared with FRED).
-  - CoreWeave's 2032 bond yield fell 73bp in two days to 15.19%.
-- **What I make of it:** The October–December fall came with credit stress around AI borrowers. That stress is easing, so a new leg down needs a new cause.
-- **Already in the price?** Mostly: the 12/17–12/18 rally came with it.
-- **My check:** Leveraged loans fell to 94.34, a two-month low, and CoreWeave at 15% is still distressed. So credit says "stopped getting worse", not "healthy". The 12/18 FRED reading comes out 12/21.
+### 3.3 Cash and bonds
 
-**3. The weekend's bad news was not amplified.**
-- **Fact:** Over the weekend came Houthi threats to Saudi Red Sea ports, a confirmed strike on a Jeddah gas company, and a tanker hit off Basra. At the reopen, S&P 500 futures were +0.1% and WTI −0.7%.
-- **What I make of it:** The quick dip I might wait for needs a shock the market has not seen. The shocks it has seen are not being priced as supply outages.
-- **My check:** That was six minutes of thin trading, and the WTI figure is preliminary. It says "nothing broke"; it is not a direction for Monday.
-
-#### Evidence for waiting
-
-**1. The rebound was multiple expansion while rates rose, and the cushion over Treasuries is thin.**
-- **Fact:**
-  - Forward P/E went from about 16.2x to 17.15x in three days (my calculation).
-  - The 10-year is 4.979%, +9.6bp on the week. Earnings yield minus the 10-year fell from 1.32 to 0.85 points (US report; I recomputed it).
-  - CME FedWatch puts a January hike at 82.7% (12/18 18:39, via Jin10; TheStreet gives 85%).
-- **What I make of it:** This is the strongest piece against using all the bonds. A hot PCE or CPI could take the P/E back to 16.2–16.5x (about 6,900–7,030) without any earnings news.
-- **Already in the price?** The January hike is. A third 2027 hike, or a March signal, is not.
-- **My check:** Year-end flows and the season work against a fall in late December, so the risk sits mainly around 1/13 CPI and the 1/27 FOMC.
-
-**2. A run of dated rate events, with lopsided risk.**
-- **Fact:**
-  - 12/23 08:30 November PCE: core consensus +0.2% m/m, 3.3% y/y.
-  - 12/30 FOMC minutes; 2027-01-08 payrolls; 2027-01-13 CPI; 2027-01-26–27 FOMC.
-- **What I make of it:**
-  - An in-line print changes little; a hot one hits both yields and the P/E. That lopsidedness is the reason to keep money back through 1/27.
-  - Waiting is cheap over this stretch: the bond wait line rises only about 0.7% in five weeks (to about 7,351).
-- **My check:** Five weeks of interest on $75,178 is about $470.
-  - If the index revisits 6,893 (the 12/15 close), $75,000 buys about 5.9% more units.
-  - If it rises to the October high (+7.1%) instead, waiting costs about 6.5% after interest.
-  - The two outcomes are similar in size. That argues for splitting the bonds, not for betting on one outcome.
-
-**3. 2027 earnings rest on two companies and on record margins.**
-- **Fact:**
-  - About 42% of CY2027 growth comes from Nvidia and Micron (16.4% overall, 9.5% without them).
-  - The CY2027 net margin forecast of 16.4% would be a record since 2008.
-  - Analysts have overestimated full-year EPS by 5.9% on average (FactSet, 2001–2025, via the bearish report; I did not read the original).
-  - Lenders are tightening terms on OpenAI's chip-backed loans (FT via Jin10, unverified).
-- **What I make of it:** This is a reason to expect less upside over a year, and a risk to my 3-month view if hyperscaler guidance disappoints in late January.
-- **Already in the price?** Partly. Analysts' targets sit 23% above the price, so the market already doubts them.
-- **My check:** Estimates are still rising for now (evidence for buying 1). This piece matters later, not this week.
-
-#### Which side is stronger
-
-- **Cash: buying is stronger.** Cash pays to wait only if the price falls. My 1-month view is a range centred near today, not a fall, so I have no target to wait for.
-- **Bonds: close; buying is slightly ahead for a part.**
-  - The deciding piece is evidence for buying 1: estimates rising into earnings season. It outweighs evidence for waiting 1 for the first quarter of the bonds, because P/E compression needs a hot inflation surprise, and the consensus for 12/23 is benign.
-  - It does not outweigh it for the rest. The rate events are dated and close, the cushion is thin, and the cost of waiting five weeks is small.
-- **How sure:** Sure about the cash. Moderately sure about splitting the bonds. I am least sure about the direction of the P/E, which is the very thing that decides whether the bonds should wait.
-- **Where I differ:**
-  - Bear: I do not expect a fall.
-  - Bull: I agree on six months, but not on one month.
-  - US report: I share its "neutral after the rebound".
-  - Strategists' targets (about 9,007): I am far less optimistic.
-  - Replaced page: I no longer rest the bond buy on a one-year return figure I cannot support.
-
-#### What would change my mind
-
-- **Toward buying more bonds:**
-  - A lower price with no cut to earnings estimates.
-  - 12/23 core PCE at or below +0.2% m/m with the 10-year back below 4.8%.
-  - FactSet on 1/8 showing CY2027 growth holding or rising.
-- **Toward buying less, even no cash:**
-  - A confirmed outage at a Saudi port or the East-West pipeline.
-  - Brent settling above $95.
-  - The 10-year closing above 5% with futures sharply lower on Monday morning.
-- **A sharp Monday rally with rates and earnings unchanged:** a higher P/E, so fewer bonds. The cash would still go in.
-
-### 4. Cash and bonds
-
-- **Cash: buy $2,500 (all of it).**
-  - Thesis: it earns nothing, and I expect a range, not a fall. Spending it now is worth more than spending it later at about the same price.
-  - All of it, because $5,000 more arrives on 2027-01-01, and the money for −10% and −20% is the bonds and April's $90,000.
+- **Cash: buy $2,500 (all of it).** It earns nothing and I expect no fall to wait for. All of it, because $5,000 more arrives 1/1 and the reserve for a real fall is the bonds and April's $90,000.
 - **Bonds: buy $25,000; wait with $75,178.**
-  - **Thesis for the $25,000:**
-    - Why at this price: estimates are rising into Q4 earnings season, and I expect the 3-month result to end near or a bit above the wait line (about 7,420).
-    - Why now: that rise would come after the January rate events, and I cannot time the gap between them.
-    - Why this amount: a weak-to-moderate view allows a quarter, not more.
-    - At −10% (about 6,571), the remaining bonds are there to buy.
-  - **Target for the $75,178:**
-    - Price: at about 6,936 (−5%), bring total bonds used to $50,000. At about 6,571 (−10%), to $75,000. At about 5,841 (−20%), use all of it.
-    - Time and data: by about 2027-02-05, after the 1/27 FOMC and the hyperscalers' Q4 reports. If no fall has come, CY2027 estimates have held, and the Fed has not signalled March, the reason to wait (rate-event risk before the January FOMC) is gone. I would then buy a large step, about half of what remains.
-    - If 12/23 core PCE is at or below +0.2% m/m and the 10-year falls below 4.8%, I bring that step forward.
-- **Targets from my last page:**
-  - PCE / 10-year trigger: not yet (PCE comes 12/23).
-  - FactSet 1/8: not yet.
-  - Price levels: not reached, because the price has not changed.
+  - Reason for the $25,000: estimates are rising into the Q4 season, and I expect a modest 3-month rise. A view held with medium-to-low confidence earns a quarter, not more. If the market then fell much further, three quarters of the bonds and April's $90,000 are left to buy it.
+  - **Target for the $75,178:** the January rate events.
+    - If 12/23 core PCE is at or below +0.2% m/m and the 10-year falls back clearly below 5%, I would bring forward a second step.
+    - If a meaningful fall (about 5% or more) comes from rates while estimates hold, I would buy a larger step into it.
+    - If by about 2/5 (after the 1/27 FOMC and the hyperscalers' reports) no fall has come, estimates have held and the Fed has not signalled March, the reason to wait is gone. I would then buy a large step, about half of what remains.
+    - If the Fed signals March and estimates start to fall, I would keep waiting and say for what.
+- **Targets my last page named:**
+  - 12/23 PCE and the 10-year: not yet due.
+  - The next consensus earnings update (1/8): not yet due.
+  - A fall: none, since no market has traded.
+  - So nothing has come or lapsed. The reasons for waiting still stand.
 
-### 5. How much at other prices
+## 4. What would change the decision
 
-On today's evidence, as the suggestion for a day at that price. These are not orders and are not owed. P/E assumes EPS is unchanged; if a fall came from earnings cuts, I would buy less.
+**Toward buying more (bonds):**
+- 12/23 08:30 core PCE at or below +0.2% m/m and 3.3% y/y, with the 10-year back clearly below 5%.
+- A fall of about 5% or more with no cut to earnings estimates.
+- The 1/8 consensus update showing CY2027 growth holding at or above 16%.
+- The 1/27 FOMC hiking without signalling March.
+- No hyperscaler cutting 2027 capex in its late-January report.
 
-- **About 7,301 (today, P/E about 17.1):** cash $2,500, bonds $25,000.
-- **About 6,936 (−5%, P/E about 16.3):** cash $2,500, bonds $50,000.
-- **About 6,571 (−10%, P/E about 15.4):** cash $2,500, bonds $75,000.
-- **About 5,841 (−20%, P/E about 13.7):** cash $2,500, bonds all (about $100,178). April's $90,000 is the reserve after that.
+**Toward buying less, or no cash at all:**
+- A confirmed outage at a Saudi Red Sea port or the East-West pipeline, or Brent settling above about $95.
+- 12/23 core PCE at +0.3% m/m or more, or 1/13 core CPI at +0.3% m/m or more, with the 10-year closing above 5%.
+- FOMC minutes (12/30) showing most officials want two or more hikes in 2027.
+- High-yield spreads widening back above 4%.
+- A hyperscaler cutting 2027 capex, or CY2027 growth falling below about 14%.
 
-These are the same amounts as the replaced page at every level; no evidence has changed.
+**Due after 9:30 today:** nothing (Sunday). Next: 12/21 the official 12/18 high-yield spread and index rebalances; 12/22 10:00 consumer confidence (consensus 102.0); 12/23 08:30 PCE, Q3 GDP, claims, then 10:00 new home sales; 12/24 early close; 12/25 closed.
 
-## Appendix: data and sources
+## 5. Appendix
 
-**Missing or incomplete inputs**
-- None. These all end in `Status: complete`:
-  - US Market Report 2026-12-20
-  - Morning News Summary 2026-12-20
-  - Bullish report (12/20 15:57 ET) and Bearish report (12/20 16:05 ET)
-- This page replaces the 23:16 ET version (commit 39c911a). It was written after midnight in a manual re-run, past the 16:00 ET deadline.
-- **Market closed:** The run prompt says no suggestion on a closed day. The instructions do not say that (the line was removed 2026-12-20 16:59 ET), so I follow the instructions and suggest a buy for Monday's close.
-- **Language:** The prompt says to write in Chinese. The instructions (rewritten 23:47 ET) say English, so I follow the instructions.
+### Forecast check
 
-**Fresher prices and doubtful sources**
-- Market sheet read at 23:49 ET: unchanged from the analysts' 15:53–15:54 read except dxy (106.32, 12/20 23:33). No figures replaced.
-- Added: S&P 500 futures +0.1% (CNBC via mirror, 12/20 18:06, second-hand, from `Reports/2026-12-21/US Market Report.md`) and WTI futures $80.96 (Jin10, 18:01, preliminary).
-- Searched for a later futures level: not found.
-- Not used: Jin10 items after 23:18 ET, which are Chinese-only. Monday's Asian session was higher (KOSPI, Hang Seng Tech, A-shares). Nvidia asked AI cloud providers to tighten vetting, which may delay deliveries. Under the data rules neither is evidence.
-- Searched for a FactSet CY2028 growth consensus to repair the replaced page's error: not found.
+My first YouJu page is dated 2026-12-18. No page exists from about one or three months before D, so there is nothing to check yet.
 
-**Seen only second-hand**
-- FactSet 12/18 (forward P/E 16.9x, Q4 EPS +1.1%, CY2027 16.4% and 9.5% ex-Nvidia/Micron, 16.4% margin): via the US report and the analysts.
-- FactSet "5.9% average overestimate": via the bearish report only.
-- JPMorgan $140B rebalancing: via the bullish report.
-- FedWatch 82.7% (via Jin10) and 85% (TheStreet). FT on OpenAI loans (via Jin10). CNBC futures (via mirror).
+### What was read
 
-**Our arithmetic**
-- Twin units: 102,500 ÷ 7,046.57 = 14.5461. Twin value: 42.3239 × 7,301.33 = $309,020.48.
-- Drawdown series from `Daily` closes; twin = 42.3239 × close.
-- Wait line = 7,301.33 × (1 + 6.5% ÷ 365)^days.
-- P/E = 16.9 × price ÷ 7,196.60.
+- **US Market Report 12/20** (complete): market neutral after the rebound. Earnings are steady, credit is improving, the Red Sea threat is escalating and chip export controls are tighter.
+- **Bullish report 12/20** (15:57 ET, complete): leaning bullish at 1 month (not very sure) and 6 months (somewhat sure). Unrevised estimates and easing credit contradict recession pricing.
+- **Bearish report 12/20** (16:05 ET, complete): leaning bearish at both horizons (not very sure). The Fed keeps hiking while the equity cushion over Treasuries is thin, and 2027 earnings are concentrated.
+- **Morning News Summary 12/20** (complete): weekend Middle East attacks (Jeddah gas company, Basra tankers), Rubio says Hormuz is about 80% restored, the FT reports tighter OpenAI loan terms, and the NDAA vote failed.
+- **My newest complete page:** 12/20 23:53 ET (replaced here).
+- **Missing or old:** none. All prices are the 12/18 close because the market was closed 12/19–12/20.
+- **Left out as released after 9:30 on D:**
+  - The 18:00 ET futures and oil reopen.
+  - The IRGC claim of tankers hitting mines (11:55), the Houthi claim on an East-West pipeline pumping station (12:57) and the Senate export-control bill (10:33), all via Jin10.
+  - The 12/21 US report written for the next day.
+- **Prices replaced:** none. The market sheet at 23:57 ET matches the analysts' reads, except dxy 106.32 (12/20 23:33), which I did not use.
+- **Doubtful or second-hand:**
+  - FactSet figures (Q4 EPS +1.1% vs −2.3%, CY2027 16.4% and 9.5% ex-Nvidia/Micron, 59/54 guidance, 16.9x): seen only through the US report and the analysts. My attempt to open the FactSet PDF was refused by the fetch tool.
+  - FedWatch odds: via Jin10, with TheStreet giving 85% as a second source.
+  - FT on OpenAI loans and Meta token budgets: via Jin10 only.
+  - Basra tankers: single source.
+  - The bull's recession-pricing figure: one JPMorgan note, second-hand.
+  - Credit Bubble Bulletin's spread does not name its index. I used it for direction only.
 
-**Releases after 9:30 today**
-- None (Sunday).
-- Next:
-  - 12/21: FRED high-yield spread for 12/18; index rebalances take effect.
-  - 12/22: 10:00 Conference Board confidence (consensus 102.0); Paychex earnings.
-  - 12/23: 08:30 PCE, Q3 GDP third estimate, jobless claims; 10:00 new home sales.
-  - 12/24: early close 13:00.
-  - 12/25: closed.
+### Sources
 
-**Bought and interest**
-- This month: $0 (cash $0, bonds $0)
-- This year: $0 (cash $0, bonds $0)
-- In total: $0 (cash $0, bonds $0)
-- Bond interest earned: $178.22
-
-**Sources**
-- Ledger "Agent Account For Claude" (Log, Dashboard, Daily; read-only)
-- [Market sheet "Daily Market Tracker For Claude"](https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit)
-- `Reports/2026-12-20/US Market Report.md`; `Reports/2026-12-21/US Market Report.md` (futures reopen)
-- `Drafts/2026-12-20/News Summary - Morning.md`; `Drafts/2026-12-20/Bullish Research Analyst Report.md`; `Drafts/2026-12-20/Bearish Research Analyst Report.md`
-- `code/data/jin10/2026-12-20.md` (WTI, preliminary)
-- [FactSet Earnings Insight 2026-12-18](https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf)
-- [FactSet: CY2027 earnings preview](https://insight.factset.com/sp-500-cy-2027-earnings-preview-analysts-expect-earnings-growth-of-16.4)
-- [FactSet: are analysts overestimating 2027 EPS](https://insight.factset.com/are-industry-analysts-overestimating-sp-500-eps-for-2027)
-- [FRED BAMLH0A0HYM2](https://fred.stlouisfed.org/series/BAMLH0A0HYM2)
-- [Credit Bubble Bulletin](https://creditbubblebulletin.blogspot.com/)
-- [Bloomberg via Yahoo (JPMorgan $140B)](https://uk.finance.yahoo.com/news/jpmorgan-strategists-see-140-billion-093251198.html)
+- Ledger "Agent Account For Claude" (Log, Dashboard, Daily; read-only): account figures.
+- [Market sheet "Daily Market Tracker For Claude"](https://docs.google.com/spreadsheets/d/1dzZ410xOwe4dQoGZDYvN3irOpoRlUy5t1lcSXawIxQQ/edit): S&P 500 7,301.33, 10-year 4.979%, VIX 17.39 (12/18 closes).
+- `Reports/2026-12-20/US Market Report.md`; `Drafts/2026-12-20/Bullish Research Analyst Report.md`; `Drafts/2026-12-20/Bearish Research Analyst Report.md`; `Drafts/2026-12-20/News Summary - Morning.md`: required inputs.
+- [FactSet Earnings Insight 12/18](https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf): estimates, guidance, forward P/E (second-hand).
+- [FactSet CY2027 preview](https://insight.factset.com/sp-500-cy-2027-earnings-preview-analysts-expect-earnings-growth-of-16.4): CY2027 growth.
+- [FRED BAMLH0A0HYM2](https://fred.stlouisfed.org/series/BAMLH0A0HYM2): high-yield spread 3.71% (12/17).
+- [Credit Bubble Bulletin](https://creditbubblebulletin.blogspot.com/): AI borrower bonds, leveraged loans (12/18).
+- [Reuters via Yahoo (Williams)](https://finance.yahoo.com/economy/policy/articles/feds-williams-says-demand-driven-151921453.html): Fed officials' tone.
+- [The Circuitry (oil settlements)](https://thecircuitry.to/article/brent-settles-at-9002-and-wti-at-8125-on-a-6-weekly-gain-mxtia3p6): Brent $90.02 (12/18).
+- [Al Jazeera (11/09 pipeline attack)](https://www.aljazeera.com/news/2026/11/10/saudi-arabia-reports-new-attack-on-key-east-west-pipeline): recurring bypass attacks.
+- [Bloomberg via Yahoo (JPMorgan $140B)](https://uk.finance.yahoo.com/news/jpmorgan-strategists-see-140-billion-093251198.html): year-end flows.
+- `code/data/jin10/2026-12-18.md`, `code/data/jin10/2026-12-20.md`: FedWatch odds, Jeddah strike, Basra tankers, FT on OpenAI (pre-9:30 items).
 
 Status: complete
