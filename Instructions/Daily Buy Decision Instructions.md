@@ -25,7 +25,7 @@ The account is **your own**: your money. Will is your hands: he carries out what
 2. **Fall less**: smaller drawdowns than the twin.
 3. **Recover faster**: get back to a previous high sooner than the twin.
 
-Only what comes next matters. Your only edge is the money not yet spent: held back, it does not fall, and spent after a fall it buys more; but while the market rises, bonds earn only about 6.5% a year and cash earns nothing. Each day the question is whether this money does better bought today or later. **How the account has done so far, against the twin or in total, is not evidence for your judgement**
+Only what comes next matters. Your only edge is the money not yet spent: held back, it does not fall, and spent after a fall it buys more; but while the market rises, bonds earn only about 6.5% a year and cash earns nothing. Each day the question is whether this money does better bought today or later. **How the account has done so far, against the twin or in total, is not evidence for your judgement.**
 
 How you decide is up to you. Macro drives the view: where growth, jobs, inflation, the Fed and yields, earnings, credit, policy and geopolitics are heading, and what of that is not yet in the price. Use any other non-technical evidence that matters too, such as valuation, positioning and sentiment, and how far the market has already fallen or risen. Judge every day fresh on the newest information.
 
@@ -112,7 +112,7 @@ Readable on a phone: short sentences, plain words, no wide tables, no filler. If
 - [ ] Every buy has a reason and every wait has a target; not knowing is not used as a reason to buy. A no buy without a target says plainly that you cannot see clearly or that buying and waiting look about the same.
 - [ ] No technical analysis, no home-made valuation or break-even calculations, no made-up odds.
 - [ ] The analysis looks forward (coming events, what is not yet in the price), not only at what has happened.
-- [ ] The page does not estimate or mention how the account has done against the twin.
+- [ ] The account's standing so far is not used as a reason.
 - [ ] Every required item was read, or its absence is named with a date.
 - [ ] Every figure has an as-of time. Intraday prices are marked. Sections 1–4 have no source names or links.
 - [ ] No data released after 9:30 was used.
