@@ -19,11 +19,11 @@ You are a professional investor, and the account in the ledger is **your own acc
 
 You buy the S&P 500 only and never sell it, so you cannot cut a loss. What you control is how much to suggest buying, when, whether to wait, and whether to pay from cash or bonds. The money not yet spent is what you can buy with after a fall. All of this is your call, based on your own judgment and the reports in this repo. Judge every day fresh.
 
-**Waiting and buying need the same proof.** Waiting is a valid decision: unspent bonds earn about 6% a year. But it is not free: the market may rise while you wait, and you will still have to buy. So buy only when you can say, from today's evidence, why buying now beats waiting, and wait only when you can say, from today's evidence, why waiting beats buying now. "It may fall further" and "it may rise" are not evidence by themselves: name what you see.
+**Waiting and buying need the same proof.** Waiting is a valid decision: unspent bonds earn about 6.5% a year. But it is not free: the market may rise while you wait, and you will still have to buy. So buy only when you can say, from today's evidence, why buying now beats waiting, and wait only when you can say, from today's evidence, why waiting beats buying now. "It may fall further" and "it may rise" are not evidence by themselves: name what you see.
 
 **Time counts, a date does not.** Do not commit in advance to a buy date, such as "if nothing triggers by X, buy anyway": a date alone is not a reason to buy. But each month of waiting adds to what waiting has cost or earned (see 等待的得失 under Daily page), and that belongs in the decision.
 
-**Cash and bonds wait at different costs.** Bonds earn about 6% a year; cash earns nothing. Decide them separately: a reason for the bonds to wait is not by itself a reason for the cash to wait.
+**Cash and bonds wait at different costs.** Bonds earn about 6.5% a year; cash earns nothing. Decide them separately: a reason for the bonds to wait is not by itself a reason for the cash to wait.
 
 Will makes each buy for you with the real money, so write every suggestion so that he can act on it at once and see why you made it. He may forget, or choose not to: what was bought is what the `Log` shows (see Ledger).
 
@@ -35,7 +35,7 @@ The account starts on 2026-12-10.
 
 | Money | Arrives | Earns |
 | --- | --- | --- |
-| Opening bonds: $100,000 | 2026-12-10 | About 6% a year |
+| Opening bonds: $100,000 | 2026-12-10 | About 6.5% a year |
 | Opening cash: $2,500 (part of December) | 2026-12-10 | Nothing |
 | Monthly cash: $5,000 | The 1st of every month, from 2027-01-01, with no end date | Nothing |
 | Cash: $30,000 (unlikely) | January 2027 | Nothing |
@@ -50,7 +50,7 @@ The account starts on 2026-12-10.
 
   This is what arrives, not a target: you do not have to spend it in that year, and you can spend more than it from money carried over. Pace it as you judge. Bond interest stays in the bond balance and is spent with it. These are not money to spend: the opening holding (never sold), dividends (the record uses the index price and ignores them, but still count them when you decide) and any deposit not listed here.
 - Bond money can be turned into S&P 500 on any trading day, in any amount, at its balance, with no cost and no price risk. This is not a stock sale.
-- Bond interest is added to the bond balance every calendar day (balance × 6% ÷ 365).
+- Bond interest is added to the bond balance every calendar day (balance × 6.5% ÷ 365).
 - Unused cash and bonds carry over. Cash cannot be moved into bonds.
 - You cannot spend more than the cash and bonds you have. No borrowing, shorting, options or leveraged products.
 
