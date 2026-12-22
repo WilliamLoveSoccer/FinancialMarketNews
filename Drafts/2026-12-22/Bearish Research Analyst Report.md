@@ -1,7 +1,7 @@
 # Bearish Research Analyst Report - 2026-12-22
 
 - Date D: 2026-12-22
-- Written at: 2026-12-22 09:12 ET
+- Written at: 2026-12-22 09:05 ET
 - Missing inputs: None. Google Sheet read at 2026-12-22 09:03 ET: S&P 500, Nasdaq, NVDA, ORCL, SOXQ carry 2026-12-21 tradetimes (2026-12-21 closes); 10-year yield (TNX), VIX and DXY carry 2026-12-22 pre-market tradetimes and are not closes. S&P 500 futures level Not found; only Nasdaq-100 futures −1.5% (Jin10 2026-12-22 08:29). Jin10 collection ends at 08:33.
 - Previous report: Drafts/2026-12-21/Bearish Research Analyst Report.md
 
