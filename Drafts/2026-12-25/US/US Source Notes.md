@@ -1,6 +1,6 @@
 # US Source Notes - 2026-12-25
 
-- 写作时间: 2026-12-24 18:50 ET
+- 写作时间: 2026-12-24 18:46 ET
 - 对象: Reports/2026-12-25/US Market Report.md
 - 输入: Drafts/2026-12-25/Data Snapshot.md (2026-12-24 17:02 ET 读表, Status: complete) ; Drafts/2026-12-25/News Summary.md (金十, 窗口 2026-12-24 00:00–17:32 ET, Status: complete) ; code/data/jin10/2026-12-24.md
 - 读取方式: 网页由抓取工具读取并摘录，部分是当天的存档副本，没有人工逐字核对原页
