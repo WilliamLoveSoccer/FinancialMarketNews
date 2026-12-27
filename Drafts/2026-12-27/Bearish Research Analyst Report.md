@@ -1,7 +1,7 @@
 # Bearish Research Analyst Report - 2026-12-27
 
 - Date D: 2026-12-27
-- Written at: 2026-12-27 09:10 ET
+- Written at: 2026-12-27 09:04 ET
 - Missing inputs: None. D is a Sunday: no US session, no US data release (News Summary - Morning 2026-12-27). Google Sheet read at 2026-12-27 09:03 ET: every row unchanged from the 2026-12-24 early close; no figure on the sheet is from 2026-12-25, 2026-12-26 or D.
 - Previous report: Drafts/2026-12-26/Bearish Research Analyst Report.md
 
