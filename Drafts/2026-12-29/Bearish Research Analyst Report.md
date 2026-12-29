@@ -1,7 +1,7 @@
 # Bearish Research Analyst Report - 2026-12-29
 
 - Date D: 2026-12-29
-- Written at: 2026-12-29 09:10 ET
+- Written at: 2026-12-29 09:05 ET
 - Missing inputs: None. Google Sheet read at 2026-12-29 09:04 ET: S&P 500, Nasdaq, Dow, S&P 500 equal-weight, NVDA, ORCL, SOXQ, QQQ, GLD rows dated 2026-12-28 (last close); VIX and TNX rows carry 2026-12-29 07:46 pre-market tradetimes, dxy 2026-12-29 08:46. No 8:30 ET US release on D (News Summary - Morning). No online search run in this report; all macro figures are from the US Market Report 2026-12-29 or Jin10.
 - Previous report: Drafts/2026-12-28/Bearish Research Analyst Report.md
 
