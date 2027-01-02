@@ -1,7 +1,7 @@
 # Bullish Research Analyst Report - 2027-01-02
 
 - Date D: 2027-01-02
-- Written at: 2027-01-02 09:12 ET
+- Written at: 2027-01-02 09:05 ET
 - Missing inputs: None. D is a Saturday: NYSE closed, no 08:30 releases (Drafts/2027-01-02/News Summary - Morning.md). Google Sheet read 2027-01-02 09:03 ET: every row still shows 2026-12-31 closes (S&P 500 7,265.61, 16:30 tradetime); no market has priced the 2027-01-01 strikes on Iran (first pricing 2027-01-03 18:00 ET). No online search in this run: macro figures are taken from Reports/2027-01-02/US Market Report.md with their dates; post-strike oil, futures and spread readings Not found. Latest Jin10 item used: 2027-01-02 08:34 ET.
 - Previous report: Drafts/2027-01-01/Bullish Research Analyst Report.md (written 2027-01-01 09:06 ET)
 
@@ -55,7 +55,7 @@
 ## Upcoming Catalysts
 | Date Time ET | Event | Good-result threshold | Good-result likelihood | Window | After 9:30? | Argument id |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2027-01-02 09:00 | Trump press conference on the Iran operation (Mar-a-Lago) | A stated end date or limited scope; no threat to Iranian oil exports | Possible | Short term | No (under way at 09:12; content not seen) | war-shock-fades |
+| 2027-01-02 09:00 | Trump press conference on the Iran operation (Mar-a-Lago) | A stated end date or limited scope; no threat to Iranian oil exports | Possible | Short term | No (under way at 09:05; content not seen) | war-shock-fades |
 | 2027-01-03 (time Not found) | Saudi stock market opens; new Congress convenes, impeachment articles planned | No confirmed damage at Saudi export facilities | Possible | Short term | Yes | war-shock-fades |
 | 2027-01-03 18:00 | S&P 500 futures and Brent resume trading | Brent March below $95 | Unlikely | Short term | Yes | war-shock-fades |
 | 2027-01-04 09:30–16:00 | First session of 2027 | S&P 500 close above 7,196.60 | Possible | Short term | Yes | war-shock-fades |
